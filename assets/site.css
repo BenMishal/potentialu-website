@@ -356,3 +356,55 @@ p { margin: 0; }
 
 /* the logo link keeps a 44px tap height even when the logo is small */
 .brand { min-height: 44px; }
+
+/* =========================================================
+   BEYOND THE CLASSROOM
+   ========================================================= */
+/* Announcement bar above the header */
+.announce { background: var(--navy); color: #E8ECF5; font-size: .925rem; }
+.announce .wrap { display: flex; align-items: center; gap: .5rem; min-height: 44px; }
+.announce__link { flex: 1; min-width: 0; display: flex; align-items: center; gap: .4rem .9rem; flex-wrap: wrap; padding: .55rem 0; color: inherit; text-decoration: none; }
+.announce__tag { font-weight: 600; color: var(--gold-light); }
+.announce__when { color: #C9D1E3; }
+.announce__cta { display: inline-flex; align-items: center; gap: .35rem; font-weight: 600; color: #fff; text-decoration: underline; text-decoration-color: var(--gold-light); text-underline-offset: 4px; }
+.announce__cta svg { transition: transform 150ms var(--ease); }
+.announce__link:hover .announce__cta svg { transform: translateX(3px); }
+.announce__close { flex: none; width: 44px; height: 44px; display: inline-grid; place-items: center; background: transparent; border: 0; color: #C9D1E3; cursor: pointer; border-radius: 8px; }
+.announce__close:hover { color: #fff; background: rgba(255,255,255,.08); }
+.announce[hidden] { display: none; }
+.announce__evergreen { display: none; }
+.announce.is-past .announce__live { display: none; }
+.announce.is-past .announce__evergreen { display: inline; }
+@media (max-width: 640px) { .announce__when { display: none; } .announce { font-size: .875rem; } }
+
+/* Homepage + Students section */
+.btc__grid { display: grid; gap: 2.5rem; align-items: center; }
+@media (min-width: 980px) { .btc__grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 4rem; } }
+.btc__chips { list-style: none; margin: 1.75rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.btc__chips li { border: 1px solid rgba(217, 192, 138, .5); color: var(--gold-light); border-radius: 999px; padding: .35rem .85rem; font-weight: 600; font-size: .9rem; }
+.btc__note { margin-top: 1.25rem; color: #C9D1E3; }
+.link--light { color: #fff; text-decoration-color: var(--gold-light); }
+.btc-card { background: var(--paper); color: var(--ink); border-radius: 22px; padding: clamp(1.5rem, 3.5vw, 2.5rem); box-shadow: 0 30px 60px -30px rgba(0, 0, 0, .55); }
+.btc-card h3 { color: var(--navy); font-size: clamp(1.6rem, 2.6vw, 2.2rem); margin-top: .5rem; }
+.btc-card p { margin-top: .75rem; color: var(--muted); }
+.btc-card__tag { margin-top: 0 !important; font-size: .875rem; font-weight: 600; color: var(--gold-text) !important; }
+.btc-card__when { color: var(--ink) !important; }
+.btc-card .btn-row { margin-top: 1.5rem; }
+.btc-card__evergreen { display: none; }
+.btc-card.is-past .btc-card__live { display: none; }
+.btc-card.is-past .btc-card__evergreen { display: block; }
+.btc-routes { margin-top: clamp(3rem, 6vw, 4.5rem); display: grid; gap: 1rem; }
+@media (min-width: 900px) { .btc-routes { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.btc-route { display: flex; flex-direction: column; gap: .5rem; padding: 1.5rem; border: 1px solid rgba(255,255,255,.16); border-radius: var(--radius); color: #E8ECF5; text-decoration: none; transition: transform 180ms var(--ease), border-color 180ms var(--ease), background-color 180ms var(--ease); }
+.btc-route__who { font-family: var(--font-display); font-size: 1.35rem; color: #fff; }
+.btc-route__what { color: #C9D1E3; }
+.btc-route__go { margin-top: auto; padding-top: .5rem; font-weight: 600; color: var(--gold-light); text-decoration: underline; text-underline-offset: 4px; }
+@media (hover: hover) and (pointer: fine) {
+  .btc-route:hover { transform: translateY(-2px); border-color: rgba(217, 192, 138, .6); background: rgba(255,255,255,.04); }
+}
+.fact__link { color: var(--navy); text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 3px; }
+.rows .link { margin-top: .25rem; }
+
+.band--navy .btc-card .btn--primary { background: var(--navy); color: #fff; }
+.band--navy .btc-card .btn--primary:hover { background: var(--navy-2); }
+.btc-card .link { color: var(--navy); }

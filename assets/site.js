@@ -76,3 +76,22 @@
     });
   });
 })();
+
+// Beyond the Classroom: show the next session until it has finished, then the evergreen text;
+// the bar can be hidden, and stays hidden for that session only.
+(() => {
+  const now = Date.now();
+  document.querySelectorAll('[data-until]').forEach((el) => {
+    const t = Date.parse(el.dataset.until);
+    if (!isNaN(t) && now > t) el.classList.add('is-past');
+  });
+  const bar = document.getElementById('announce');
+  if (!bar) return;
+  const key = 'pu_announce_hidden_' + (bar.classList.contains('is-past') ? 'evergreen' : (bar.dataset.id || 'bar'));
+  try { if (localStorage.getItem(key)) bar.hidden = true; } catch (_) {}
+  const close = bar.querySelector('.announce__close');
+  if (close) close.addEventListener('click', () => {
+    bar.hidden = true;
+    try { localStorage.setItem(key, '1'); } catch (_) {}
+  });
+})();

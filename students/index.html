@@ -41,6 +41,7 @@
     }
   }
   </script>
+  <link rel="stylesheet" href="/assets/site.css" />
   <meta name="theme-color" content="#F7F3EC" />
   <meta name="site-kind" content="other"><meta name="page-type" content="service">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -54,6 +55,19 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <!-- Beyond the Classroom bar. Update the session details (and data-until, in UTC) each month;
+       after data-until passes the bar shows its evergreen line instead. -->
+  <div class="announce" id="announce" data-until="2026-12-04T19:00:00Z" data-id="btc-3">
+    <div class="wrap">
+      <a class="announce__link" href="https://beyond.potentialu.education/#next">
+        <span class="announce__tag">Beyond the Classroom</span>
+        <span class="announce__live">No. 3 · What does AI mean for my future? <span class="announce__when">Fri 4 Dec, 6pm UK · free online for 15–25s</span></span>
+        <span class="announce__evergreen">Free monthly online sessions for 15–25s <span class="announce__when">with people who've actually done it</span></span>
+        <span class="announce__cta">Save your place<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <button class="announce__close" type="button" aria-label="Hide this announcement"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    </div>
+  </div>
 
   <header class="site-header">
     <div class="wrap">
@@ -128,19 +142,37 @@
       </div>
     </section>
 
-    <section class="section band--navy" aria-labelledby="btc-h">
-      <div class="wrap split">
-        <div>
-          <p class="kicker">Running monthly</p>
-          <h2 class="h2" id="btc-h">Beyond the <em style="color:var(--gold-light)">Classroom</em></h2>
-          <p class="lead" style="margin-top:1.25rem;">Free monthly online career talks featuring three industry speakers each session. Hear directly from working software architects, cloud engineers, founders, and cybersecurity analysts about what their jobs actually look like.</p>
-          <div class="btn-row" style="margin-top:2rem;"><a class="btn btn--primary" href="https://test.potentialu.education/auth" target="_blank" rel="noopener noreferrer">Get notified for the next talk</a></div>
+    <section class="section band--navy btc" id="beyond" aria-labelledby="btc-h">
+      <div class="wrap">
+        <div class="btc__grid">
+          <div>
+            <p class="kicker">Running monthly</p>
+            <h2 class="h2" id="btc-h">Beyond the <em style="color:var(--gold-light)">Classroom</em></h2>
+            <p class="lead" style="margin-top:1.25rem;">Free monthly online career talks featuring three industry speakers each session. Hear directly from working software architects, cloud engineers, founders, and cybersecurity analysts about what their jobs actually look like.</p>
+            <ul class="ticks ticks--light" style="margin-top:1.5rem;">
+              <li>Free to attend for all 15–25 year-olds</li>
+              <li>Live Q&amp;A sessions with engineers and hiring managers</li>
+              <li>Practical career tactics and honest salary insights</li>
+            </ul>
+            <p class="btc__note">Teacher or careers lead? <a class="link link--light" href="https://beyond.potentialu.education/careers-leads">Share the sessions with your students</a></p>
+          </div>
+          <!-- Next Beyond session: update each month (data-until in UTC); after it passes the card shows the evergreen text -->
+          <div class="btc-card" data-until="2026-12-04T19:00:00Z">
+            <div class="btc-card__live">
+              <p class="btc-card__tag">Next session · No. 3</p>
+              <h3>What does AI mean for my future?</h3>
+              <p>An honest conversation about opportunities, skills and what's changing. No scare stories, no hype.</p>
+              <p class="btc-card__when"><strong>Friday 4 December</strong>, 6:00–7:00 PM UK time</p>
+              <div class="btn-row"><a class="btn btn--primary" href="https://beyond.potentialu.education/#signup">Save my place</a><a class="link" href="https://beyond.potentialu.education/#next">Meet the speakers</a></div>
+            </div>
+            <div class="btc-card__evergreen">
+              <p class="btc-card__tag">Every month</p>
+              <h3>A new session, a new set of speakers</h3>
+              <p>Join the list and you'll get the joining link, the speakers and anything to prepare before anyone else.</p>
+              <div class="btn-row"><a class="btn btn--primary" href="https://beyond.potentialu.education/#signup">Get invited</a><a class="link" href="https://beyond.potentialu.education/speakers">See past speakers</a></div>
+            </div>
+          </div>
         </div>
-        <ul class="ticks ticks--light">
-          <li>Free to attend for all 15–25 year-olds</li>
-          <li>Live Q&amp;A sessions with engineers and hiring managers</li>
-          <li>Practical career tactics and honest salary insights</li>
-        </ul>
       </div>
     </section>
 
@@ -185,6 +217,7 @@
             <li><a href="/schools">Schools &amp; Universities Track</a></li>
             <li><a href="/bcs-tech10">BCS Tech10 for Industry</a></li>
             <li><a href="/students">Student Platform &amp; The U</a></li>
+            <li><a href="https://beyond.potentialu.education/">Beyond the Classroom</a></li>
             <li><a href="/rolefinch/">Rolefinch Job Search App</a></li>
             <li><a href="/about">About Us &amp; Leadership</a></li>
             <li><a href="/contact">Contact &amp; Enquiries</a></li>

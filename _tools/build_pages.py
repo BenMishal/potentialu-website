@@ -28,6 +28,7 @@ def header(current):
     links = "\n".join(f'        <a href="{h}"{cur(h)}>{t}</a>' for h, t, _ in NAV)
     dlinks = "\n".join(f'      <a href="{h}"{cur(h)}>{d}</a>' for h, _, d in NAV)
     return f'''  <a class="skip-link" href="#main">Skip to content</a>
+{ANNOUNCE}
 
   <header class="site-header">
     <div class="wrap">
@@ -47,9 +48,11 @@ def header(current):
   </header>'''
 
 FOOTER = (ROOT / "_tools" / "footer.html").read_text()
+ANNOUNCE = (ROOT / "_tools" / "announce.html").read_text().rstrip()
 
 def build(page, current):
     src = (ROOT / "_src" / f"{page}.html").read_text().rstrip()
+    src = re.sub(r"<!--include:([a-z-]+)-->", lambda m: (ROOT / "_tools" / f"{m.group(1)}.html").read_text().rstrip(), src)
     has_moment = "data-moment=" in src
     moment_ids = sorted(set(re.findall(r'data-moment="([^"]+)"', src)))
     head_extra = ['  <meta name="theme-color" content="#F7F3EC" />',

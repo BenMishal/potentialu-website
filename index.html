@@ -121,6 +121,7 @@
     ]
   }
   </script>
+  <link rel="stylesheet" href="/assets/site.css" />
   <meta name="theme-color" content="#F7F3EC" />
   <meta name="site-kind" content="other"><meta name="page-type" content="service">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -134,6 +135,19 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <!-- Beyond the Classroom bar. Update the session details (and data-until, in UTC) each month;
+       after data-until passes the bar shows its evergreen line instead. -->
+  <div class="announce" id="announce" data-until="2026-12-04T19:00:00Z" data-id="btc-3">
+    <div class="wrap">
+      <a class="announce__link" href="https://beyond.potentialu.education/#next">
+        <span class="announce__tag">Beyond the Classroom</span>
+        <span class="announce__live">No. 3 · What does AI mean for my future? <span class="announce__when">Fri 4 Dec, 6pm UK · free online for 15–25s</span></span>
+        <span class="announce__evergreen">Free monthly online sessions for 15–25s <span class="announce__when">with people who've actually done it</span></span>
+        <span class="announce__cta">Save your place<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <button class="announce__close" type="button" aria-label="Hide this announcement"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    </div>
+  </div>
 
   <header class="site-header">
     <div class="wrap">
@@ -204,7 +218,7 @@
         <div class="fact"><div class="fact__value">3 countries</div><p class="fact__label">Operating across the UK, India and the UAE</p></div>
         <div class="fact"><div class="fact__value">BCS Tech10</div><p class="fact__label">10 foundational tech disciplines, aligned to BCS standards</p></div>
         <div class="fact"><div class="fact__value">Ages 15–25</div><p class="fact__label">One Student Platform for skills, portfolio and live briefs</p></div>
-        <div class="fact"><div class="fact__value">Monthly</div><p class="fact__label">Free Beyond the Classroom career talks with industry leaders</p></div>
+        <div class="fact"><div class="fact__value">Monthly</div><p class="fact__label">Free <a class="fact__link" href="#beyond">Beyond the Classroom</a> career talks with industry leaders</p></div>
       </div>
     </section>
 
@@ -253,7 +267,7 @@
             </div>
             <ul>
               <li><strong>U Home Base &amp; Portfolio:</strong> a dynamic digital portfolio displaying artifacts, projects, and feedback rather than unverified CV bullet points.</li>
-              <li><strong>Beyond the Classroom:</strong> free monthly career insight talks featuring real industry leaders, active since July 2026.</li>
+              <li><strong>Beyond the Classroom:</strong> free monthly career insight talks featuring real industry leaders, active since July 2026. <a class="link" href="https://beyond.potentialu.education/">See the next session</a></li>
               <li><strong>Mentoring &amp; peer network:</strong> 1-on-1 guidance, group mentoring sessions, and active networking with practising professionals.</li>
               <li><strong>BridgED live employer briefs:</strong> students execute real corporate project briefs under PotentialU coaching, proving capability in authentic workplace scenarios.</li>
             </ul>
@@ -314,6 +328,42 @@
           <li class="step"><span class="step__num">Step 5</span><h3>Enable certification</h3><p>Eligible students receive BCS digital badges and recognised certifications showcasing verified skills directly to employers.</p></li>
           <li class="step"><span class="step__num">Step 6</span><h3>Deliver flexibly</h3><p>Online, on-campus, or blended delivery configured according to your campus schedule, technical facilities, and preference.</p></li>
         </ol>
+      </div>
+    </section>
+
+    <!-- BEYOND THE CLASSROOM: the monthly sessions (beyond.potentialu.education) -->
+    <section class="section band--navy btc" id="beyond" aria-labelledby="btc-h">
+      <div class="wrap">
+        <div class="btc__grid">
+          <div>
+            <p class="kicker">Free · monthly · online</p>
+            <h2 class="h2" id="btc-h">Beyond the Classroom. <em style="color:var(--gold-light)">Come as you are.</em></h2>
+            <p class="lead" style="margin-top:1.25rem;">A free online session once a month on the skills that come next, from people who've actually done it, with a room full of others figuring it out too.</p>
+            <ul class="btc__chips" aria-label="Session format"><li>Free</li><li>1 hour</li><li>Online</li><li>Ages 15–25</li></ul>
+            <p class="btc__note">Come alone. Bring a friend. Both are fine.</p>
+          </div>
+          <!-- Next Beyond session: update each month (data-until in UTC); after it passes the card shows the evergreen text -->
+          <div class="btc-card" data-until="2026-12-04T19:00:00Z">
+            <div class="btc-card__live">
+              <p class="btc-card__tag">Next session · No. 3</p>
+              <h3>What does AI mean for my future?</h3>
+              <p>An honest conversation about opportunities, skills and what's changing. No scare stories, no hype.</p>
+              <p class="btc-card__when"><strong>Friday 4 December</strong>, 6:00–7:00 PM UK time</p>
+              <div class="btn-row"><a class="btn btn--primary" href="https://beyond.potentialu.education/#signup">Save my place</a><a class="link" href="https://beyond.potentialu.education/#next">Meet the speakers</a></div>
+            </div>
+            <div class="btc-card__evergreen">
+              <p class="btc-card__tag">Every month</p>
+              <h3>A new session, a new set of speakers</h3>
+              <p>Join the list and you'll get the joining link, the speakers and anything to prepare before anyone else.</p>
+              <div class="btn-row"><a class="btn btn--primary" href="https://beyond.potentialu.education/#signup">Get invited</a><a class="link" href="https://beyond.potentialu.education/speakers">See past speakers</a></div>
+            </div>
+          </div>
+        </div>
+        <div class="btc-routes">
+          <a class="btc-route" href="https://beyond.potentialu.education/#signup"><span class="btc-route__who">I'm a student</span><span class="btc-route__what">Come to a session, ask questions, and meet others figuring the same things out.</span><span class="btc-route__go">Join the next one</span></a>
+          <a class="btc-route" href="https://beyond.potentialu.education/careers-leads"><span class="btc-route__who">I'm a teacher or careers lead</span><span class="btc-route__what">Share the sessions with your students, or bring a group. Sign-up links, posters and a summary for your records.</span><span class="btc-route__go">Everything for careers leads</span></a>
+          <a class="btc-route" href="mailto:contact@potentialu.education?subject=Beyond%20the%20Classroom%20-%20partner%20enquiry"><span class="btc-route__who">I'm an employer or partner</span><span class="btc-route__what">Speak at a session, sponsor one, or connect your team with young people building their skills.</span><span class="btc-route__go">Start a conversation</span></a>
+        </div>
       </div>
     </section>
 
@@ -480,6 +530,7 @@
             <li><a href="/schools">Schools &amp; Universities Track</a></li>
             <li><a href="/bcs-tech10">BCS Tech10 for Industry</a></li>
             <li><a href="/students">Student Platform &amp; The U</a></li>
+            <li><a href="https://beyond.potentialu.education/">Beyond the Classroom</a></li>
             <li><a href="/rolefinch/">Rolefinch Job Search App</a></li>
             <li><a href="/about">About Us &amp; Leadership</a></li>
             <li><a href="/contact">Contact &amp; Enquiries</a></li>
