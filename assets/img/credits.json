@@ -1,0 +1,48 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f182754996-960.jpg",
+   "files": [
+    "photo-f182754996-500.jpg",
+    "photo-f182754996-960.jpg"
+   ],
+   "id": "f182754996",
+   "alt": "The City of London 2026-01-30",
+   "by": "jacquemart",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:The_City_of_London_2026-01-30.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f29413797.jpg",
+   "files": [
+    "photo-f29413797-500.jpg",
+    "photo-f29413797-960.jpg",
+    "photo-f29413797.jpg"
+   ],
+   "id": "f29413797",
+   "alt": "Bandra worli sealinkബാന്ദ്ര-വർളി കടൽപാലം",
+   "by": "Arjuncm3",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bandra_worli_sealink%E0%B4%AC%E0%B4%BE%E0%B4%A8%E0%B5%8D%E0%B4%A6%E0%B5%8D%E0%B4%B0-%E0%B4%B5%E0%B5%BC%E0%B4%B3%E0%B4%BF_%E0%B4%95%E0%B4%9F%E0%B5%BD%E0%B4%AA%E0%B4%BE%E0%B4%B2%E0%B4%82.JPG",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f82789105-960.jpg",
+   "files": [
+    "photo-f82789105-500.jpg",
+    "photo-f82789105-960.jpg"
+   ],
+   "id": "f82789105",
+   "alt": "Dubai Skyline mit Burj Khalifa (18241030269)",
+   "by": "Tim Reckmann from Hamm, Deutschland",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dubai_Skyline_mit_Burj_Khalifa_(18241030269).jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}

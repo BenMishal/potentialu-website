@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-type="service" data-motion>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -127,6 +127,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/assets/style.css" />
+  <meta name="site-kind" content="other"><meta name="page-type" content="service">
+  <link rel="stylesheet" href="/assets/kit/motion/motion.css" />
+  <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+  <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+  <link rel="modulepreload" href="/assets/kit/moments/moments.js"><link rel="modulepreload" href="/assets/kit/moments/lib.js"><link rel="modulepreload" href="/assets/kit/moments/picture-develops/moment.js">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -176,8 +181,8 @@
        HERO (Universities First, Students Second)
        ========================================= -->
   <span id="main-content" tabindex="-1"></span>
-  <section id="hero">
-    <div class="hero-bg-layer">
+  <section id="hero" class="hero" data-enter>
+    <div class="hero-bg-layer" data-moment="picture-develops">
       <img src="https://images.unsplash.com/photo-1687866394797-72d5e6606c70?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjB1bml2ZXJzaXR5JTIwbGVjdHVyZSUyMGhhbGwlMjBjYW1wdXMlMjBhcmNoaXRlY3R1cmVsZW58MHx8fHwxNzkxOTg0MzQ4fDA&ixlib=rb-4.1.0&q=85" alt="Campus Architecture" class="hero-bg-img" />
       <div class="hero-vignette"></div>
     </div>
@@ -611,7 +616,7 @@
         <div class="region-card">
           <div class="region-img-wrap">
             <span class="region-tag">Headquarters</span>
-            <img src="https://images.unsplash.com/photo-1767460331633-7b1bb12c8ef2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MDV8MHwxfHNlYXJjaHwxfHxsb25kb24lMjBndWlsZGZvcmQlMjBhcmNoaXRlY3R1cmFsJTIwYnVpbGRpbmclMjBtb2Rlcm4lMjBjb3Jwb3JhdGUlMjBnbGFzc3xlbnwwfHx8fDE3OTE5ODQzNDd8MA&ixlib=rb-4.1.0&q=85" alt="United Kingdom Headquarters" class="region-img" />
+            <img src="assets/img/photo-f182754996-960.jpg" srcset="assets/img/photo-f182754996-500.jpg 500w, assets/img/photo-f182754996-960.jpg 960w" sizes="(max-width: 899px) 100vw, 33vw" width="960" height="640" alt="The City of London skyline seen across the River Thames" class="region-img" loading="lazy" decoding="async" />
           </div>
           <div class="region-content">
             <h4 class="region-name">United Kingdom</h4>
@@ -624,7 +629,7 @@
         <div class="region-card">
           <div class="region-img-wrap">
             <span class="region-tag">Academic Hubs</span>
-            <img src="https://images.unsplash.com/photo-1687866394797-72d5e6606c70?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjB1bml2ZXJzaXR5JTIwbGVjdHVyZSUyMGhhbGwlMjBjYW1wdXMlMjBhcmNoaXRlY3R1cmVsZW58MHx8fHwxNzkxOTg0MzQ4fDA&ixlib=rb-4.1.0&q=85" alt="India College Partnerships" class="region-img" />
+            <img src="assets/img/photo-f29413797-960.jpg" srcset="assets/img/photo-f29413797-500.jpg 500w, assets/img/photo-f29413797-960.jpg 960w, assets/img/photo-f29413797.jpg 1280w" sizes="(max-width: 899px) 100vw, 33vw" width="1280" height="719" alt="The Bandra–Worli Sea Link across the bay in Mumbai" class="region-img" loading="lazy" decoding="async" />
           </div>
           <div class="region-content">
             <h4 class="region-name">India</h4>
@@ -637,7 +642,7 @@
         <div class="region-card">
           <div class="region-img-wrap">
             <span class="region-tag">Institutional Expansion</span>
-            <img src="https://images.unsplash.com/photo-1769283978529-07525b9db2f4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjB1bml2ZXJzaXR5JTIwbGVjdHVyZSUyMGhhbGwlMjBjYW1wdXMlMjBhcmNoaXRlY3R1cmVsZW58MHx8fHwxNzkxOTg0MzQ4fDA&ixlib=rb-4.1.0&q=85" alt="UAE Partnerships" class="region-img" />
+            <img src="assets/img/photo-f82789105-960.jpg" srcset="assets/img/photo-f82789105-500.jpg 500w, assets/img/photo-f82789105-960.jpg 960w" sizes="(max-width: 899px) 100vw, 33vw" width="960" height="640" alt="The Dubai skyline with the Burj Khalifa" class="region-img" loading="lazy" decoding="async" />
           </div>
           <div class="region-content">
             <h4 class="region-name">United Arab Emirates</h4>
@@ -893,7 +898,7 @@
 
       <div class="footer-bottom">
         <div>
-          © 2026 PotentialU Education Ltd. All rights reserved.
+          © 2026 PotentialU Education Ltd. All rights reserved. · <a href="/credits.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">Photographs via Wikimedia Commons</a>
         </div>
         <div style="display:flex;gap:1.5rem;">
           <span>Aly Lalji — Co-Founder & Director of UK</span>
@@ -1051,12 +1056,13 @@
     }, { passive: true });
 
     // Animated Mobile Toggle
-    const menuBtn = document.getElementById('mobile-menu-btn');
-    const drawer = document.getElementById('mobile-drawer');
-    if (menuBtn && drawer) {
+    // (menuBtn and drawer are declared in the script above; declaring them again stopped this
+    // whole block from running, so the scrolled header, this icon and the reveals never worked)
+    if (typeof menuBtn !== 'undefined' && menuBtn && drawer) {
+      menuBtn.setAttribute('aria-expanded', 'false');
       menuBtn.addEventListener('click', () => {
-        menuBtn.classList.toggle('active');
-        drawer.classList.toggle('open');
+        menuBtn.classList.toggle('active', drawer.classList.contains('open'));
+        menuBtn.setAttribute('aria-expanded', String(drawer.classList.contains('open')));
       });
     }
 
@@ -1078,5 +1084,7 @@
     }
   </script>
 
+  <script type="module" src="/assets/kit/motion/motion.js"></script>
+  <script type="module" src="/assets/kit/moments/moments.js"></script>
 </body>
 </html>

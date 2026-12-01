@@ -277,7 +277,6 @@
       text-decoration: none;
       border-radius: 9999px;
       padding: 0.75rem 1.6rem;
-      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
       cursor: pointer;
       white-space: nowrap;
       position: relative;
@@ -290,7 +289,6 @@
       box-shadow: 0 4px 18px rgba(229, 193, 88, 0.25);
     }
     .btn-gold:hover {
-      transform: translateY(-2px) scale(1.02);
       box-shadow: 0 8px 30px rgba(229, 193, 88, 0.5);
       background-position: right center;
     }
@@ -303,7 +301,6 @@
       background: rgba(212, 175, 55, 0.1);
       border-color: var(--gold-primary);
       color: var(--gold-primary);
-      transform: translateY(-2px);
       box-shadow: 0 4px 15px rgba(0,0,0,0.4);
     }
     .btn-sm {
@@ -533,7 +530,7 @@
     .pillar-card:hover {
       border-color: rgba(229, 193, 88, 0.4);
       box-shadow: 0 0 50px rgba(229, 193, 88, 0.08), 0 20px 40px rgba(0,0,0,0.5);
-      transform: translateY(-4px);
+      transform: translateY(-2px);
     }
     .pillar-watermark {
       position: absolute;
@@ -638,7 +635,7 @@
     .step-card:hover {
       border-color: rgba(229, 193, 88, 0.4);
       background: var(--bg-card-hover);
-      transform: translateY(-3px);
+      transform: translateY(-2px);
     }
     .step-num {
       font-family: 'Space Mono', monospace;
@@ -680,7 +677,7 @@
     }
     .region-card:hover {
       border-color: rgba(229, 193, 88, 0.4);
-      transform: translateY(-4px);
+      transform: translateY(-2px);
     }
     .region-img-wrap {
       height: 13rem;
@@ -694,7 +691,7 @@
       transition: transform 0.6s ease;
     }
     .region-card:hover .region-img {
-      transform: scale(1.05);
+      transform: scale(1.03);
     }
     .region-tag {
       position: absolute;
@@ -1250,7 +1247,7 @@
   flex-direction: column;
 }
 .competency-card:hover {
-  transform: translateY(-4px);
+  transform: translateY(-2px);
   border-color: var(--gold-primary);
   background: rgba(18, 31, 69, 0.85);
   box-shadow: 0 10px 30px rgba(0,0,0,0.5);
@@ -1343,7 +1340,7 @@
   border-color: rgba(229, 193, 88, 0.45) !important;
 }
 .hero-download-item:hover {
-  transform: translateY(-3px) scale(1.01) !important;
+  transform: translateY(-2px) scale(1.01) !important;
   border-color: var(--gold-primary) !important;
   box-shadow: 0 10px 25px rgba(0,0,0,0.5) !important;
 }
@@ -1470,3 +1467,29 @@
 }
 
 .founder-linkedin { min-height: 44px; display: inline-flex; align-items: center; }
+
+
+/* =========================================
+   MOTION LAYER BRIDGE (taste-skill kit: assets/kit/motion, assets/kit/moments)
+   The kit reads these tokens; they map to the PotentialU navy + gold.
+   ========================================= */
+:root {
+  --bg: #050914;
+  --surface: #0A1128;
+  --card: #0D1736;
+  --ink: #F8FAFC;
+  --action: #E5C158;
+  --action-ink: #050914;
+  --line-strong: rgba(229, 193, 88, 0.45);
+  --s-2: 0.5rem;
+  --r-btn: 9999px;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+}
+/* buttons keep their colour/shadow change; the kit adds the 1px step and the press */
+.btn { transition: background-color 150ms var(--ease), background-position 400ms var(--ease), border-color 150ms var(--ease), color 150ms var(--ease), box-shadow 150ms var(--ease), transform 150ms var(--ease); }
+/* the hero photograph develops in place (picture-develops) but stays a full-bleed layer */
+#hero .hero-bg-layer[data-moment] { position: absolute; }
+#hero .hero-bg-layer[data-moment] > img { height: 100%; }
+/* region photographs: settle 1.03 inside their frame, 600ms in / 400ms out */
+.region-img { transition: transform 400ms var(--ease); }
+.region-card:hover .region-img { transition-duration: 600ms; }

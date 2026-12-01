@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-type="service" data-motion>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -70,6 +70,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/assets/style.css" />
+  <meta name="site-kind" content="other"><meta name="page-type" content="service">
+  <link rel="stylesheet" href="/assets/kit/motion/motion.css" />
+  <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -114,7 +117,8 @@
   </div>v>
 
   <!-- Subpage Hero -->
-  <header class="subpage-hero">
+  <span id="main-content" tabindex="-1"></span>
+  <header class="subpage-hero hero" data-enter>
     <div class="container">
       <div class="subpage-hero-inner">
         <div class="breadcrumb">
@@ -134,7 +138,6 @@
   </header>
 
   <!-- Mission & Story -->
-  <span id="main-content" tabindex="-1"></span>
   <section class="section" style="padding:5rem 0;">
     <div class="container">
       <div class="grid-2" style="align-items:center;">
@@ -381,12 +384,13 @@
     }, { passive: true });
 
     // Animated Mobile Toggle
-    const menuBtn = document.getElementById('mobile-menu-btn');
-    const drawer = document.getElementById('mobile-drawer');
-    if (menuBtn && drawer) {
+    // (menuBtn and drawer are declared in the script above; declaring them again stopped this
+    // whole block from running, so the scrolled header, this icon and the reveals never worked)
+    if (typeof menuBtn !== 'undefined' && menuBtn && drawer) {
+      menuBtn.setAttribute('aria-expanded', 'false');
       menuBtn.addEventListener('click', () => {
-        menuBtn.classList.toggle('active');
-        drawer.classList.toggle('open');
+        menuBtn.classList.toggle('active', drawer.classList.contains('open'));
+        menuBtn.setAttribute('aria-expanded', String(drawer.classList.contains('open')));
       });
     }
 
@@ -408,5 +412,6 @@
     }
   </script>
 
+  <script type="module" src="/assets/kit/motion/motion.js"></script>
 </body>
 </html>
