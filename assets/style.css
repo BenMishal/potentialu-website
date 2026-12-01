@@ -15,7 +15,7 @@
       --text-white: #F8FAFC;
       --text-muted: #94A3B8;
       --text-sub: #CBD5E1;
-      --text-dim: #64748B;
+      --text-dim: #8391A8; /* was #64748B: raised to pass WCAG AA (4.5:1) on cards */
       
       --status-active: #38BDF8;
       --status-contacted: #34D399;
@@ -47,7 +47,7 @@
 
     .eyebrow {
       font-family: 'Space Mono', monospace;
-      font-size: 0.72rem;
+      font-size: 0.78rem;
       text-transform: uppercase;
       letter-spacing: 0.35em;
       color: var(--gold-primary);
@@ -308,7 +308,8 @@
     }
     .btn-sm {
       padding: 0.5rem 1.15rem;
-      font-size: 0.75rem;
+      font-size: 0.8rem;
+      min-height: 44px; /* comfortable tap target */
     }
 
     /* =========================================
@@ -371,7 +372,7 @@
       border-radius: 9999px;
       border: 1px solid var(--gold-border);
       background: rgba(13, 23, 54, 0.7);
-      font-size: 0.75rem;
+      font-size: 0.78rem;
       font-family: 'Space Mono', monospace;
       color: var(--gold-primary);
     }
@@ -548,7 +549,7 @@
     }
     .pillar-tag {
       font-family: 'Space Mono', monospace;
-      font-size: 0.7rem;
+      font-size: 0.78rem;
       text-transform: uppercase;
       letter-spacing: 0.25em;
       color: var(--gold-primary);
@@ -621,10 +622,10 @@
       gap: 1.5rem;
     }
     @media (min-width: 640px) {
-      .process-grid { grid-template-columns: repeat(2, 1fr); }
+      .process-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     @media (min-width: 1024px) {
-      .process-grid { grid-template-columns: repeat(3, 1fr); }
+      .process-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
     .step-card {
       background: var(--bg-card);
@@ -668,7 +669,7 @@
       gap: 2rem;
     }
     @media (min-width: 768px) {
-      .global-grid { grid-template-columns: repeat(3, 1fr); }
+      .global-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
     .region-card {
       background: var(--bg-card);
@@ -703,7 +704,7 @@
       border: 1px solid var(--gold-border);
       border-radius: 9999px;
       padding: 0.3rem 0.85rem;
-      font-size: 0.7rem;
+      font-size: 0.78rem;
       font-family: 'Space Mono', monospace;
       color: var(--gold-primary);
     }
@@ -783,7 +784,7 @@
     }
     .founder-role {
       font-family: 'Space Mono', monospace;
-      font-size: 0.72rem;
+      font-size: 0.78rem;
       letter-spacing: 0.25em;
       text-transform: uppercase;
       color: var(--gold-primary);
@@ -825,13 +826,13 @@
     .values-grid {
       display: grid;
       gap: 1.25rem;
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
     @media (min-width: 768px) {
-      .values-grid { grid-template-columns: repeat(3, 1fr); }
+      .values-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
     @media (min-width: 1024px) {
-      .values-grid { grid-template-columns: repeat(6, 1fr); }
+      .values-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
     }
     .value-box {
       background: var(--bg-card);
@@ -880,7 +881,7 @@
     }
     .office-title {
       font-family: 'Space Mono', monospace;
-      font-size: 0.75rem;
+      font-size: 0.78rem;
       text-transform: uppercase;
       letter-spacing: 0.25em;
       color: var(--gold-primary);
@@ -924,7 +925,7 @@
     }
     .form-label {
       font-family: 'Space Mono', monospace;
-      font-size: 0.72rem;
+      font-size: 0.78rem;
       text-transform: uppercase;
       letter-spacing: 0.15em;
       color: var(--text-muted);
@@ -985,7 +986,7 @@
     }
     .footer-col-title {
       font-family: 'Space Mono', monospace;
-      font-size: 0.72rem;
+      font-size: 0.78rem;
       letter-spacing: 0.2em;
       text-transform: uppercase;
       color: var(--gold-primary);
@@ -1154,7 +1155,7 @@
   align-items: center;
   gap: 0.5rem;
   font-family: 'Space Mono', monospace;
-  font-size: 0.725rem;
+  font-size: 0.78rem;
   text-transform: uppercase;
   letter-spacing: 0.15em;
   color: var(--text-dim);
@@ -1170,35 +1171,35 @@
 
 .grid-2 {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 2rem;
 }
 @media (min-width: 768px) {
-  .grid-2 { grid-template-columns: repeat(2, 1fr); }
+  .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 .grid-3 {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1.5rem;
 }
 @media (min-width: 640px) {
-  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 1024px) {
-  .grid-3 { grid-template-columns: repeat(3, 1fr); }
+  .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 .grid-4 {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1.25rem;
 }
 @media (min-width: 640px) {
-  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 1024px) {
-  .grid-4 { grid-template-columns: repeat(4, 1fr); }
+  .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
 .badge-tag {
@@ -1207,7 +1208,7 @@
   gap: 0.4rem;
   padding: 0.25rem 0.75rem;
   font-family: 'Space Mono', monospace;
-  font-size: 0.72rem;
+  font-size: 0.78rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -1256,7 +1257,7 @@
 }
 .competency-num {
   font-family: 'Space Mono', monospace;
-  font-size: 0.75rem;
+  font-size: 0.78rem;
   color: var(--gold-primary);
   margin-bottom: 0.75rem;
   letter-spacing: 0.1em;
@@ -1276,7 +1277,7 @@
 
 .framework-badge {
   display: inline-block;
-  font-size: 0.7rem;
+  font-size: 0.78rem;
   font-family: 'Space Mono', monospace;
   padding: 0.2rem 0.5rem;
   border-radius: 4px;
@@ -1360,3 +1361,112 @@
   box-shadow: 0 0 85px rgba(229, 193, 88, 0.35), 0 30px 70px rgba(0,0,0,0.9);
   border-color: var(--gold-light);
 }
+
+
+/* =========================================
+   ACCESSIBILITY & POLISH (ui-ux-pro-max audit)
+   ========================================= */
+.btn { min-height: 44px; }
+
+/* Visible keyboard focus everywhere */
+:focus-visible {
+  outline: 3px solid var(--gold-primary);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+:focus:not(:focus-visible) { outline: none; }
+
+/* Skip link: hidden until a keyboard user tabs to it */
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -100px;
+  z-index: 10000;
+  padding: 0.75rem 1.25rem;
+  background: var(--gold-primary);
+  color: #050914;
+  font-weight: 700;
+  border-radius: 0.5rem;
+  text-decoration: none;
+}
+.skip-link:focus { top: 1rem; }
+
+/* Hero: one primary path, one secondary, and a quiet student row */
+.hero-student-links {
+  margin-top: 1.25rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.75rem;
+}
+.hero-student-links a {
+  color: var(--text-sub);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(229, 193, 88, 0.5);
+  text-underline-offset: 4px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+.hero-student-links a:hover { color: var(--gold-primary); text-decoration-color: var(--gold-primary); }
+
+/* Proof strip: quick facts right under the hero */
+#proof {
+  padding: 2.5rem 0;
+  background: var(--bg-mid);
+  border-top: 1px solid var(--gold-border);
+  border-bottom: 1px solid var(--gold-border);
+}
+.proof-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.75rem 1.5rem;
+}
+@media (min-width: 900px) { .proof-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.proof-item { border-left: 2px solid var(--gold-border); padding-left: 1rem; }
+.proof-value {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  font-weight: 700;
+  color: var(--gold-primary);
+  line-height: 1.1;
+}
+.proof-label { margin-top: 0.35rem; font-size: 0.9rem; color: var(--text-sub); line-height: 1.45; }
+
+/* Respect the system "reduce motion" setting */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .marquee-track { animation: none !important; }
+  .reveal, [class*="reveal"] { opacity: 1 !important; transform: none !important; }
+}
+
+/* Phones: keep single-column grids inside the screen (the enquiry grid grew
+   to its widest line and pushed the whole page, header included, off-screen) */
+.enquiry-layout { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 1024px) {
+  .enquiry-layout { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+}
+.office-card, .enquiry-form-card { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  .enquiry-form-card { padding: 1.5rem; }
+  .proof-value { font-size: 1.4rem; white-space: nowrap; }
+}
+@media (max-width: 600px) {
+  /* side-by-side form fields stack on phones (inline grid on the Schools form) */
+  .form-row { grid-template-columns: minmax(0, 1fr) !important; }
+  .highlight-box { min-width: 0; }
+}
+@media (max-width: 600px) {
+  .options-row { grid-template-columns: minmax(0, 1fr) !important; }
+}
+
+.founder-linkedin { min-height: 44px; display: inline-flex; align-items: center; }

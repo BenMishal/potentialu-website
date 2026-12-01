@@ -129,6 +129,7 @@
   <link rel="stylesheet" href="/assets/style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
   <!-- =========================================
        NAVBAR
@@ -174,6 +175,7 @@
 <!-- =========================================
        HERO (Universities First, Students Second)
        ========================================= -->
+  <span id="main-content" tabindex="-1"></span>
   <section id="hero">
     <div class="hero-bg-layer">
       <img src="https://images.unsplash.com/photo-1687866394797-72d5e6606c70?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjB1bml2ZXJzaXR5JTIwbGVjdHVyZSUyMGhhbGwlMjBjYW1wdXMlMjBhcmNoaXRlY3R1cmVsZW58MHx8fHwxNzkxOTg0MzQ4fDA&ixlib=rb-4.1.0&q=85" alt="Campus Architecture" class="hero-bg-img" />
@@ -207,14 +209,14 @@
           <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
           Watch Overview Video
         </a>
-        <a href="https://test.potentialu.education/auth" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
-          Student Waiting List
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-        </a>
-        <a href="https://test.potentialu.education/pilot" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
-          Explore Pilot Demo
-        </a>
+
       </div>
+
+      <p class="hero-student-links">
+        <span>Aged 15–25?</span>
+        <a href="https://test.potentialu.education/auth" target="_blank" rel="noopener noreferrer">Join the student waiting list</a>
+        <a href="https://test.potentialu.education/pilot" target="_blank" rel="noopener noreferrer">Try the pilot demo</a>
+      </p>
 
       <!-- Quick Download Links -->
       <div class="hero-downloads-bar">
@@ -237,6 +239,20 @@
             <span>Summary roadmap for schools, educators & students</span>
           </div>
         </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       PROOF STRIP (quick facts)
+       ========================================= -->
+  <section id="proof" aria-label="PotentialU at a glance">
+    <div class="container">
+      <div class="proof-grid">
+        <div class="proof-item"><div class="proof-value">3 countries</div><p class="proof-label">Operating across the UK, India and the UAE</p></div>
+        <div class="proof-item"><div class="proof-value">BCS Tech10</div><p class="proof-label">10 foundational tech disciplines, aligned to BCS standards</p></div>
+        <div class="proof-item"><div class="proof-value">Ages 15–25</div><p class="proof-label">One Student Platform for skills, portfolio and live briefs</p></div>
+        <div class="proof-item"><div class="proof-value">Monthly</div><p class="proof-label">Free Beyond the Classroom career talks with industry leaders</p></div>
       </div>
     </div>
   </section>

@@ -49,6 +49,7 @@
   <link rel="stylesheet" href="/assets/style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
   <!-- Navigation -->
     <header id="navbar">
@@ -117,6 +118,7 @@
   </header>
 
   <!-- Key Statistics Banner -->
+  <span id="main-content" tabindex="-1"></span>
   <section style="background:var(--bg-mid);border-bottom:1px solid var(--gold-border);padding:2.5rem 0;">
     <div class="container">
       <div class="grid-4" style="text-align:center;">
@@ -296,7 +298,7 @@
             We recognise that every educational institution operates within distinct funding, procurement, and governance frameworks. We structure partnerships to fit your requirements:
           </p>
 
-          <div style="display:grid;grid-template-columns:repeat(3, 1fr);gap:1rem;margin-bottom:2rem;">
+          <div class="options-row" style="display:grid;grid-template-columns:repeat(3, minmax(0, 1fr));gap:0.75rem;margin-bottom:2rem;">
             <div style="background:var(--bg-mid);border:1px solid var(--gold-border);padding:1.25rem;border-radius:12px;text-align:center;">
               <strong style="color:var(--gold-primary);display:block;font-size:0.95rem;margin-bottom:0.25rem;">Option A</strong>
               <span style="font-size:0.8rem;color:var(--text-muted);">Direct Student Enrolment</span>
