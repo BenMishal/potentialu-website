@@ -3,7 +3,6 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#050914" />
   <title>About Us & Leadership | PotentialU Education</title>
   <meta name="description" content="Meet the team behind PotentialU Education Ltd. Founded in the UK with operations in India and the UAE. Led by Co-Founders Aly Lalji (Director of UK) and Ben Mishal (Director of India)." />
   <meta name="keywords" content="PotentialU founders, Aly Lalji, Ben Mishal, PotentialU Education Ltd, UK edtech, India college partnerships, BCS accreditation" />
@@ -65,353 +64,184 @@
     "description": "PotentialU Education Ltd is an international education brand with UK roots, working with schools, colleges, and universities across the UK, India and UAE."
   }
   </script>
-
+  <meta name="theme-color" content="#F7F3EC" />
+  <meta name="site-kind" content="other"><meta name="page-type" content="service">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/style.css" />
-  <meta name="site-kind" content="other"><meta name="page-type" content="service">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..600,0..100;1,9..144,400..600,0..100&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/site.css" />
   <link rel="stylesheet" href="/assets/kit/motion/motion.css" />
   <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+  <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+  <link rel="modulepreload" href="/assets/kit/moments/moments.js"><link rel="modulepreload" href="/assets/kit/moments/lib.js"><link rel="modulepreload" href="/assets/kit/moments/word-highlight/moment.js">
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- Navigation -->
-    <header id="navbar">
-    <div class="nav-inner">
-      <a href="/" class="nav-brand" title="PotentialU Education">
-        <img src="/assets/logo.jpg" alt="PotentialU Education" class="nav-logo-img" />
-      </a>
-
-      <ul class="nav-links">
-        <li><a href="/schools" class="">Schools</a></li>
-        <li><a href="/bcs-tech10" class="">BCS Tech10</a></li>
-        <li><a href="/students" class="">Students</a></li>
-        <li><a href="/rolefinch/" class="">Rolefinch</a></li>
-        <li><a href="/about" class="active">About</a></li>
-        <li><a href="/contact" class="">Contact</a></li>
-      </ul>
-
-      <div class="nav-actions">
-        <a href="/contact" class="btn btn-gold btn-sm">Partner With Us</a>
-        <button id="mobile-menu-btn" class="mobile-toggle" aria-label="Toggle navigation menu">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/logo-navy.png" width="831" height="140" alt="PotentialU Education"></a>
+      <nav class="nav" aria-label="Main">
+        <a href="/schools">Schools</a>
+        <a href="/bcs-tech10">BCS Tech10</a>
+        <a href="/students">Students</a>
+        <a href="/rolefinch/">Rolefinch</a>
+        <a href="/about" aria-current="page">About</a>
+        <a href="/contact">Contact</a>
+      </nav>
+      <a class="btn btn--primary" href="/contact">Partner with us</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 17h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div class="drawer" id="drawer">
+      <a href="/schools">Schools &amp; Colleges</a>
+      <a href="/bcs-tech10">BCS Tech10 &amp; Industry</a>
+      <a href="/students">Student Platform</a>
+      <a href="/rolefinch/">Rolefinch Job Search</a>
+      <a href="/about" aria-current="page">About Us</a>
+      <a href="/contact">Contact</a>
+      <a class="btn btn--primary" href="/contact">Partner with us</a>
     </div>
   </header>
 
-  <!-- Mobile Drawer -->
-    <div id="mobile-drawer" class="mobile-drawer">
-    <a href="/" class="mobile-link">Home</a>
-    <a href="/schools" class="mobile-link ">Schools & Colleges</a>
-    <a href="/bcs-tech10" class="mobile-link ">BCS Tech10 & Industry</a>
-    <a href="/students" class="mobile-link ">Student Platform</a>
-    <a href="/rolefinch/" class="mobile-link ">Rolefinch Job Search</a>
-    <a href="/about" class="mobile-link active">About Us</a>
-    <a href="/contact" class="mobile-link ">Contact</a>
-    <div style="margin-top:1.5rem;">
-      <a href="/contact" class="btn btn-gold" style="width:100%;text-align:center;">Partner With Us</a>
-    </div>
-  </div>v>
-
-  <!-- Subpage Hero -->
-  <span id="main-content" tabindex="-1"></span>
-  <header class="subpage-hero hero" data-enter>
-    <div class="container">
-      <div class="subpage-hero-inner">
-        <div class="breadcrumb">
-          <a href="/">Home</a>
-          <span class="breadcrumb-sep">/</span>
-          <span>About Us</span>
-        </div>
-        <span class="eyebrow">Our Mission & Origins</span>
-        <h1 class="subpage-title">
-          An International Education Brand with <span class="text-gold-gradient">Deep UK Roots</span>
-        </h1>
-        <p class="subpage-desc">
-          PotentialU was founded on a simple conviction: young people deserve education that proves what they can do, and employers deserve candidates whose competence is visible before the interview starts.
-        </p>
+  <main id="main">
+    <section class="subhero" data-enter aria-labelledby="hero-h">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">About Us</span></nav>
+        <p class="kicker">Our mission &amp; origins</p>
+        <h1 id="hero-h">An international education brand with <em>deep UK roots</em></h1>
+        <p class="lead">PotentialU was founded on a simple conviction: young people deserve education that proves what they can do, and employers deserve candidates whose competence is visible before the interview starts.</p>
       </div>
-    </div>
-  </header>
+    </section>
 
-  <!-- Mission & Story -->
-  <section class="section" style="padding:5rem 0;">
-    <div class="container">
-      <div class="grid-2" style="align-items:center;">
+    <section class="section band--paper2" aria-labelledby="journey-h">
+      <div class="wrap split">
         <div>
-          <span class="eyebrow">The PotentialU Journey</span>
-          <h2 style="font-family:'Space Grotesk';font-size:2.25rem;font-weight:800;margin-bottom:1.25rem;">
-            From Guildford to Global Classrooms
-          </h2>
-          <p style="color:var(--text-muted);font-size:1.05rem;line-height:1.7;margin-bottom:1.5rem;">
-            Registered in England & Wales with our head office in Guildford, Surrey, PotentialU's initial operations were UK-oriented, focusing on aligning school and college curriculums with the statutory Gatsby Benchmarks and BCS accreditation standards.
-          </p>
-          <p style="color:var(--text-muted);font-size:1.05rem;line-height:1.7;margin-bottom:2rem;">
-            Recognising that the gap between academic theory and practical software engineering is universal, we expanded our footprint into India, collaborating directly with Indian engineering and science colleges. Today, we are actively forging institutional partnerships in the United Arab Emirates and international hubs.
-          </p>
-          <div style="display:flex;gap:1.5rem;flex-wrap:wrap;">
-            <div style="background:var(--bg-card);border:1px solid var(--gold-border);border-radius:12px;padding:1rem 1.5rem;">
-              <span style="font-family:'Space Mono';font-size:0.75rem;color:var(--gold-primary);display:block;margin-bottom:0.25rem;">INCORPORATION</span>
-              <strong style="color:var(--text-white);font-size:0.95rem;">PotentialU Education Ltd</strong>
-            </div>
-            <div style="background:var(--bg-card);border:1px solid var(--gold-border);border-radius:12px;padding:1rem 1.5rem;">
-              <span style="font-family:'Space Mono';font-size:0.75rem;color:var(--status-active);display:block;margin-bottom:0.25rem;">COMPANY NUMBER</span>
-              <strong style="color:var(--text-white);font-size:0.95rem;">17184439 (England & Wales)</strong>
-            </div>
+          <p class="kicker">The PotentialU journey</p>
+          <h2 class="h2" id="journey-h">From Guildford to global classrooms</h2>
+        </div>
+        <div>
+          <p class="lead" style="max-width:none;">Registered in England &amp; Wales with our head office in Guildford, Surrey, PotentialU's initial operations were UK-oriented, focusing on aligning school and college curriculums with the statutory Gatsby Benchmarks and BCS accreditation standards.</p>
+          <p class="lead" style="max-width:none;margin-top:1.25rem;">Recognising that the gap between academic theory and practical software engineering is universal, we expanded our footprint into India, collaborating directly with Indian engineering and science colleges. Today, we are actively forging institutional partnerships in the United Arab Emirates and international hubs.</p>
+          <div class="options" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));">
+            <div class="option"><span>Incorporation</span><strong>PotentialU Education Ltd</strong></div>
+            <div class="option"><span>Company number</span><strong>17184439 (England &amp; Wales)</strong></div>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="highlight-box">
-          <span class="eyebrow">Our Guiding North Star</span>
-          <h3 style="font-family:'Space Grotesk';font-size:1.5rem;font-weight:700;margin-bottom:1.25rem;">What Guides the Work</h3>
-          <ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:1rem;font-size:0.925rem;color:var(--text-sub);">
-            <li style="display:flex;gap:0.75rem;align-items:flex-start;">
-              <span style="color:var(--gold-primary);font-size:1.2rem;line-height:1;">✦</span>
-              <div>
-                <strong style="color:var(--text-white);display:block;">Young Person First</strong>
-                <span style="color:var(--text-muted);font-size:0.85rem;">Built around young people's world and language, open to everyone without arbitrary barriers.</span>
-              </div>
-            </li>
-            <li style="display:flex;gap:0.75rem;align-items:flex-start;">
-              <span style="color:var(--status-active);font-size:1.2rem;line-height:1;">✦</span>
-              <div>
-                <strong style="color:var(--text-white);display:block;">The Go-To Place</strong>
-                <span style="color:var(--text-muted);font-size:0.85rem;">One integrated platform for learning, mentoring, community, and verified employer briefs.</span>
-              </div>
-            </li>
-            <li style="display:flex;gap:0.75rem;align-items:flex-start;">
-              <span style="color:var(--gold-primary);font-size:1.2rem;line-height:1;">✦</span>
-              <div>
-                <strong style="color:var(--text-white);display:block;">Proof, Not Claims</strong>
-                <span style="color:var(--text-muted);font-size:0.85rem;">Competence builds confidence, and proof of competence opens doors to high-impact careers.</span>
-              </div>
-            </li>
-            <li style="display:flex;gap:0.75rem;align-items:flex-start;">
-              <span style="color:var(--status-active);font-size:1.2rem;line-height:1;">✦</span>
-              <div>
-                <strong style="color:var(--text-white);display:block;">Skills Before Opportunity</strong>
-                <span style="color:var(--text-muted);font-size:0.85rem;">Learners prove their capabilities in practice sprints first, lowering the risk for both candidate and employer.</span>
-              </div>
-            </li>
+    <section class="statement" data-moment="word-highlight" aria-label="Proof, not claims">
+      <div class="wrap">
+        <p class="kicker">Our guiding north star</p>
+        <p class="mo-wh__text">Proof, not claims: competence builds confidence, and proof of competence opens doors to <strong>high-impact careers</strong>.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="guide-h">
+      <div class="wrap">
+        <div class="section-head"><h2 class="h2" id="guide-h">What guides the work</h2></div>
+        <div class="cols2">
+          <article class="col"><h3>Young person first</h3><p>Built around young people's world and language, open to everyone without arbitrary barriers.</p></article>
+          <article class="col"><h3>The go-to place</h3><p>One integrated platform for learning, mentoring, community, and verified employer briefs.</p></article>
+          <article class="col"><h3>Proof, not claims</h3><p>Competence builds confidence, and proof of competence opens doors to high-impact careers.</p></article>
+          <article class="col"><h3>Skills before opportunity</h3><p>Learners prove their capabilities in practice sprints first, lowering the risk for both candidate and employer.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band--paper2" id="founders" aria-labelledby="founders-h">
+      <div class="wrap">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="kicker">Executive leadership</p>
+            <h2 class="h2" id="founders-h">Meet the founders</h2>
+          </div>
+          <p class="lead">Our leadership combines UK educational governance and careers architecture with international curriculum engineering and institutional delivery.</p>
+        </div>
+        <div class="founders">
+          <article class="founder">
+            <figure class="founder__photo"><img src="/assets/aly-lalji.png" loading="lazy" alt="Aly Lalji"></figure>
+            <p class="founder__role">Co-Founder &amp; Director of UK</p>
+            <h3>Aly Lalji</h3>
+            <p>Leading PotentialU’s UK governance, schools and FE college strategy, and Gatsby Benchmarks integration. Aly spearheads institutional relations across English trusts and regional education authorities.</p>
+            <a class="link" href="https://www.linkedin.com/in/aly-lalji/" target="_blank" rel="noopener noreferrer">Connect with Aly on LinkedIn</a>
+          </article>
+          <article class="founder">
+            <figure class="founder__photo"><img src="/assets/ben-mishal-headshot.jpg" width="608" height="608" loading="lazy" alt="Ben Mishal"></figure>
+            <p class="founder__role">Co-Founder &amp; Director of India</p>
+            <h3>Ben Mishal</h3>
+            <p>Overseeing curriculum engineering, international college partnerships, and delivery architecture across India and emerging global hubs. Ben coordinates the technical bridge between students and tech industry standards.</p>
+            <a class="link" href="https://www.linkedin.com/in/ben-mishal-b-s-2bb928169/" target="_blank" rel="noopener noreferrer">Connect with Ben on LinkedIn</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="hubs-h">
+      <div class="wrap">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="kicker">Global presence</p>
+            <h2 class="h2" id="hubs-h">Operational hubs</h2>
+          </div>
+          <p class="lead">Providing direct on-the-ground support to institutions and students across three regions.</p>
+        </div>
+        <div class="cols3">
+          <article class="col"><p class="col__tag">UK headquarters</p><h3>Guildford, Surrey</h3><p>220 Bushy Hill Drive, Guildford, GU1 2UT, United Kingdom. Registered in England &amp; Wales (No. 17184439). Curriculum oversight and BCS pathway standards.</p></article>
+          <article class="col"><p class="col__tag">India operations</p><h3>Tamil Nadu, India</h3><p>Regional educational partnerships, engineering cohort delivery, and technical curriculum integration across higher education colleges.</p></article>
+          <article class="col"><p class="col__tag">UAE / Middle East</p><h3>Dubai, UAE</h3><p>International partnership exploration adhering to UAE/Dubai local market needs and educational regulatory guidelines.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div>
+          <a class="brand" href="/"><img src="/assets/logo-white.png" width="831" height="140" alt="PotentialU Education"></a>
+          <p>An international education and skills brand helping 15–25 year olds build real skills, prove what they can do, and step into the world prepared and confident.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="/schools">Schools &amp; Universities Track</a></li>
+            <li><a href="/bcs-tech10">BCS Tech10 for Industry</a></li>
+            <li><a href="/students">Student Platform &amp; The U</a></li>
+            <li><a href="/rolefinch/">Rolefinch Job Search App</a></li>
+            <li><a href="/about">About Us &amp; Leadership</a></li>
+            <li><a href="/contact">Contact &amp; Enquiries</a></li>
           </ul>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Founders Leadership Section -->
-  <section style="background:rgba(10,17,40,0.6);border-top:1px solid var(--gold-border);border-bottom:1px solid var(--gold-border);padding:5rem 0;">
-    <div class="container">
-      <div style="text-align:center;max-width:44rem;margin:0 auto 3.5rem;">
-        <span class="eyebrow" style="justify-content:center;">Executive Leadership</span>
-        <h2 style="font-family:'Space Grotesk';font-size:2.25rem;font-weight:800;margin-bottom:1rem;">
-          Meet the Founders
-        </h2>
-        <p style="color:var(--text-muted);font-size:1.05rem;">
-          Our leadership combines UK educational governance and careers architecture with international curriculum engineering and institutional delivery.
-        </p>
-      </div>
-
-      <div class="grid-2" style="max-width:64rem;margin:0 auto;">
-        <!-- Aly Lalji -->
-        <div class="highlight-box" style="display:flex;flex-direction:column;align-items:center;text-align:center;padding:3rem 2rem;">
-          <div style="position:relative;margin-bottom:1.5rem;">
-            <img src="/assets/aly-lalji.png" alt="Aly Lalji" style="width:160px;height:160px;border-radius:50%;object-fit:cover;border:3px solid var(--gold-primary);box-shadow:0 8px 30px rgba(229,193,88,0.25);" />
-            <span style="position:absolute;bottom:4px;right:4px;background:#0077b5;color:#fff;border-radius:50%;width:32px;height:32px;display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:bold;">in</span>
-          </div>
-          <h3 style="font-family:'Space Grotesk';font-size:1.6rem;font-weight:700;margin-bottom:0.25rem;">Aly Lalji</h3>
-          <div style="font-family:'Space Mono';font-size:0.85rem;color:var(--gold-primary);margin-bottom:1.25rem;letter-spacing:0.05em;">
-            Co-Founder & Director of UK
-          </div>
-          <p style="color:var(--text-muted);font-size:0.925rem;line-height:1.6;margin-bottom:1.5rem;">
-            Leading PotentialU’s UK governance, schools and FE college strategy, and Gatsby Benchmarks integration. Aly spearheads institutional relations across English trusts and regional education authorities.
-          </p>
-          <a href="https://www.linkedin.com/in/aly-lalji/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm" style="width:100%;max-width:240px;">
-            Connect on LinkedIn →
-          </a>
-        </div>
-
-        <!-- Ben Mishal -->
-        <div class="highlight-box" style="display:flex;flex-direction:column;align-items:center;text-align:center;padding:3rem 2rem;">
-          <div style="position:relative;margin-bottom:1.5rem;">
-            <img src="/assets/ben-mishal-headshot.jpg" alt="Ben Mishal" style="width:160px;height:160px;border-radius:50%;object-fit:cover;border:3px solid var(--gold-primary);box-shadow:0 8px 30px rgba(229,193,88,0.25);" />
-            <span style="position:absolute;bottom:4px;right:4px;background:#0077b5;color:#fff;border-radius:50%;width:32px;height:32px;display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:bold;">in</span>
-          </div>
-          <h3 style="font-family:'Space Grotesk';font-size:1.6rem;font-weight:700;margin-bottom:0.25rem;">Ben Mishal</h3>
-          <div style="font-family:'Space Mono';font-size:0.85rem;color:var(--gold-primary);margin-bottom:1.25rem;letter-spacing:0.05em;">
-            Co-Founder & Director of India
-          </div>
-          <p style="color:var(--text-muted);font-size:0.925rem;line-height:1.6;margin-bottom:1.5rem;">
-            Overseeing curriculum engineering, international college partnerships, and delivery architecture across India and emerging global hubs. Ben coordinates the technical bridge between students and tech industry standards.
-          </p>
-          <a href="https://www.linkedin.com/in/ben-mishal-b-s-2bb928169/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm" style="width:100%;max-width:240px;">
-            Connect on LinkedIn →
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Registered Footprint & Offices -->
-  <section class="section" style="padding:5rem 0;">
-    <div class="container">
-      <div style="text-align:center;max-width:44rem;margin:0 auto 3.5rem;">
-        <span class="eyebrow" style="justify-content:center;">Global Presence</span>
-        <h2 style="font-family:'Space Grotesk';font-size:2.25rem;font-weight:800;margin-bottom:1rem;">
-          Operational Hubs
-        </h2>
-        <p style="color:var(--text-muted);font-size:1.05rem;">
-          Providing direct on-the-ground support to institutions and students across three regions.
-        </p>
-      </div>
-
-      <div class="grid-3">
-        <div class="highlight-box">
-          <div class="badge-tag" style="margin-bottom:1rem;">UK Headquarters</div>
-          <h3 style="font-family:'Space Grotesk';font-size:1.3rem;font-weight:700;margin-bottom:0.5rem;">Guildford, Surrey</h3>
-          <p style="color:var(--text-muted);font-size:0.875rem;line-height:1.6;margin-bottom:1rem;">
-            220 Bushy Hill Drive, Guildford, GU1 2UT, United Kingdom.<br />
-            Registered in England & Wales (No. 17184439). Curriculum oversight and BCS pathway standards.
-          </p>
-        </div>
-
-        <div class="highlight-box">
-          <div class="badge-tag badge-tag-cyan" style="margin-bottom:1rem;">India Operations</div>
-          <h3 style="font-family:'Space Grotesk';font-size:1.3rem;font-weight:700;margin-bottom:0.5rem;">Tamil Nadu, India</h3>
-          <p style="color:var(--text-muted);font-size:0.875rem;line-height:1.6;margin-bottom:1rem;">
-            Regional educational partnerships, engineering cohort delivery, and technical curriculum integration across higher education colleges.
-          </p>
-        </div>
-
-        <div class="highlight-box">
-          <div class="badge-tag" style="margin-bottom:1rem;">UAE / Middle East</div>
-          <h3 style="font-family:'Space Grotesk';font-size:1.3rem;font-weight:700;margin-bottom:0.5rem;">Dubai, UAE</h3>
-          <p style="color:var(--text-muted);font-size:0.875rem;line-height:1.6;margin-bottom:1rem;">
-            International partnership exploration adhering to UAE/Dubai local market needs and educational regulatory guidelines.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer style="background:#02050E;border-top:1px solid var(--gold-border);padding:4rem 0 2rem;">
-    <div class="container">
-      <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));gap:2.5rem;margin-bottom:3rem;">
         <div>
-          <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:1rem;">
-            <img src="/assets/logo.jpg" alt="PotentialU Logo" style="height:2rem;border-radius:4px;border:1px solid rgba(212,175,55,0.3);" />
-            <span style="font-family:'Space Grotesk';font-weight:700;letter-spacing:0.15em;text-transform:uppercase;">PotentialU</span>
-          </div>
-          <p style="font-size:0.875rem;color:var(--text-muted);line-height:1.6;margin-bottom:1.5rem;">
-            International education and skills organisation bridging academia, portfolio proof, and real-world employer demand.
-          </p>
-          <div style="font-size:0.8rem;color:var(--text-dim);font-family:'Space Mono';">
-            PotentialU Education Ltd<br />
-            Company No. 17184439 (England & Wales)
-          </div>
-        </div>
-
-        <div>
-          <h4 style="font-family:'Space Mono';font-size:0.75rem;text-transform:uppercase;letter-spacing:0.2em;color:var(--gold-primary);margin-bottom:1.25rem;">Website Navigation</h4>
-          <ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:0.6rem;font-size:0.875rem;">
-            <li><a href="/" style="color:var(--text-sub);text-decoration:none;">Home</a></li>
-            <li><a href="/schools" style="color:var(--text-sub);text-decoration:none;">Schools & Colleges</a></li>
-            <li><a href="/bcs-tech10" style="color:var(--text-sub);text-decoration:none;">BCS Tech10 & Industry</a></li>
-            <li><a href="/students" style="color:var(--text-sub);text-decoration:none;">Student Platform</a></li>
-            <li><a href="/about" style="color:var(--gold-primary);text-decoration:none;font-weight:600;">About Us</a></li>
-            <li><a href="/contact" style="color:var(--text-sub);text-decoration:none;">Contact & Enquiries</a></li>
+          <h4>Downloads &amp; links</h4>
+          <ul>
+            <li><a href="/assets/PotentialU-Institutional-Partnership-Overview.pdf" download>Partnership Deck (PDF)</a></li>
+            <li><a href="/assets/PotentialU-At-A-Glance.pdf" download>At A Glance (PDF)</a></li>
+            <li><a href="https://test.potentialu.education/auth" target="_blank" rel="noopener noreferrer">Waiting List Portal</a></li>
+            <li><a href="https://test.potentialu.education/pilot" target="_blank" rel="noopener noreferrer">Portfolio Pilot Page</a></li>
           </ul>
         </div>
-
         <div>
-          <h4 style="font-family:'Space Mono';font-size:0.75rem;text-transform:uppercase;letter-spacing:0.2em;color:var(--gold-primary);margin-bottom:1.25rem;">Key Resources</h4>
-          <ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:0.6rem;font-size:0.875rem;">
-            <li><a href="/assets/PotentialU-Institutional-Partnership-Overview.pdf" download style="color:var(--text-sub);text-decoration:none;">Institutional Deck (PDF)</a></li>
-            <li><a href="/assets/PotentialU-At-A-Glance.pdf" download style="color:var(--text-sub);text-decoration:none;">At A Glance Guide (PDF)</a></li>
-            <li><a href="/contact" style="color:var(--text-sub);text-decoration:none;">Partner With Us</a></li>
-            <li><a href="/admin.html" style="color:var(--text-dim);text-decoration:none;">Internal Portal</a></li>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:info@potentialu.co.uk">info@potentialu.co.uk</a></li>
+            <li><a href="/admin.html">Admin Portal</a></li>
           </ul>
-        </div>
-
-        <div>
-          <h4 style="font-family:'Space Mono';font-size:0.75rem;text-transform:uppercase;letter-spacing:0.2em;color:var(--gold-primary);margin-bottom:1.25rem;">Registered Office & Contact</h4>
-          <p style="font-size:0.875rem;color:var(--text-muted);line-height:1.6;margin-bottom:0.75rem;">
-            220 Bushy Hill Drive, Guildford, Surrey, GU1 2UT, United Kingdom
-          </p>
-          <p style="font-size:0.875rem;color:var(--text-muted);line-height:1.6;margin-bottom:1rem;">
-            International Hubs: Tamil Nadu, India · Dubai, UAE
-          </p>
-          <a href="mailto:info@potentialu.co.uk" style="color:var(--gold-primary);font-size:0.875rem;text-decoration:none;font-weight:600;">info@potentialu.co.uk</a>
+          <p style="margin-top:1rem;">UK · India · UAE</p>
         </div>
       </div>
-
-      <div style="border-top:1px solid rgba(255,255,255,0.06);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;font-size:0.75rem;color:var(--text-dim);">
-        <div>&copy; 2026 PotentialU Education Ltd. All rights reserved.</div>
-        <div style="display:flex;gap:1.5rem;">
-          <span>Aly Lalji — Co-Founder & Director of UK</span>
-          <span>Ben Mishal — Co-Founder & Director of India</span>
-        </div>
+      <div class="footer__bottom">
+        <span>© 2026 PotentialU Education Ltd. Registered in England &amp; Wales (Company No. 17184439). · <a href="/credits.html">Photographs via Wikimedia Commons</a></span>
+        <span>Aly Lalji, Co-Founder &amp; Director of UK · Ben Mishal, Co-Founder &amp; Director of India</span>
       </div>
     </div>
   </footer>
 
-  <script>
-    // Mobile Drawer Toggle
-    const menuBtn = document.getElementById('mobile-menu-btn');
-    const drawer = document.getElementById('mobile-drawer');
-    if (menuBtn && drawer) {
-      menuBtn.addEventListener('click', () => {
-        drawer.classList.toggle('open');
-      });
-    }
-  </script>
-
-  <script>
-    // Header Glassmorphism Scroll Effect
-    window.addEventListener('scroll', () => {
-      const nav = document.getElementById('navbar');
-      if (nav) {
-        if (window.scrollY > 20) {
-          nav.classList.add('scrolled');
-        } else {
-          nav.classList.remove('scrolled');
-        }
-      }
-    }, { passive: true });
-
-    // Animated Mobile Toggle
-    // (menuBtn and drawer are declared in the script above; declaring them again stopped this
-    // whole block from running, so the scrolled header, this icon and the reveals never worked)
-    if (typeof menuBtn !== 'undefined' && menuBtn && drawer) {
-      menuBtn.setAttribute('aria-expanded', 'false');
-      menuBtn.addEventListener('click', () => {
-        menuBtn.classList.toggle('active', drawer.classList.contains('open'));
-        menuBtn.setAttribute('aria-expanded', String(drawer.classList.contains('open')));
-      });
-    }
-
-    // Snappy Scroll-Reveal Observer
-    if ('IntersectionObserver' in window) {
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('active');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-
-      document.querySelectorAll('.pillar-card, .step-card, .region-card, .highlight-box, .competency-card, .founder-card, .section-header').forEach(el => {
-        el.classList.add('reveal');
-        observer.observe(el);
-      });
-    }
-  </script>
-
+  <script src="/assets/site.js"></script>
   <script type="module" src="/assets/kit/motion/motion.js"></script>
+  <script type="module" src="/assets/kit/moments/moments.js"></script>
 </body>
 </html>

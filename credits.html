@@ -1,29 +1,110 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-type="service" data-motion>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#050914" />
   <title>Photograph credits | PotentialU Education</title>
   <meta name="description" content="Credits and licences for the photographs used on the PotentialU Education website." />
   <meta name="robots" content="noindex" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
+  <meta name="theme-color" content="#F7F3EC" />
+  <meta name="site-kind" content="other"><meta name="page-type" content="service">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..600,0..100;1,9..144,400..600,0..100&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="stylesheet" href="/assets/kit/motion/motion.css" />
+  <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
-  <main id="main-content" class="container" style="padding:8rem 1.5rem 5rem;max-width:46rem;">
-    <p><a href="/" style="color:var(--gold-primary);">← Back to PotentialU Education</a></p>
-    <h1 class="section-title" style="margin-top:1.5rem;">Photograph credits</h1>
-    <p class="section-description">The region photographs on our homepage come from Wikimedia Commons and are used under these licences.</p>
-    <ul style="margin-top:2rem;display:grid;gap:1rem;list-style:none;color:var(--text-sub);line-height:1.6;">
-      <li><strong style="color:var(--text-white);">United Kingdom:</strong> The City of London, by <a style="color:var(--gold-primary);" href="https://commons.wikimedia.org/wiki/File:The_City_of_London_2026-01-30.jpg">jacquemart</a>, <a style="color:var(--gold-primary);" href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
-      <li><strong style="color:var(--text-white);">India:</strong> Bandra–Worli Sea Link, Mumbai, by <a style="color:var(--gold-primary);" href="https://commons.wikimedia.org/wiki/File:Bandra_worli_sealink%E0%B4%AC%E0%B4%BE%E0%B4%A8%E0%B5%8D%E0%B4%A6%E0%B5%8D%E0%B4%B0-%E0%B4%B5%E0%B5%BC%E0%B4%B3%E0%B4%BF_%E0%B4%95%E0%B4%9F%E0%B5%BD%E0%B4%AA%E0%B4%BE%E0%B4%B2%E0%B4%82.JPG">Arjuncm3</a>, <a style="color:var(--gold-primary);" href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
-      <li><strong style="color:var(--text-white);">United Arab Emirates:</strong> Dubai skyline with the Burj Khalifa, by <a style="color:var(--gold-primary);" href="https://commons.wikimedia.org/wiki/File:Dubai_Skyline_mit_Burj_Khalifa_(18241030269).jpg">Tim Reckmann</a>, <a style="color:var(--gold-primary);" href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
-    </ul>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/logo-navy.png" width="831" height="140" alt="PotentialU Education"></a>
+      <nav class="nav" aria-label="Main">
+        <a href="/schools">Schools</a>
+        <a href="/bcs-tech10">BCS Tech10</a>
+        <a href="/students">Students</a>
+        <a href="/rolefinch/">Rolefinch</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+      </nav>
+      <a class="btn btn--primary" href="/contact">Partner with us</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 17h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div class="drawer" id="drawer">
+      <a href="/schools">Schools &amp; Colleges</a>
+      <a href="/bcs-tech10">BCS Tech10 &amp; Industry</a>
+      <a href="/students">Student Platform</a>
+      <a href="/rolefinch/">Rolefinch Job Search</a>
+      <a href="/about">About Us</a>
+      <a href="/contact">Contact</a>
+      <a class="btn btn--primary" href="/contact">Partner with us</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="subhero" aria-labelledby="hero-h">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Photograph credits</span></nav>
+        <h1 id="hero-h">Photograph credits</h1>
+        <p class="lead">The photographs of London, Mumbai and Dubai on our website come from Wikimedia Commons and are used under these licences.</p>
+        <ul class="rows" style="margin-top:2.5rem;max-width:46rem;">
+          <li><span class="rows__n">UK</span><div><h3>The City of London</h3><p>By <a class="link" href="https://commons.wikimedia.org/wiki/File:The_City_of_London_2026-01-30.jpg">jacquemart</a>, <a class="link" href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></p></div></li>
+          <li><span class="rows__n">IN</span><div><h3>Bandra–Worli Sea Link, Mumbai</h3><p>By <a class="link" href="https://commons.wikimedia.org/wiki/File:Bandra_worli_sealink%E0%B4%AC%E0%B4%BE%E0%B4%A8%E0%B5%8D%E0%B4%A6%E0%B5%8D%E0%B4%B0-%E0%B4%B5%E0%B5%BC%E0%B4%B3%E0%B4%BF_%E0%B4%95%E0%B4%9F%E0%B5%BD%E0%B4%AA%E0%B4%BE%E0%B4%B2%E0%B4%82.JPG">Arjuncm3</a>, <a class="link" href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></p></div></li>
+          <li><span class="rows__n">AE</span><div><h3>Dubai skyline with the Burj Khalifa</h3><p>By <a class="link" href="https://commons.wikimedia.org/wiki/File:Dubai_Skyline_mit_Burj_Khalifa_(18241030269).jpg">Tim Reckmann</a>, <a class="link" href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></p></div></li>
+        </ul>
+      </div>
+    </section>
   </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div>
+          <a class="brand" href="/"><img src="/assets/logo-white.png" width="831" height="140" alt="PotentialU Education"></a>
+          <p>An international education and skills brand helping 15–25 year olds build real skills, prove what they can do, and step into the world prepared and confident.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="/schools">Schools &amp; Universities Track</a></li>
+            <li><a href="/bcs-tech10">BCS Tech10 for Industry</a></li>
+            <li><a href="/students">Student Platform &amp; The U</a></li>
+            <li><a href="/rolefinch/">Rolefinch Job Search App</a></li>
+            <li><a href="/about">About Us &amp; Leadership</a></li>
+            <li><a href="/contact">Contact &amp; Enquiries</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Downloads &amp; links</h4>
+          <ul>
+            <li><a href="/assets/PotentialU-Institutional-Partnership-Overview.pdf" download>Partnership Deck (PDF)</a></li>
+            <li><a href="/assets/PotentialU-At-A-Glance.pdf" download>At A Glance (PDF)</a></li>
+            <li><a href="https://test.potentialu.education/auth" target="_blank" rel="noopener noreferrer">Waiting List Portal</a></li>
+            <li><a href="https://test.potentialu.education/pilot" target="_blank" rel="noopener noreferrer">Portfolio Pilot Page</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:info@potentialu.co.uk">info@potentialu.co.uk</a></li>
+            <li><a href="/admin.html">Admin Portal</a></li>
+          </ul>
+          <p style="margin-top:1rem;">UK · India · UAE</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 PotentialU Education Ltd. Registered in England &amp; Wales (Company No. 17184439). · <a href="/credits.html">Photographs via Wikimedia Commons</a></span>
+        <span>Aly Lalji, Co-Founder &amp; Director of UK · Ben Mishal, Co-Founder &amp; Director of India</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/site.js"></script>
+  <script type="module" src="/assets/kit/motion/motion.js"></script>
 </body>
 </html>

@@ -3,7 +3,6 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#050914" />
   <title>Contact & Partnerships | PotentialU Education</title>
   <meta name="description" content="Get in touch with PotentialU Education. Connect with our UK, India, and UAE leadership for school/university partnerships, BCS Tech10 enterprise briefs, and student enquiries." />
   <meta name="keywords" content="Contact PotentialU, PotentialU Education UK, university partnerships contact, tech talent contact, Guildford edtech" />
@@ -42,367 +41,148 @@
     }
   }
   </script>
-
+  <meta name="theme-color" content="#F7F3EC" />
+  <meta name="site-kind" content="other"><meta name="page-type" content="service">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/style.css" />
-  <meta name="site-kind" content="other"><meta name="page-type" content="service">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..600,0..100;1,9..144,400..600,0..100&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/site.css" />
   <link rel="stylesheet" href="/assets/kit/motion/motion.css" />
   <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- Navigation -->
-    <header id="navbar">
-    <div class="nav-inner">
-      <a href="/" class="nav-brand" title="PotentialU Education">
-        <img src="/assets/logo.jpg" alt="PotentialU Education" class="nav-logo-img" />
-      </a>
-
-      <ul class="nav-links">
-        <li><a href="/schools" class="">Schools</a></li>
-        <li><a href="/bcs-tech10" class="">BCS Tech10</a></li>
-        <li><a href="/students" class="">Students</a></li>
-        <li><a href="/rolefinch/" class="">Rolefinch</a></li>
-        <li><a href="/about" class="">About</a></li>
-        <li><a href="/contact" class="active">Contact</a></li>
-      </ul>
-
-      <div class="nav-actions">
-        <a href="/contact" class="btn btn-gold btn-sm">Partner With Us</a>
-        <button id="mobile-menu-btn" class="mobile-toggle" aria-label="Toggle navigation menu">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/logo-navy.png" width="831" height="140" alt="PotentialU Education"></a>
+      <nav class="nav" aria-label="Main">
+        <a href="/schools">Schools</a>
+        <a href="/bcs-tech10">BCS Tech10</a>
+        <a href="/students">Students</a>
+        <a href="/rolefinch/">Rolefinch</a>
+        <a href="/about">About</a>
+        <a href="/contact" aria-current="page">Contact</a>
+      </nav>
+      <a class="btn btn--primary" href="/contact">Partner with us</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 17h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div class="drawer" id="drawer">
+      <a href="/schools">Schools &amp; Colleges</a>
+      <a href="/bcs-tech10">BCS Tech10 &amp; Industry</a>
+      <a href="/students">Student Platform</a>
+      <a href="/rolefinch/">Rolefinch Job Search</a>
+      <a href="/about">About Us</a>
+      <a href="/contact" aria-current="page">Contact</a>
+      <a class="btn btn--primary" href="/contact">Partner with us</a>
     </div>
   </header>
 
-  <!-- Mobile Drawer -->
-    <div id="mobile-drawer" class="mobile-drawer">
-    <a href="/" class="mobile-link">Home</a>
-    <a href="/schools" class="mobile-link ">Schools & Colleges</a>
-    <a href="/bcs-tech10" class="mobile-link ">BCS Tech10 & Industry</a>
-    <a href="/students" class="mobile-link ">Student Platform</a>
-    <a href="/rolefinch/" class="mobile-link ">Rolefinch Job Search</a>
-    <a href="/about" class="mobile-link ">About Us</a>
-    <a href="/contact" class="mobile-link active">Contact</a>
-    <div style="margin-top:1.5rem;">
-      <a href="/contact" class="btn btn-gold" style="width:100%;text-align:center;">Partner With Us</a>
-    </div>
-  </div>v>
-
-  <!-- Subpage Hero -->
-  <span id="main-content" tabindex="-1"></span>
-  <header class="subpage-hero hero" data-enter>
-    <div class="container">
-      <div class="subpage-hero-inner">
-        <div class="breadcrumb">
-          <a href="/">Home</a>
-          <span class="breadcrumb-sep">/</span>
-          <span>Contact</span>
-        </div>
-        <span class="eyebrow">Start a Conversation</span>
-        <h1 class="subpage-title">
-          Let’s Build the Future of <span class="text-gold-gradient">Tech Education</span> Together
-        </h1>
-        <p class="subpage-desc">
-          Whether you represent an educational institution, a company seeking pre-assessed junior tech talent, or a young person ready to build a verified portfolio — we want to hear from you.
-        </p>
+  <main id="main">
+    <section class="subhero" data-enter aria-labelledby="hero-h">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Contact</span></nav>
+        <p class="kicker">Start a conversation</p>
+        <h1 id="hero-h">Let’s build the future of tech education <em>together</em></h1>
+        <p class="lead">Whether you represent an educational institution, a company seeking pre-assessed junior tech talent, or a young person ready to build a verified portfolio, we want to hear from you.</p>
       </div>
-    </div>
-  </header>
+    </section>
 
-  <!-- Contact Form & Info Grid -->
-  <section id="contact-hub" class="section" style="padding:5rem 0;">
-    <div class="container">
-      <div class="grid-2" style="align-items:flex-start;">
-        <!-- Left: Details & Offices -->
-        <div>
-          <span class="eyebrow">Direct Touchpoints</span>
-          <h2 style="font-family:'Space Grotesk';font-size:2.25rem;font-weight:800;margin-bottom:1.25rem;">
-            How We Can Collaborate
-          </h2>
-          <p style="color:var(--text-muted);font-size:1.05rem;line-height:1.7;margin-bottom:2.5rem;">
-            Our direct team monitors incoming inquiries daily. Institutional proposals and employer briefs receive initial feedback within 24 business hours.
-          </p>
-
-          <div style="display:flex;flex-direction:column;gap:1.5rem;margin-bottom:3rem;">
-            <!-- HQ -->
-            <div style="background:var(--bg-mid);border:1px solid var(--gold-border);border-radius:1rem;padding:1.5rem;">
-              <div class="badge-tag" style="margin-bottom:0.75rem;">UK Registered Office & HQ</div>
-              <h4 style="font-family:'Space Grotesk';font-size:1.15rem;font-weight:700;margin-bottom:0.5rem;">PotentialU Education Ltd</h4>
-              <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.6;margin-bottom:0.5rem;">
-                220 Bushy Hill Drive, Guildford, Surrey, GU1 2UT, United Kingdom<br />
-                Company No. 17184439 (England & Wales)
-              </p>
-              <div style="font-size:0.85rem;color:var(--text-sub);">
-                Lead Director: <strong style="color:var(--text-white);">Aly Lalji</strong> (Co-Founder & Director of UK)
-              </div>
-            </div>
-
-            <!-- India Hub -->
-            <div style="background:var(--bg-mid);border:1px solid var(--gold-border);border-radius:1rem;padding:1.5rem;">
-              <div class="badge-tag badge-tag-cyan" style="margin-bottom:0.75rem;">India Operations</div>
-              <h4 style="font-family:'Space Grotesk';font-size:1.15rem;font-weight:700;margin-bottom:0.5rem;">College Programmes & Tech Delivery</h4>
-              <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.6;margin-bottom:0.5rem;">
-                Tamil Nadu, India — Working directly with Indian engineering and computing colleges.
-              </p>
-              <div style="font-size:0.85rem;color:var(--text-sub);">
-                Lead Director: <strong style="color:var(--text-white);">Ben Mishal</strong> (Co-Founder & Director of India)
-              </div>
-            </div>
-
-            <!-- Email -->
-            <div style="background:rgba(229,193,88,0.06);border:1px solid rgba(229,193,88,0.3);border-radius:1rem;padding:1.5rem;">
-              <span style="font-family:'Space Mono';font-size:0.75rem;text-transform:uppercase;letter-spacing:0.15em;color:var(--gold-primary);display:block;margin-bottom:0.25rem;">General Inquiries & Press</span>
-              <a href="mailto:info@potentialu.co.uk" style="color:var(--text-white);font-size:1.2rem;font-weight:700;text-decoration:none;font-family:'Space Grotesk';">info@potentialu.co.uk</a>
-              <p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.5rem;">All incoming messages are securely routed to our direct management team.</p>
-            </div>
+    <section class="section band--paper2" id="contact-hub" aria-labelledby="collab-h">
+      <div class="wrap contact">
+        <div class="contact__info">
+          <div>
+            <p class="kicker">Direct touchpoints</p>
+            <h2 class="h2" id="collab-h">How we can collaborate</h2>
+            <p class="lead" style="margin-top:1.25rem;">Our direct team monitors incoming inquiries daily. Institutional proposals and employer briefs receive initial feedback within 24 business hours.</p>
+          </div>
+          <div class="contact__block">
+            <p class="col__tag">UK registered office &amp; HQ</p>
+            <h3>PotentialU Education Ltd</h3>
+            <p>220 Bushy Hill Drive, Guildford, Surrey, GU1 2UT, United Kingdom<br>Company No. 17184439 (England &amp; Wales)<br>Lead director: Aly Lalji (Co-Founder &amp; Director of UK)</p>
+          </div>
+          <div class="contact__block">
+            <p class="col__tag">India operations</p>
+            <h3>College programmes &amp; tech delivery</h3>
+            <p>Tamil Nadu, India. Working directly with Indian engineering and computing colleges.<br>Lead director: Ben Mishal (Co-Founder &amp; Director of India)</p>
+          </div>
+          <div class="contact__block">
+            <p class="col__tag">General inquiries &amp; press</p>
+            <p><a class="link" href="mailto:info@potentialu.co.uk">info@potentialu.co.uk</a></p>
+            <p>All incoming messages are securely routed to our direct management team.</p>
           </div>
         </div>
-
-        <!-- Right: Multi-Track Contact Form -->
-        <div class="highlight-box">
-          <span class="eyebrow">Priority Dispatch</span>
-          <h3 style="font-family:'Space Grotesk';font-size:1.75rem;font-weight:700;margin-bottom:1rem;">Send an Enquiry</h3>
-          <p style="color:var(--text-muted);font-size:0.875rem;margin-bottom:1.5rem;">
-            Please select your track so we can route your message directly to the appropriate director.
-          </p>
-
-          <form id="contactPageForm" style="display:flex;flex-direction:column;gap:1.1rem;">
-            <div class="form-group">
-              <label class="form-label" for="trackSelection">I Am Contacting About *</label>
-              <select id="trackSelection" class="form-select" required>
-                <option value="School / College / University Partnership">Schools, Colleges & Universities (Curriculum / Gatsby / BCS)</option>
-                <option value="BCS Tech10 Enterprise & Hiring">BCS Tech10 for Employers (BridgED Briefs / Junior Hiring)</option>
-                <option value="Student Platform & The U">Student Platform & Waiting List (15–25 Year-Olds)</option>
-                <option value="International Hubs (India / UAE)">International Expansion (India / UAE Hubs)</option>
-                <option value="General & Press Enquiry">General / Other Enquiry</option>
-              </select>
+        <div class="form-card">
+          <p class="kicker">Priority dispatch</p>
+          <h2>Send an enquiry</h2>
+          <p>Please select your track so we can route your message directly to the appropriate director.</p>
+          <form class="form" id="contactPageForm" data-send data-subject="New PotentialU Contact Enquiry">
+            <div class="field"><label for="contactTrack">I am contacting about *</label>
+              <select id="contactTrack" required data-key="cohortType"><option>Schools, Colleges &amp; Universities (Curriculum / Gatsby / BCS)</option><option>BCS Tech10 for Employers (BridgED Briefs / Junior Hiring)</option><option>Student Platform &amp; Waiting List (15–25 Year-Olds)</option><option>International Expansion (India / UAE Hubs)</option><option>General / Other Enquiry</option></select></div>
+            <div class="form-row">
+              <div class="field"><label for="cName">Your full name *</label><input id="cName" type="text" autocomplete="name" required data-key="contactName"></div>
+              <div class="field"><label for="cEmail">Email address *</label><input id="cEmail" type="email" autocomplete="email" required data-key="email"></div>
             </div>
-
-            <div class="form-row" style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
-              <div class="form-group">
-                <label class="form-label" for="contactFullName">Your Full Name *</label>
-                <input type="text" id="contactFullName" required class="form-input" placeholder="e.g. Aly Lalji / Dr. Smith" />
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="contactEmail">Email Address *</label>
-                <input type="email" id="contactEmail" required class="form-input" placeholder="name@institution.com" />
-              </div>
+            <div class="form-row">
+              <div class="field"><label for="cOrg">Organisation / institution</label><input id="cOrg" type="text" autocomplete="organization" data-key="institution"></div>
+              <div class="field"><label for="cCountry">Country / region</label>
+                <select id="cCountry" data-key="country"><option>United Kingdom</option><option>India</option><option>United Arab Emirates</option><option>Other International</option></select></div>
             </div>
-
-            <div class="form-row" style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
-              <div class="form-group">
-                <label class="form-label" for="contactOrg">Organisation / Institution</label>
-                <input type="text" id="contactOrg" class="form-input" placeholder="e.g. University of Surrey, Tech Corp Ltd" />
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="contactCountry">Country / Region</label>
-                <select id="contactCountry" class="form-select">
-                  <option value="United Kingdom">United Kingdom</option>
-                  <option value="India">India</option>
-                  <option value="United Arab Emirates">United Arab Emirates</option>
-                  <option value="Other International">Other International</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="form-group">
-              <label class="form-label" for="contactMessage">How Can We Help You? *</label>
-              <textarea id="contactMessage" required rows="4" class="form-textarea" placeholder="Please provide details about your institution, estimated student cohort, employer challenge brief, or timeline..."></textarea>
-            </div>
-
-            <button type="submit" id="submitContactBtn" class="btn btn-gold" style="width:100%;font-size:0.95rem;">
-              Submit Partnership Enquiry
-            </button>
-            <div id="contactFeedback" style="display:none;padding:1rem;border-radius:8px;text-align:center;font-size:0.875rem;"></div>
+            <div class="field"><label for="cMessage">How can we help you? *</label><textarea id="cMessage" required data-key="message"></textarea></div>
+            <button class="btn btn--primary" type="submit">Submit partnership enquiry</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
           </form>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- Footer -->
-  <footer style="background:#02050E;border-top:1px solid var(--gold-border);padding:4rem 0 2rem;">
-    <div class="container">
-      <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));gap:2.5rem;margin-bottom:3rem;">
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__grid">
         <div>
-          <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:1rem;">
-            <img src="/assets/logo.jpg" alt="PotentialU Logo" style="height:2rem;border-radius:4px;border:1px solid rgba(212,175,55,0.3);" />
-            <span style="font-family:'Space Grotesk';font-weight:700;letter-spacing:0.15em;text-transform:uppercase;">PotentialU</span>
-          </div>
-          <p style="font-size:0.875rem;color:var(--text-muted);line-height:1.6;margin-bottom:1.5rem;">
-            International education and skills organisation bridging academia, portfolio proof, and real-world employer demand.
-          </p>
-          <div style="font-size:0.8rem;color:var(--text-dim);font-family:'Space Mono';">
-            PotentialU Education Ltd<br />
-            Company No. 17184439 (England & Wales)
-          </div>
+          <a class="brand" href="/"><img src="/assets/logo-white.png" width="831" height="140" alt="PotentialU Education"></a>
+          <p>An international education and skills brand helping 15–25 year olds build real skills, prove what they can do, and step into the world prepared and confident.</p>
         </div>
-
         <div>
-          <h4 style="font-family:'Space Mono';font-size:0.75rem;text-transform:uppercase;letter-spacing:0.2em;color:var(--gold-primary);margin-bottom:1.25rem;">Website Navigation</h4>
-          <ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:0.6rem;font-size:0.875rem;">
-            <li><a href="/" style="color:var(--text-sub);text-decoration:none;">Home</a></li>
-            <li><a href="/schools" style="color:var(--text-sub);text-decoration:none;">Schools & Colleges</a></li>
-            <li><a href="/bcs-tech10" style="color:var(--text-sub);text-decoration:none;">BCS Tech10 & Industry</a></li>
-            <li><a href="/students" style="color:var(--text-sub);text-decoration:none;">Student Platform</a></li>
-            <li><a href="/about" style="color:var(--text-sub);text-decoration:none;">About Us</a></li>
-            <li><a href="/contact" style="color:var(--gold-primary);text-decoration:none;font-weight:600;">Contact & Enquiries</a></li>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="/schools">Schools &amp; Universities Track</a></li>
+            <li><a href="/bcs-tech10">BCS Tech10 for Industry</a></li>
+            <li><a href="/students">Student Platform &amp; The U</a></li>
+            <li><a href="/rolefinch/">Rolefinch Job Search App</a></li>
+            <li><a href="/about">About Us &amp; Leadership</a></li>
+            <li><a href="/contact">Contact &amp; Enquiries</a></li>
           </ul>
         </div>
-
         <div>
-          <h4 style="font-family:'Space Mono';font-size:0.75rem;text-transform:uppercase;letter-spacing:0.2em;color:var(--gold-primary);margin-bottom:1.25rem;">Key Resources</h4>
-          <ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:0.6rem;font-size:0.875rem;">
-            <li><a href="/assets/PotentialU-Institutional-Partnership-Overview.pdf" download style="color:var(--text-sub);text-decoration:none;">Institutional Deck (PDF)</a></li>
-            <li><a href="/assets/PotentialU-At-A-Glance.pdf" download style="color:var(--text-sub);text-decoration:none;">At A Glance Guide (PDF)</a></li>
-            <li><a href="/admin.html" style="color:var(--text-dim);text-decoration:none;">Internal Portal</a></li>
+          <h4>Downloads &amp; links</h4>
+          <ul>
+            <li><a href="/assets/PotentialU-Institutional-Partnership-Overview.pdf" download>Partnership Deck (PDF)</a></li>
+            <li><a href="/assets/PotentialU-At-A-Glance.pdf" download>At A Glance (PDF)</a></li>
+            <li><a href="https://test.potentialu.education/auth" target="_blank" rel="noopener noreferrer">Waiting List Portal</a></li>
+            <li><a href="https://test.potentialu.education/pilot" target="_blank" rel="noopener noreferrer">Portfolio Pilot Page</a></li>
           </ul>
         </div>
-
         <div>
-          <h4 style="font-family:'Space Mono';font-size:0.75rem;text-transform:uppercase;letter-spacing:0.2em;color:var(--gold-primary);margin-bottom:1.25rem;">Registered Office & Contact</h4>
-          <p style="font-size:0.875rem;color:var(--text-muted);line-height:1.6;margin-bottom:0.75rem;">
-            220 Bushy Hill Drive, Guildford, Surrey, GU1 2UT, United Kingdom
-          </p>
-          <p style="font-size:0.875rem;color:var(--text-muted);line-height:1.6;margin-bottom:1rem;">
-            International Hubs: Tamil Nadu, India · Dubai, UAE
-          </p>
-          <a href="mailto:info@potentialu.co.uk" style="color:var(--gold-primary);font-size:0.875rem;text-decoration:none;font-weight:600;">info@potentialu.co.uk</a>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:info@potentialu.co.uk">info@potentialu.co.uk</a></li>
+            <li><a href="/admin.html">Admin Portal</a></li>
+          </ul>
+          <p style="margin-top:1rem;">UK · India · UAE</p>
         </div>
       </div>
-
-      <div style="border-top:1px solid rgba(255,255,255,0.06);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;font-size:0.75rem;color:var(--text-dim);">
-        <div>&copy; 2026 PotentialU Education Ltd. All rights reserved.</div>
-        <div style="display:flex;gap:1.5rem;">
-          <span>Aly Lalji — Co-Founder & Director of UK</span>
-          <span>Ben Mishal — Co-Founder & Director of India</span>
-        </div>
+      <div class="footer__bottom">
+        <span>© 2026 PotentialU Education Ltd. Registered in England &amp; Wales (Company No. 17184439). · <a href="/credits.html">Photographs via Wikimedia Commons</a></span>
+        <span>Aly Lalji, Co-Founder &amp; Director of UK · Ben Mishal, Co-Founder &amp; Director of India</span>
       </div>
     </div>
   </footer>
 
-  <script>
-    // Mobile Drawer Toggle
-    const menuBtn = document.getElementById('mobile-menu-btn');
-    const drawer = document.getElementById('mobile-drawer');
-    if (menuBtn && drawer) {
-      menuBtn.addEventListener('click', () => {
-        drawer.classList.toggle('open');
-      });
-    }
-
-    // Form submission
-    const form = document.getElementById('contactPageForm');
-    const feedback = document.getElementById('contactFeedback');
-    const submitBtn = document.getElementById('submitContactBtn');
-
-    form.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      submitBtn.disabled = true;
-      submitBtn.textContent = 'Submitting Enquiry...';
-
-      const payload = {
-        id: 'ENQ-' + Math.floor(1000 + Math.random() * 9000),
-        institution: document.getElementById('contactOrg').value || 'Individual / General',
-        contactName: document.getElementById('contactFullName').value,
-        email: document.getElementById('contactEmail').value,
-        country: document.getElementById('contactCountry').value,
-        cohortType: document.getElementById('trackSelection').value,
-        message: document.getElementById('contactMessage').value,
-        pageSource: 'Contact Hub (/contact)',
-        date: new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }),
-        status: 'Pending'
-      };
-
-      // Save to localStorage for admin portal
-      try {
-        const stored = JSON.parse(localStorage.getItem('pu_enquiries') || '[]');
-        stored.unshift(payload);
-        localStorage.setItem('pu_enquiries', JSON.stringify(stored));
-      } catch (err) {
-        console.warn('Storage error', err);
-      }
-
-      // Send to benmishal@potentialu.co.uk via FormSubmit
-      try {
-        await fetch('https://formsubmit.co/ajax/benmishal@potentialu.co.uk', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-          body: JSON.stringify({
-            _subject: `New PotentialU Enquiry: [${payload.cohortType}] from ${payload.contactName}`,
-            _template: 'table',
-            _captcha: 'false',
-            "Inquiry Track": payload.cohortType,
-            "Contact Name": payload.contactName,
-            "Email": payload.email,
-            "Organisation": payload.institution,
-            "Country": payload.country,
-            "Message": payload.message,
-            "Submitted From": "potentialu.co.uk/contact"
-          })
-        });
-      } catch (err) {
-        console.warn('Email relay notice', err);
-      }
-
-      feedback.style.display = 'block';
-      feedback.style.background = 'rgba(52, 211, 153, 0.15)';
-      feedback.style.border = '1px solid #34D399';
-      feedback.style.color = '#34D399';
-      feedback.textContent = 'Thank you! Your message has been sent directly to our directors. We will be in touch within 24 hours.';
-      form.reset();
-      submitBtn.disabled = false;
-      submitBtn.textContent = 'Message Sent Successfully';
-    });
-  </script>
-
-  <script>
-    // Header Glassmorphism Scroll Effect
-    window.addEventListener('scroll', () => {
-      const nav = document.getElementById('navbar');
-      if (nav) {
-        if (window.scrollY > 20) {
-          nav.classList.add('scrolled');
-        } else {
-          nav.classList.remove('scrolled');
-        }
-      }
-    }, { passive: true });
-
-    // Animated Mobile Toggle
-    // (menuBtn and drawer are declared in the script above; declaring them again stopped this
-    // whole block from running, so the scrolled header, this icon and the reveals never worked)
-    if (typeof menuBtn !== 'undefined' && menuBtn && drawer) {
-      menuBtn.setAttribute('aria-expanded', 'false');
-      menuBtn.addEventListener('click', () => {
-        menuBtn.classList.toggle('active', drawer.classList.contains('open'));
-        menuBtn.setAttribute('aria-expanded', String(drawer.classList.contains('open')));
-      });
-    }
-
-    // Snappy Scroll-Reveal Observer
-    if ('IntersectionObserver' in window) {
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('active');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-
-      document.querySelectorAll('.pillar-card, .step-card, .region-card, .highlight-box, .competency-card, .founder-card, .section-header').forEach(el => {
-        el.classList.add('reveal');
-        observer.observe(el);
-      });
-    }
-  </script>
-
+  <script src="/assets/site.js"></script>
   <script type="module" src="/assets/kit/motion/motion.js"></script>
 </body>
 </html>

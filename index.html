@@ -3,7 +3,6 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#050914" />
   <title>PotentialU Education | UK & India Tech Skills, Universities & BCS Tech10</title>
   <meta name="description" content="PotentialU Education — Industry-aligned, employment-ready programmes for schools, universities, and companies across the UK, India and UAE. Accredited BCS Tech10 pathways and student portfolios." />
   <meta name="keywords" content="PotentialU, PotentialU Education, schools computing, university partnerships, BCS Tech10, BCS accreditation, student portfolio, UK, India, UAE, employability" />
@@ -122,968 +121,396 @@
     ]
   }
   </script>
-  
+  <meta name="theme-color" content="#F7F3EC" />
+  <meta name="site-kind" content="other"><meta name="page-type" content="service">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/style.css" />
-  <meta name="site-kind" content="other"><meta name="page-type" content="service">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..600,0..100;1,9..144,400..600,0..100&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/site.css" />
   <link rel="stylesheet" href="/assets/kit/motion/motion.css" />
   <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
   <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
-  <link rel="modulepreload" href="/assets/kit/moments/moments.js"><link rel="modulepreload" href="/assets/kit/moments/lib.js"><link rel="modulepreload" href="/assets/kit/moments/picture-develops/moment.js">
+  <link rel="modulepreload" href="/assets/kit/moments/moments.js"><link rel="modulepreload" href="/assets/kit/moments/lib.js"><link rel="modulepreload" href="/assets/kit/moments/word-highlight/moment.js">
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- =========================================
-       NAVBAR
-       ========================================= -->
-    <header id="navbar">
-    <div class="nav-inner">
-      <a href="/" class="nav-brand" title="PotentialU Education">
-        <img src="/assets/logo.jpg" alt="PotentialU Education" class="nav-logo-img" />
-      </a>
-
-      <ul class="nav-links">
-        <li><a href="/schools" class="">Schools</a></li>
-        <li><a href="/bcs-tech10" class="">BCS Tech10</a></li>
-        <li><a href="/students" class="">Students</a></li>
-        <li><a href="/rolefinch/" class="">Rolefinch</a></li>
-        <li><a href="/about" class="">About</a></li>
-        <li><a href="/contact" class="">Contact</a></li>
-      </ul>
-
-      <div class="nav-actions">
-        <a href="/contact" class="btn btn-gold btn-sm">Partner With Us</a>
-        <button id="mobile-menu-btn" class="mobile-toggle" aria-label="Toggle navigation menu">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/logo-navy.png" width="831" height="140" alt="PotentialU Education"></a>
+      <nav class="nav" aria-label="Main">
+        <a href="/schools">Schools</a>
+        <a href="/bcs-tech10">BCS Tech10</a>
+        <a href="/students">Students</a>
+        <a href="/rolefinch/">Rolefinch</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+      </nav>
+      <a class="btn btn--primary" href="/contact">Partner with us</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 17h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div class="drawer" id="drawer">
+      <a href="/schools">Schools &amp; Colleges</a>
+      <a href="/bcs-tech10">BCS Tech10 &amp; Industry</a>
+      <a href="/students">Student Platform</a>
+      <a href="/rolefinch/">Rolefinch Job Search</a>
+      <a href="/about">About Us</a>
+      <a href="/contact">Contact</a>
+      <a class="btn btn--primary" href="/contact">Partner with us</a>
     </div>
   </header>
 
-  <!-- Mobile Drawer -->
-    <div id="mobile-drawer" class="mobile-drawer">
-    <a href="/" class="mobile-link">Home</a>
-    <a href="/schools" class="mobile-link ">Schools & Colleges</a>
-    <a href="/bcs-tech10" class="mobile-link ">BCS Tech10 & Industry</a>
-    <a href="/students" class="mobile-link ">Student Platform</a>
-    <a href="/rolefinch/" class="mobile-link ">Rolefinch Job Search</a>
-    <a href="/about" class="mobile-link ">About Us</a>
-    <a href="/contact" class="mobile-link ">Contact</a>
-    <div style="margin-top:1.5rem;">
-      <a href="/contact" class="btn btn-gold" style="width:100%;text-align:center;">Partner With Us</a>
-    </div>
-  </div>v>
-
-<!-- =========================================
-       HERO (Universities First, Students Second)
-       ========================================= -->
-  <span id="main-content" tabindex="-1"></span>
-  <section id="hero" class="hero" data-enter>
-    <div class="hero-bg-layer" data-moment="picture-develops">
-      <img src="https://images.unsplash.com/photo-1687866394797-72d5e6606c70?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjB1bml2ZXJzaXR5JTIwbGVjdHVyZSUyMGhhbGwlMjBjYW1wdXMlMjBhcmNoaXRlY3R1cmVsZW58MHx8fHwxNzkxOTg0MzQ4fDA&ixlib=rb-4.1.0&q=85" alt="Campus Architecture" class="hero-bg-img" />
-      <div class="hero-vignette"></div>
-    </div>
-
-    <div class="hero-content">
-      <div class="hero-badge-container">
-        <span class="hero-badge">
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/></svg>
-          UK Headquarters · Guildford, Surrey
-        </span>
-        <span class="hero-badge">Expanding across UK · India · UAE</span>
-      </div>
-
-      <h1 class="hero-title">
-        Industry-aligned education.<br />
-        <span class="text-gold-gradient">Employment-ready graduates.</span>
-      </h1>
-
-      <p class="hero-subtext">
-        We partner with <strong>universities and colleges</strong> to co-design BCS-accredited, practical curricula that bridge academia and employer expectations. In parallel, our <strong>Student Platform</strong> gives 15–25 year-olds one trusted home base to build verified skills and launch their careers.
-      </p>
-
-      <div class="hero-cta-group">
-        <a href="#enquiry" class="btn btn-gold">
-          Explore Institutional Partnership
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
-        <a href="#video-overview" class="btn btn-ghost" style="border-color:var(--gold-primary);color:var(--gold-primary);">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-          Watch Overview Video
-        </a>
-
-      </div>
-
-      <p class="hero-student-links">
-        <span>Aged 15–25?</span>
-        <a href="https://test.potentialu.education/auth" target="_blank" rel="noopener noreferrer">Join the student waiting list</a>
-        <a href="https://test.potentialu.education/pilot" target="_blank" rel="noopener noreferrer">Try the pilot demo</a>
-      </p>
-
-      <!-- Quick Download Links -->
-      <div class="hero-downloads-bar">
-        <a href="assets/PotentialU-Institutional-Partnership-Overview.pdf" download class="hero-download-item">
-          <div class="hero-download-icon">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="12" y2="18"/><line x1="15" y1="15" x2="12" y2="18"/></svg>
-          </div>
-          <div>
-            <strong style="color:var(--text-white);display:block;">Partnership Overview PDF</strong>
-            <span>Complete institutional framework & commercial models</span>
-          </div>
-        </a>
-
-        <a href="assets/PotentialU-At-A-Glance.pdf" download class="hero-download-item">
-          <div class="hero-download-icon">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="12" y2="18"/><line x1="15" y1="15" x2="12" y2="18"/></svg>
-          </div>
-          <div>
-            <strong style="color:var(--text-white);display:block;">PotentialU At A Glance PDF</strong>
-            <span>Summary roadmap for schools, educators & students</span>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- =========================================
-       PROOF STRIP (quick facts)
-       ========================================= -->
-  <section id="proof" aria-label="PotentialU at a glance">
-    <div class="container">
-      <div class="proof-grid">
-        <div class="proof-item"><div class="proof-value">3 countries</div><p class="proof-label">Operating across the UK, India and the UAE</p></div>
-        <div class="proof-item"><div class="proof-value">BCS Tech10</div><p class="proof-label">10 foundational tech disciplines, aligned to BCS standards</p></div>
-        <div class="proof-item"><div class="proof-value">Ages 15–25</div><p class="proof-label">One Student Platform for skills, portfolio and live briefs</p></div>
-        <div class="proof-item"><div class="proof-value">Monthly</div><p class="proof-label">Free Beyond the Classroom career talks with industry leaders</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- =========================================
-       MARQUEE TICKER
-       ========================================= -->
-  <div id="marquee-section">
-    <div class="marquee-track">
-      <div class="marquee-item">United Kingdom <span class="marquee-dot">·</span></div>
-      <div class="marquee-item">India <span class="marquee-dot">·</span></div>
-      <div class="marquee-item">United Arab Emirates <span class="marquee-dot">·</span></div>
-      <div class="marquee-item">BCS Accreditation Pathway <span class="marquee-dot">·</span></div>
-      <div class="marquee-item">Industry-Aligned Curriculum <span class="marquee-dot">·</span></div>
-      <div class="marquee-item">Portfolio-Proven Skills <span class="marquee-dot">·</span></div>
-      <div class="marquee-item">Real Employer Briefs <span class="marquee-dot">·</span></div>
-      <div class="marquee-item">Ages 15–25 <span class="marquee-dot">·</span></div>
-      <!-- Duplicate for infinite loop -->
-      <div class="marquee-item">United Kingdom <span class="marquee-dot">·</span></div>
-      <div class="marquee-item">India <span class="marquee-dot">·</span></div>
-      <div class="marquee-item">United Arab Emirates <span class="marquee-dot">·</span></div>
-      <div class="marquee-item">BCS Accreditation Pathway <span class="marquee-dot">·</span></div>
-      <div class="marquee-item">Industry-Aligned Curriculum <span class="marquee-dot">·</span></div>
-      <div class="marquee-item">Portfolio-Proven Skills <span class="marquee-dot">·</span></div>
-      <div class="marquee-item">Real Employer Briefs <span class="marquee-dot">·</span></div>
-      <div class="marquee-item">Ages 15–25 <span class="marquee-dot">·</span></div>
-    </div>
-  </div>
-
-  <!-- =========================================
-       OFFICIAL VIDEO OVERVIEW
-       ========================================= -->
-  <section id="video-overview" style="background: var(--bg-card); border-top: 1px solid var(--gold-border); border-bottom: 1px solid var(--gold-border); padding: 6rem 0;">
-    <div class="container">
-      <div class="section-header" style="text-align: center; margin: 0 auto 3rem auto;">
-        <span class="eyebrow" style="justify-content: center;">Official Overview Video</span>
-        <h2 class="section-title">See PotentialU in <span class="text-gold-gradient">action.</span></h2>
-        <p class="section-description" style="margin: 0 auto; max-width: 40rem;">
-          Discover how our dual-track model bridges higher education curricula with verified employer outcomes across the UK, India, and the UAE.
-        </p>
-      </div>
-
-      <!-- Video Player Frame -->
-      <div class="video-glow-frame" style="max-width: 58rem; margin: 0 auto; background: #000;">
-        <video 
-          id="overviewPlayer"
-          controls 
-          playsinline 
-          preload="metadata"
-          poster="assets/logo.jpg"
-          style="width: 100%; display: block; aspect-ratio: 16 / 9; object-fit: contain; background: #050914;">
-          <source src="assets/potentialu-overview.mp4" type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
-      </div>
-
-      <!-- Quick Action Buttons Below Video -->
-      <div style="margin-top: 2.5rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; align-items: center;">
-        <a href="#enquiry" class="btn btn-gold btn-sm">
-          Discuss an Institutional Partnership
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
-        <a href="assets/PotentialU-Institutional-Partnership-Overview.pdf" download class="btn btn-ghost btn-sm">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          Download Partnership Deck (PDF)
-        </a>
-        <a href="https://test.potentialu.education/auth" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
-          Student Waiting List
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- =========================================
-       WHAT WE DO (Two Pillars)
-       ========================================= -->
-  <section id="pillars">
-    <div class="container">
-      <div class="section-header">
-        <span class="eyebrow">What We Do</span>
-        <h2 class="section-title">Two pillars. One journey from <span class="text-gold-gradient">learning to earning.</span></h2>
-        <p class="section-description">
-          We combine institutional academic rigour with direct student empowerment to build visible proof of competence that global employers trust.
-        </p>
-      </div>
-
-      <div class="pillars-grid">
-        <!-- PILLAR 01: INSTITUTIONAL PARTNERSHIPS -->
-        <article class="pillar-card">
-          <div class="pillar-watermark">01</div>
-          <div>
-            <p class="pillar-tag">Pillar 01 · For Universities & Colleges</p>
-            <h3 class="pillar-heading">Institutional Partnerships</h3>
-            <p class="pillar-desc">
-              Tailored programmes shaped around emerging technologies, regional industry demand, and institutional governance. We help your institution graduate students with demonstrable capability, verified portfolios, and immediate pathways into work.
-            </p>
-
-            <ul class="pillar-features">
-              <li class="pillar-feature-item">
-                <div class="pillar-icon-box">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-                </div>
-                <div class="pillar-feature-text">
-                  <strong>Industry-Aligned Curriculum:</strong> Co-designed and mapped directly to institutional learning outcomes and employment metrics.
-                </div>
-              </li>
-              <li class="pillar-feature-item">
-                <div class="pillar-icon-box">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                </div>
-                <div class="pillar-feature-text">
-                  <strong>BCS Accreditation Pathway:</strong> Direct route towards accreditation through BCS, The Chartered Institute for IT, offering recognised credentials and digital badges.
-                </div>
-              </li>
-              <li class="pillar-feature-item">
-                <div class="pillar-icon-box">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-                </div>
-                <div class="pillar-feature-text">
-                  <strong>Flexible Delivery Modes:</strong> Available online, on-campus, or blended to suit your scheduling, infrastructure, and faculty requirements.
-                </div>
-              </li>
-              <li class="pillar-feature-item">
-                <div class="pillar-icon-box">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                </div>
-                <div class="pillar-feature-text">
-                  <strong>Tailored Commercial Models:</strong> Flexible payment structuring arranged either directly through the institution or student-funded.
-                </div>
-              </li>
-            </ul>
-          </div>
-
-          <div class="pillar-bottom-cta">
-            <a href="assets/PotentialU-Institutional-Partnership-Overview.pdf" download class="btn btn-ghost btn-sm">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-              Download Partnership Deck (PDF)
-            </a>
-            <a href="/schools" class="btn btn-gold btn-sm">Explore Schools Track →</a>
-          </div>
-        </article>
-
-        <!-- PILLAR 02: THE STUDENT PLATFORM -->
-        <article class="pillar-card">
-          <div class="pillar-watermark">02</div>
-          <div>
-            <p class="pillar-tag">Pillar 02 · For 15–25 Year Olds</p>
-            <h3 class="pillar-heading">The Student Platform</h3>
-            <p class="pillar-desc">
-              One unified home base where young people cultivate practical life and career skills, assemble tangible proof of work, and connect with live employer briefs — creating a verified alternative to a CV that companies can actually trust.
-            </p>
-
-            <ul class="pillar-features">
-              <li class="pillar-feature-item">
-                <div class="pillar-icon-box">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-                </div>
-                <div class="pillar-feature-text">
-                  <strong>U Home Base & Portfolio:</strong> A dynamic digital portfolio displaying artifacts, projects, and feedback rather than unverified CV bullet points.
-                </div>
-              </li>
-              <li class="pillar-feature-item">
-                <div class="pillar-icon-box">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                </div>
-                <div class="pillar-feature-text">
-                  <strong>Beyond the Classroom:</strong> Free monthly career insight talks featuring real industry leaders, active since July 2026.
-                </div>
-              </li>
-              <li class="pillar-feature-item">
-                <div class="pillar-icon-box">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                </div>
-                <div class="pillar-feature-text">
-                  <strong>Mentoring & Peer Network:</strong> 1-on-1 guidance, group mentoring sessions, and active networking with practicing professionals.
-                </div>
-              </li>
-              <li class="pillar-feature-item">
-                <div class="pillar-icon-box">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
-                </div>
-                <div class="pillar-feature-text">
-                  <strong>BridgED Live Employer Briefs:</strong> Students execute real corporate project briefs under PotentialU coaching, proving capability in authentic workplace scenarios.
-                </div>
-              </li>
-            </ul>
-          </div>
-
-          <div class="pillar-bottom-cta">
-            <a href="assets/PotentialU-At-A-Glance.pdf" download class="btn btn-ghost btn-sm">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-              At A Glance (PDF)
-            </a>
-            <a href="/students" class="btn btn-gold btn-sm">Explore Student Platform →</a>
-          </div>
-        </article>
-
-        <!-- PILLAR 03: BCS TECH10 & ENTERPRISE -->
-        <article class="pillar-card" style="border-color:rgba(56,189,248,0.3);">
-          <div class="pillar-watermark" style="color:rgba(56,189,248,0.05);">03</div>
-          <div>
-            <p class="pillar-tag" style="color:var(--status-active);border-color:rgba(56,189,248,0.3);background:rgba(56,189,248,0.08);">Pillar 03 · For Employers & Industry</p>
-            <h3 class="pillar-heading">BCS Tech10 for Companies</h3>
-            <p class="pillar-desc">
-              Pre-assessed junior tech talent trained against BCS standards and tested on live employer briefs. Skip static CV screening and connect with candidates whose code and capability are already proven.
-            </p>
-
-            <ul class="pillar-features">
-              <li class="pillar-feature-item">
-                <div class="pillar-icon-box" style="border-color:rgba(56,189,248,0.4);color:var(--status-active);">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-                </div>
-                <div class="pillar-feature-text">
-                  <strong>10 Foundational Disciplines:</strong> Software engineering, cloud, cybersecurity, data pipelines, AI API integration, and agile delivery.
-                </div>
-              </li>
-              <li class="pillar-feature-item">
-                <div class="pillar-icon-box" style="border-color:rgba(56,189,248,0.4);color:var(--status-active);">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-                </div>
-                <div class="pillar-feature-text">
-                  <strong>BridgED Live Briefs:</strong> Submit challenges for cohorts to solve, and evaluate working repositories before inviting to interview.
-                </div>
-              </li>
-              <li class="pillar-feature-item">
-                <div class="pillar-icon-box" style="border-color:rgba(56,189,248,0.4);color:var(--status-active);">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                </div>
-                <div class="pillar-feature-text">
-                  <strong>Chartered Institute Standards:</strong> Accredited digital badging and strict adherence to the BCS Professional Code of Conduct.
-                </div>
-              </li>
-            </ul>
-          </div>
-
-          <div class="pillar-bottom-cta">
-            <a href="/bcs-tech10" class="btn btn-gold btn-sm">
-              Explore BCS Tech10 for Industry →
-            </a>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- =========================================
-       ROLEFINCH (job-search app for students and graduates)
-       ========================================= -->
-  <section id="rolefinch" style="border-top:1px solid var(--gold-border);">
-    <style>
-      #rolefinch .rf-grid { display:grid; gap:3rem; align-items:center; }
-      @media (min-width:1024px){ #rolefinch .rf-grid { grid-template-columns: 1fr 1.15fr; } }
-      #rolefinch .rf-steps { list-style:none; padding:0; margin:2rem 0; display:grid; gap:1.25rem; }
-      #rolefinch .rf-steps li { display:flex; gap:1rem; align-items:flex-start; color:var(--text-sub); line-height:1.6; }
-      #rolefinch .rf-num { flex:none; width:2rem; height:2rem; border-radius:999px; border:1px solid var(--gold-border); color:var(--gold-primary); font-family:'Space Mono',monospace; font-size:.8rem; display:grid; place-items:center; }
-      #rolefinch .rf-steps strong { color:var(--text-white); }
-      #rolefinch .rf-shot { border-radius:1.25rem; border:1px solid var(--gold-border); overflow:hidden; background:var(--bg-card); box-shadow:0 20px 40px rgba(0,0,0,.5); }
-      #rolefinch .rf-shot img { display:block; width:100%; height:auto; }
-      #rolefinch .rf-ctas { display:flex; flex-wrap:wrap; gap:.75rem; }
-      #rolefinch .rf-note { margin-top:1rem; font-size:.85rem; color:var(--text-dim); }
-    </style>
-    <div class="container">
-      <div class="rf-grid">
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" data-enter aria-labelledby="hero-h">
+      <div class="wrap hero__grid">
         <div>
-          <span class="eyebrow">Free Tool · Rolefinch</span>
-          <h2 class="section-title">Find UK jobs that can <span class="text-gold-gradient">sponsor your visa.</span></h2>
-          <p class="section-description">
-            Rolefinch is a desktop app from PotentialU for students and graduates job hunting in the UK. It searches the main job boards at once, matches each role to your CV, and marks the employers licensed by the Home Office to sponsor a Skilled Worker visa.
+          <p class="kicker">UK headquarters in Guildford · Expanding across the UK, India and the UAE</p>
+          <h1 id="hero-h">Industry-aligned education. <em>Employment-ready graduates.</em></h1>
+          <p class="lead">We partner with universities and colleges to co-design BCS-accredited, practical curricula that bridge academia and employer expectations. In parallel, our Student Platform gives 15–25 year-olds one trusted home base to build verified skills and launch their careers.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="#enquiry">Explore an institutional partnership</a>
+            <a class="btn btn--secondary" href="#video">Watch the overview video</a>
+          </div>
+          <p class="hero__students">Aged 15–25?
+            <a class="link" href="https://test.potentialu.education/auth" target="_blank" rel="noopener noreferrer">Join the student waiting list</a>
+            <a class="link" href="https://test.potentialu.education/pilot" target="_blank" rel="noopener noreferrer">Try the pilot demo</a>
           </p>
-          <ol class="rf-steps">
-            <li><span class="rf-num">1</span><span><strong>Upload your CV.</strong> Rolefinch reads your skills and suggests the job titles to search for.</span></li>
-            <li><span class="rf-num">2</span><span><strong>Pick your cities and switch on "UK sponsors only".</strong> Every result is checked against the official sponsor register.</span></li>
-            <li><span class="rf-num">3</span><span><strong>Apply with a tailored cover letter.</strong> Draft one for any job using a free Google Gemini key.</span></li>
-          </ol>
-          <div class="rf-ctas">
-            <a href="/rolefinch/" class="btn btn-gold">Get Rolefinch free →</a>
-            <a href="/rolefinch/#how" class="btn btn-ghost" style="border-color:var(--gold-primary);color:var(--gold-primary);">How it works</a>
-          </div>
-          <p class="rf-note">For Windows and Mac. Free trial included. Your CV stays on your own computer.</p>
-        </div>
-        <div class="rf-shot">
-          <img src="/assets/rolefinch-dashboard.webp" width="1440" height="900" loading="lazy" alt="The Rolefinch app listing data analyst jobs in London, each marked as a UK visa sponsor">
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- =========================================
-       PROCESS / ROADMAP (6 Steps)
-       ========================================= -->
-  <section id="process">
-    <div class="container">
-      <div class="section-header">
-        <span class="eyebrow">The Roadmap</span>
-        <h2 class="section-title">How we build your <span class="text-gold-gradient">partnership programme.</span></h2>
-        <p class="section-description">
-          A structured 6-step collaborative methodology ensuring academic compliance, industry alignment, and high learner engagement.
-        </p>
-      </div>
-
-      <div class="process-grid">
-        <div class="step-card">
-          <span class="step-num">STEP 01</span>
-          <h4 class="step-name">01. Understand</h4>
-          <p class="step-detail">We listen first — capturing your institutional academic targets, cohort demographics, departmental goals, and delivery constraints.</p>
-        </div>
-
-        <div class="step-card">
-          <span class="step-num">STEP 02</span>
-          <h4 class="step-name">02. Contextualise</h4>
-          <p class="step-detail">Factoring in national and regional frameworks (UK, India, and UAE/Dubai guidelines), emerging tech trends, and regional employer shortages.</p>
-        </div>
-
-        <div class="step-card">
-          <span class="step-num">STEP 03</span>
-          <h4 class="step-name">03. Co-Design Curriculum</h4>
-          <p class="step-detail">A tailored syllabus mapped to degree outcomes, practical competencies, and junior-level workforce readiness.</p>
-        </div>
-
-        <div class="step-card">
-          <span class="step-num">STEP 04</span>
-          <h4 class="step-name">04. Pursue BCS Accreditation</h4>
-          <p class="step-detail">Where applicable, we structure pathways towards formal accreditation through BCS, The Chartered Institute for IT.</p>
-        </div>
-
-        <div class="step-card">
-          <span class="step-num">STEP 05</span>
-          <h4 class="step-name">05. Enable Certification</h4>
-          <p class="step-detail">Eligible students receive BCS digital badges and recognized certifications showcasing verified skills directly to employers.</p>
-        </div>
-
-        <div class="step-card">
-          <span class="step-num">STEP 06</span>
-          <h4 class="step-name">06. Deliver Flexibly</h4>
-          <p class="step-detail">Online, on-campus, or blended delivery configured according to your campus schedule, technical facilities, and preference.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- =========================================
-       GLOBAL FOOTPRINT
-       ========================================= -->
-  <section id="global">
-    <div class="container">
-      <div class="section-header">
-        <span class="eyebrow">Global Footprint</span>
-        <h2 class="section-title">Where we <span class="text-gold-gradient">operate.</span></h2>
-        <p class="section-description">
-          Headquartered in the United Kingdom, delivering educational impact across three key strategic regions.
-        </p>
-      </div>
-
-      <div class="global-grid">
-        <div class="region-card">
-          <div class="region-img-wrap">
-            <span class="region-tag">Headquarters</span>
-            <img src="assets/img/photo-f182754996-960.jpg" srcset="assets/img/photo-f182754996-500.jpg 500w, assets/img/photo-f182754996-960.jpg 960w" sizes="(max-width: 899px) 100vw, 33vw" width="960" height="640" alt="The City of London skyline seen across the River Thames" class="region-img" loading="lazy" decoding="async" />
-          </div>
-          <div class="region-content">
-            <h4 class="region-name">United Kingdom</h4>
-            <p class="region-info">
-              Registered Office & HQ in Guildford, Surrey. Curriculum standards, BCS accreditation pathways, and UK governance frameworks.
-            </p>
-          </div>
-        </div>
-
-        <div class="region-card">
-          <div class="region-img-wrap">
-            <span class="region-tag">Academic Hubs</span>
-            <img src="assets/img/photo-f29413797-960.jpg" srcset="assets/img/photo-f29413797-500.jpg 500w, assets/img/photo-f29413797-960.jpg 960w, assets/img/photo-f29413797.jpg 1280w" sizes="(max-width: 899px) 100vw, 33vw" width="1280" height="719" alt="The Bandra–Worli Sea Link across the bay in Mumbai" class="region-img" loading="lazy" decoding="async" />
-          </div>
-          <div class="region-content">
-            <h4 class="region-name">India</h4>
-            <p class="region-info">
-              Active college partnerships, engineering & management delivery hubs, and practical skill development for massive early-career cohorts.
-            </p>
-          </div>
-        </div>
-
-        <div class="region-card">
-          <div class="region-img-wrap">
-            <span class="region-tag">Institutional Expansion</span>
-            <img src="assets/img/photo-f82789105-960.jpg" srcset="assets/img/photo-f82789105-500.jpg 500w, assets/img/photo-f82789105-960.jpg 960w" sizes="(max-width: 899px) 100vw, 33vw" width="960" height="640" alt="The Dubai skyline with the Burj Khalifa" class="region-img" loading="lazy" decoding="async" />
-          </div>
-          <div class="region-content">
-            <h4 class="region-name">United Arab Emirates</h4>
-            <p class="region-info">
-              Institutional partnerships and employer networks in Dubai and Abu Dhabi aligned with UAE national workforce visions.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- =========================================
-       FOUNDERS & VALUES
-       ========================================= -->
-  <section id="founders">
-    <div class="container">
-      <div class="section-header">
-        <span class="eyebrow">Leadership</span>
-        <h2 class="section-title">Built by founders who <span class="text-gold-gradient">care about outcomes.</span></h2>
-        <p class="section-description">
-          Combining academic institutional design with technical execution to transform youth employability.
-        </p>
-      </div>
-
-      <!-- Real Founder Cards -->
-      <div class="founders-grid">
-        <!-- BEN MISHAL -->
-        <article class="founder-card">
-          <div class="founder-avatar-wrap">
-            <img src="assets/ben-mishal-headshot.jpg" alt="Ben Mishal" class="founder-avatar-img" />
-          </div>
-          <div class="founder-info">
-            <p class="founder-role">Co-Founder & Director of India</p>
-            <h3 class="founder-name">Ben Mishal</h3>
-            <p class="founder-bio">
-              Building industry-aligned education frameworks that bridge institutional academic standards with real career outcomes across partner colleges in the UK, India, and the UAE.
-            </p>
-            <a href="https://www.linkedin.com/in/ben-mishal-b-s-2bb928169/" target="_blank" rel="noopener noreferrer" class="founder-linkedin">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-              Connect on LinkedIn
+          <div class="hero__downloads">
+            <a class="dl" href="/assets/PotentialU-Institutional-Partnership-Overview.pdf" download>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M12 12v6M9 15l3 3 3-3"/></svg>
+              <span><strong>Partnership Overview (PDF)</strong><span>Complete institutional framework &amp; commercial models</span></span>
+            </a>
+            <a class="dl" href="/assets/PotentialU-At-A-Glance.pdf" download>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M12 12v6M9 15l3 3 3-3"/></svg>
+              <span><strong>PotentialU At A Glance (PDF)</strong><span>Summary roadmap for schools, educators &amp; students</span></span>
             </a>
           </div>
-        </article>
-
-        <!-- ALY LALJI -->
-        <article class="founder-card">
-          <div class="founder-avatar-wrap">
-            <img src="assets/aly-lalji.png" alt="Aly Lalji" class="founder-avatar-img" />
-          </div>
-          <div class="founder-info">
-            <p class="founder-role">Co-Founder & Director of UK</p>
-            <h3 class="founder-name">Aly Lalji</h3>
-            <p class="founder-bio">
-              Growing institutional networks across the UK, India, and the UAE — and shaping the platform that empowers every young person to build, verify, and showcase their skills.
-            </p>
-            <a href="https://www.linkedin.com/in/aly-lalji/" target="_blank" rel="noopener noreferrer" class="founder-linkedin">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-              Connect on LinkedIn
-            </a>
-          </div>
-        </article>
-      </div>
-
-      <!-- 6 Values Row -->
-      <div style="margin-top: 4rem;">
-        <span class="eyebrow">Our Core Principles</span>
-        <h3 style="font-family:'Space Grotesk',sans-serif;font-size:1.6rem;margin-bottom:2rem;">The 6 values behind every programme</h3>
-        <div class="values-grid">
-          <div class="value-box">
-            <h5 class="value-title">Real World</h5>
-            <p class="value-desc">Rooted in how business, tech, and workplace environments actually operate today.</p>
-          </div>
-          <div class="value-box">
-            <h5 class="value-title">Purpose</h5>
-            <p class="value-desc">Young people clearly understand why every module matters to their future.</p>
-          </div>
-          <div class="value-box">
-            <h5 class="value-title">Practical</h5>
-            <p class="value-desc">Learnt strictly by doing, resulting in a demonstrable work output every time.</p>
-          </div>
-          <div class="value-box">
-            <h5 class="value-title">Relatable</h5>
-            <p class="value-desc">Pitched at the student's actual career stage, language, and cultural context.</p>
-          </div>
-          <div class="value-box">
-            <h5 class="value-title">Future Value</h5>
-            <p class="value-desc">Foundational and emerging tech capabilities that remain valuable for decades.</p>
-          </div>
-          <div class="value-box">
-            <h5 class="value-title">Actionable</h5>
-            <p class="value-desc">Every single workshop or lecture ends with a verified next step into the portfolio.</p>
-          </div>
+        </div>
+        <!-- CLIENT SLOT: a real photograph from a PotentialU session (students, a workshop, Beyond the Classroom) can replace this collage -->
+        <div class="hero__collage" data-enter-media>
+          <figure class="hc hc--uk"><img src="/assets/img/photo-f182754996-960.jpg" srcset="/assets/img/photo-f182754996-500.jpg 500w, /assets/img/photo-f182754996-960.jpg 960w" sizes="(max-width: 979px) 100vw, 30vw" width="960" height="640" fetchpriority="high" alt="The City of London skyline seen across the River Thames"><figcaption>United Kingdom</figcaption></figure>
+          <figure class="hc hc--in"><img src="/assets/img/photo-f29413797-960.jpg" srcset="/assets/img/photo-f29413797-500.jpg 500w, /assets/img/photo-f29413797-960.jpg 960w" sizes="(max-width: 979px) 50vw, 20vw" width="1280" height="719" alt="The Bandra–Worli Sea Link across the bay in Mumbai"><figcaption>India</figcaption></figure>
+          <figure class="hc hc--ae"><img src="/assets/img/photo-f82789105-960.jpg" srcset="/assets/img/photo-f82789105-500.jpg 500w, /assets/img/photo-f82789105-960.jpg 960w" sizes="(max-width: 979px) 50vw, 20vw" width="960" height="640" alt="The Dubai skyline with the Burj Khalifa"><figcaption>UAE</figcaption></figure>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- =========================================
-       ENQUIRY SECTION (Universities & Colleges)
-       ========================================= -->
-  <section id="enquiry">
-    <div class="container">
-      <div class="enquiry-layout">
-        <div class="enquiry-left-info">
+    <!-- FACTS -->
+    <section class="section--tight" aria-label="PotentialU at a glance">
+      <div class="wrap facts">
+        <div class="fact"><div class="fact__value">3 countries</div><p class="fact__label">Operating across the UK, India and the UAE</p></div>
+        <div class="fact"><div class="fact__value">BCS Tech10</div><p class="fact__label">10 foundational tech disciplines, aligned to BCS standards</p></div>
+        <div class="fact"><div class="fact__value">Ages 15–25</div><p class="fact__label">One Student Platform for skills, portfolio and live briefs</p></div>
+        <div class="fact"><div class="fact__value">Monthly</div><p class="fact__label">Free Beyond the Classroom career talks with industry leaders</p></div>
+      </div>
+    </section>
+
+
+    <!-- STATEMENT (word-highlight moment): the brand line from the footer, set large -->
+    <section class="statement" data-moment="word-highlight" aria-label="Our mission">
+      <div class="wrap">
+        <p class="kicker">Our mission</p>
+        <p class="mo-wh__text">An international education and skills brand helping 15–25 year olds build real skills, prove what they can do, and step into the world <strong>prepared and confident</strong>.</p>
+      </div>
+    </section>
+
+    <!-- WHAT WE DO -->
+    <section class="section" id="what-we-do" aria-labelledby="pillars-h">
+      <div class="wrap">
+        <div class="section-head section-head--split">
           <div>
-            <span class="eyebrow">Get In Touch</span>
-            <h2 class="section-title">Let’s build your next <span class="text-gold-gradient">employable cohort.</span></h2>
-            <p class="section-description">
-              Whether you are an academic leader looking to integrate accredited modules or an employer seeking verified junior talent, our leadership team responds within 48 hours.
-            </p>
+            <p class="kicker">What we do</p>
+            <h2 class="h2" id="pillars-h">Two pillars, one journey from learning to <em>earning</em></h2>
           </div>
+          <p class="lead">We combine institutional academic rigour with direct student empowerment to build visible proof of competence that global employers trust.</p>
+        </div>
+        <div class="pillars">
+          <article class="pillar">
+            <div class="pillar__num" aria-hidden="true">01</div>
+            <div>
+              <p class="pillar__for">For universities &amp; colleges</p>
+              <h3>Institutional Partnerships</h3>
+              <p class="pillar__desc">Tailored programmes shaped around emerging technologies, regional industry demand, and institutional governance. We help your institution graduate students with demonstrable capability, verified portfolios, and immediate pathways into work.</p>
+              <div class="btn-row"><a class="link" href="/schools">Explore the schools track</a><a class="link" href="/assets/PotentialU-Institutional-Partnership-Overview.pdf" download>Download the partnership deck</a></div>
+            </div>
+            <ul>
+              <li><strong>Industry-aligned curriculum:</strong> co-designed and mapped directly to institutional learning outcomes and employment metrics.</li>
+              <li><strong>BCS accreditation pathway:</strong> a direct route towards accreditation through BCS, The Chartered Institute for IT, offering recognised credentials and digital badges.</li>
+              <li><strong>Flexible delivery modes:</strong> online, on-campus, or blended to suit your scheduling, infrastructure, and faculty requirements.</li>
+              <li><strong>Tailored commercial models:</strong> flexible payment structuring arranged either directly through the institution or student-funded.</li>
+            </ul>
+          </article>
+          <article class="pillar">
+            <div class="pillar__num" aria-hidden="true">02</div>
+            <div>
+              <p class="pillar__for">For 15–25 year olds</p>
+              <h3>The Student Platform</h3>
+              <p class="pillar__desc">One unified home base where young people cultivate practical life and career skills, assemble tangible proof of work, and connect with live employer briefs, creating a verified alternative to a CV that companies can actually trust.</p>
+              <div class="btn-row"><a class="link" href="/students">Explore the Student Platform</a><a class="link" href="/assets/PotentialU-At-A-Glance.pdf" download>At A Glance (PDF)</a></div>
+            </div>
+            <ul>
+              <li><strong>U Home Base &amp; Portfolio:</strong> a dynamic digital portfolio displaying artifacts, projects, and feedback rather than unverified CV bullet points.</li>
+              <li><strong>Beyond the Classroom:</strong> free monthly career insight talks featuring real industry leaders, active since July 2026.</li>
+              <li><strong>Mentoring &amp; peer network:</strong> 1-on-1 guidance, group mentoring sessions, and active networking with practising professionals.</li>
+              <li><strong>BridgED live employer briefs:</strong> students execute real corporate project briefs under PotentialU coaching, proving capability in authentic workplace scenarios.</li>
+            </ul>
+          </article>
+          <article class="pillar">
+            <div class="pillar__num" aria-hidden="true">03</div>
+            <div>
+              <p class="pillar__for">For employers &amp; industry</p>
+              <h3>BCS Tech10 for Companies</h3>
+              <p class="pillar__desc">Pre-assessed junior tech talent trained against BCS standards and tested on live employer briefs. Skip static CV screening and connect with candidates whose code and capability are already proven.</p>
+              <div class="btn-row"><a class="link" href="/bcs-tech10">Explore BCS Tech10 for industry</a></div>
+            </div>
+            <ul>
+              <li><strong>10 foundational disciplines:</strong> software engineering, cloud, cybersecurity, data pipelines, AI API integration, and agile delivery.</li>
+              <li><strong>BridgED live briefs:</strong> submit challenges for cohorts to solve, and evaluate working repositories before inviting to interview.</li>
+              <li><strong>Chartered Institute standards:</strong> accredited digital badging and strict adherence to the BCS Professional Code of Conduct.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
 
-          <div class="office-card">
-            <p class="office-title">Registered Office (UK)</p>
-            <p class="office-address">
-              <strong>PotentialU Education Ltd</strong><br />
-              220 Bushy Hill Drive, Guildford,<br />
-              Surrey, GU1 2UT, United Kingdom<br />
-              <span style="font-size:0.8rem;color:var(--text-dim);margin-top:0.4rem;display:inline-block;">Company No. 17184439 · Registered in England & Wales</span>
-            </p>
-            <p style="margin-top:1.25rem;font-size:0.9rem;">
-              Direct Email: <a href="mailto:info@potentialu.co.uk" class="email-contact-link">info@potentialu.co.uk</a>
-            </p>
+    <!-- VIDEO -->
+    <section class="section band--navy" id="video" aria-labelledby="video-h">
+      <div class="wrap video-grid">
+        <div>
+          <p class="kicker">Official overview video</p>
+          <h2 class="h2" id="video-h">See PotentialU in <em style="color:var(--gold-light)">action</em></h2>
+          <p class="lead" style="margin-top:1.25rem;">Discover how our dual-track model bridges higher education curricula with verified employer outcomes across the UK, India, and the UAE.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="#enquiry">Discuss an institutional partnership</a>
+            <a class="btn btn--secondary" href="https://test.potentialu.education/auth" target="_blank" rel="noopener noreferrer">Student waiting list</a>
           </div>
+        </div>
+        <div class="video-frame">
+          <video id="overviewPlayer" controls playsinline preload="metadata" poster="/assets/logo.jpg">
+            <source src="/assets/potentialu-overview.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </div>
+    </section>
 
-          <!-- Document Download Card -->
-          <div class="office-card" style="border-color:rgba(229,193,88,0.3);background:rgba(13,23,54,0.9);">
-            <p class="office-title">Institutional Materials</p>
-            <p style="font-size:0.875rem;color:var(--text-muted);margin-bottom:1rem;">
-              Download our official discussion deck to review proposed programme structures, BCS pathway details, and commercial options.
-            </p>
-            <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
-              <a href="assets/PotentialU-Institutional-Partnership-Overview.pdf" download class="btn btn-ghost btn-sm">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                Partnership Deck (PDF)
-              </a>
-              <a href="assets/PotentialU-At-A-Glance.pdf" download class="btn btn-ghost btn-sm">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                At A Glance (PDF)
-              </a>
+    <!-- PROCESS -->
+    <section class="section" aria-labelledby="process-h">
+      <div class="wrap">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="kicker">The roadmap</p>
+            <h2 class="h2" id="process-h">How we build your partnership programme</h2>
+          </div>
+          <p class="lead">A structured 6-step collaborative methodology ensuring academic compliance, industry alignment, and high learner engagement.</p>
+        </div>
+        <ol class="steps">
+          <li class="step"><span class="step__num">Step 1</span><h3>Understand</h3><p>We listen first, capturing your institutional academic targets, cohort demographics, departmental goals, and delivery constraints.</p></li>
+          <li class="step"><span class="step__num">Step 2</span><h3>Contextualise</h3><p>Factoring in national and regional frameworks (UK, India, and UAE/Dubai guidelines), emerging tech trends, and regional employer shortages.</p></li>
+          <li class="step"><span class="step__num">Step 3</span><h3>Co-design the curriculum</h3><p>A tailored syllabus mapped to degree outcomes, practical competencies, and junior-level workforce readiness.</p></li>
+          <li class="step"><span class="step__num">Step 4</span><h3>Pursue BCS accreditation</h3><p>Where applicable, we structure pathways towards formal accreditation through BCS, The Chartered Institute for IT.</p></li>
+          <li class="step"><span class="step__num">Step 5</span><h3>Enable certification</h3><p>Eligible students receive BCS digital badges and recognised certifications showcasing verified skills directly to employers.</p></li>
+          <li class="step"><span class="step__num">Step 6</span><h3>Deliver flexibly</h3><p>Online, on-campus, or blended delivery configured according to your campus schedule, technical facilities, and preference.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ROLEFINCH -->
+    <section class="section band--paper2" id="rolefinch" aria-labelledby="rf-h">
+      <div class="wrap">
+        <div class="rf">
+          <div>
+            <p class="kicker">Free tool · Rolefinch</p>
+            <h2 class="h2" id="rf-h">Find UK jobs that can sponsor your <em>visa</em></h2>
+            <p class="lead" style="margin-top:1.25rem;">Rolefinch is a desktop app from PotentialU for students and graduates job hunting in the UK. It searches the main job boards at once, matches each role to your CV, and marks the employers licensed by the Home Office to sponsor a Skilled Worker visa.</p>
+            <ol>
+              <li><span><strong>Upload your CV.</strong> Rolefinch reads your skills and suggests the job titles to search for.</span></li>
+              <li><span><strong>Pick your cities and switch on “UK sponsors only”.</strong> Every result is checked against the official sponsor register.</span></li>
+              <li><span><strong>Apply with a tailored cover letter.</strong> Draft one for any job using a free Google Gemini key.</span></li>
+            </ol>
+            <div class="btn-row">
+              <a class="btn btn--primary" href="/rolefinch/">Get Rolefinch free</a>
+              <a class="link" href="/rolefinch/#how">How it works</a>
+            </div>
+            <p class="rf__note">For Windows and Mac. Free trial included. Your CV stays on your own computer.</p>
+          </div>
+          <figure class="rf__shot"><img src="/assets/rolefinch-dashboard.webp" width="1440" height="900" loading="lazy" alt="The Rolefinch app listing data analyst jobs in London, each marked as a UK visa sponsor"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHERE WE OPERATE -->
+    <section class="section" id="global" aria-labelledby="global-h">
+      <div class="wrap">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="kicker">Global footprint</p>
+            <h2 class="h2" id="global-h">Where we operate</h2>
+          </div>
+          <p class="lead">Headquartered in the United Kingdom, delivering educational impact across three key strategic regions.</p>
+        </div>
+        <div class="regions">
+          <article class="region">
+            <p class="region__tag">Headquarters</p>
+            <h3>United Kingdom</h3>
+            <p>Registered office &amp; HQ in Guildford, Surrey. Curriculum standards, BCS accreditation pathways, and UK governance frameworks.</p>
+          </article>
+          <article class="region">
+            <p class="region__tag">Academic hubs</p>
+            <h3>India</h3>
+            <p>Active college partnerships, engineering &amp; management delivery hubs, and practical skill development for massive early-career cohorts.</p>
+          </article>
+          <article class="region">
+            <p class="region__tag">Institutional expansion</p>
+            <h3>United Arab Emirates</h3>
+            <p>Institutional partnerships and employer networks in Dubai and Abu Dhabi aligned with UAE national workforce visions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOUNDERS + VALUES -->
+    <section class="section band--paper2" id="founders" aria-labelledby="founders-h">
+      <div class="wrap">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="kicker">Leadership</p>
+            <h2 class="h2" id="founders-h">Built by founders who care about outcomes</h2>
+          </div>
+          <p class="lead">Combining academic institutional design with technical execution to transform youth employability.</p>
+        </div>
+        <div class="founders">
+          <article class="founder">
+            <figure class="founder__photo"><img src="/assets/ben-mishal-headshot.jpg" width="608" height="608" loading="lazy" alt="Ben Mishal"></figure>
+            <p class="founder__role">Co-Founder &amp; Director of India</p>
+            <h3>Ben Mishal</h3>
+            <p>Building industry-aligned education frameworks that bridge institutional academic standards with real career outcomes across partner colleges in the UK, India, and the UAE.</p>
+            <a class="link" href="https://www.linkedin.com/in/ben-mishal-b-s-2bb928169/" target="_blank" rel="noopener noreferrer">Connect with Ben on LinkedIn</a>
+          </article>
+          <article class="founder">
+            <figure class="founder__photo"><img src="/assets/aly-lalji.png" loading="lazy" alt="Aly Lalji"></figure>
+            <p class="founder__role">Co-Founder &amp; Director of UK</p>
+            <h3>Aly Lalji</h3>
+            <p>Growing institutional networks across the UK, India, and the UAE, and shaping the platform that empowers every young person to build, verify, and showcase their skills.</p>
+            <a class="link" href="https://www.linkedin.com/in/aly-lalji/" target="_blank" rel="noopener noreferrer">Connect with Aly on LinkedIn</a>
+          </article>
+        </div>
+        <div class="values">
+          <p class="kicker">Our core principles</p>
+          <h3>The 6 values behind every programme</h3>
+          <div class="values__grid">
+            <div class="value"><h4>Real world</h4><p>Rooted in how business, tech, and workplace environments actually operate today.</p></div>
+            <div class="value"><h4>Purpose</h4><p>Young people clearly understand why every module matters to their future.</p></div>
+            <div class="value"><h4>Practical</h4><p>Learnt strictly by doing, resulting in a demonstrable work output every time.</p></div>
+            <div class="value"><h4>Relatable</h4><p>Pitched at the student's actual career stage, language, and cultural context.</p></div>
+            <div class="value"><h4>Future value</h4><p>Foundational and emerging tech capabilities that remain valuable for decades.</p></div>
+            <div class="value"><h4>Actionable</h4><p>Every single workshop or lecture ends with a verified next step into the portfolio.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="enquiry" aria-labelledby="enquiry-h">
+      <div class="wrap contact">
+        <div class="contact__info">
+          <div>
+            <p class="kicker">Get in touch</p>
+            <h2 class="h2" id="enquiry-h">Let’s build your next employable <em>cohort</em></h2>
+            <p class="lead" style="margin-top:1.25rem;">Whether you are an academic leader looking to integrate accredited modules or an employer seeking verified junior talent, our leadership team responds within 48 hours.</p>
+          </div>
+          <div class="contact__block">
+            <h3>Registered office (UK)</h3>
+            <p>PotentialU Education Ltd<br>220 Bushy Hill Drive, Guildford, Surrey, GU1 2UT, United Kingdom<br>Company No. 17184439 · Registered in England &amp; Wales</p>
+            <p>Email: <a class="link" href="mailto:info@potentialu.co.uk">info@potentialu.co.uk</a></p>
+          </div>
+          <div class="contact__block">
+            <h3>Institutional materials</h3>
+            <p>Download our official discussion deck to review proposed programme structures, BCS pathway details, and commercial options.</p>
+            <div class="btn-row" style="margin-top:.75rem;">
+              <a class="link" href="/assets/PotentialU-Institutional-Partnership-Overview.pdf" download>Partnership Deck (PDF)</a>
+              <a class="link" href="/assets/PotentialU-At-A-Glance.pdf" download>At A Glance (PDF)</a>
             </div>
           </div>
         </div>
-
-        <!-- FORM -->
-        <div class="enquiry-form-card">
-          <h3 style="font-family:'Space Grotesk',sans-serif;font-size:1.5rem;margin-bottom:0.5rem;color:var(--text-white);">Partnership Enquiry Form</h3>
-          <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:2rem;">Your enquiry is automatically saved and routed directly to our executive team.</p>
-
-          <form id="enquiryForm" onsubmit="handleEnquirySubmit(event)">
-            <div class="form-group-row">
-              <div class="form-group">
-                <label class="form-label" for="institution">Institution / Organisation</label>
-                <input type="text" id="institution" class="form-input" placeholder="e.g. University of Surrey" required />
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="contactName">Contact Name</label>
-                <input type="text" id="contactName" class="form-input" placeholder="e.g. Dr. John Davies" required />
-              </div>
+        <div class="form-card">
+          <h3>Partnership enquiry</h3>
+          <p>Tell us about your institution and we’ll reply within 48 hours.</p>
+          <form class="form" id="enquiryForm" data-send data-subject="New PotentialU Institutional Enquiry">
+            <div class="form-row">
+              <div class="field"><label for="institution">Institution / organisation</label><input id="institution" name="institution" data-key="institution" type="text" autocomplete="organization" required placeholder="e.g. University of Surrey"></div>
+              <div class="field"><label for="contactName">Contact name</label><input id="contactName" name="contactName" data-key="contactName" type="text" autocomplete="name" required placeholder="e.g. Dr. John Davies"></div>
             </div>
-
-            <div class="form-group-row">
-              <div class="form-group">
-                <label class="form-label" for="email">Institutional Email</label>
-                <input type="email" id="email" class="form-input" placeholder="name@institution.ac.uk" required />
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="country">Primary Country / Region</label>
-                <select id="country" class="form-select" required>
+            <div class="form-row">
+              <div class="field"><label for="email">Institutional email</label><input id="email" name="email" data-key="email" type="email" autocomplete="email" required placeholder="name@institution.ac.uk"></div>
+              <div class="field"><label for="country">Primary country / region</label>
+                <select id="country" name="country" data-key="country" required>
                   <option value="" disabled selected>Select country</option>
-                  <option value="United Kingdom">United Kingdom</option>
-                  <option value="India">India</option>
-                  <option value="United Arab Emirates">United Arab Emirates</option>
-                  <option value="Other">Other International</option>
-                </select>
-              </div>
+                  <option>United Kingdom</option><option>India</option><option>United Arab Emirates</option><option value="Other">Other international</option>
+                </select></div>
             </div>
-
-            <div class="form-group">
-              <label class="form-label" for="cohortType">Partnership Interest</label>
-              <select id="cohortType" class="form-select">
-                <option value="Curriculum Co-Design & BCS Pathway">Curriculum Co-Design & BCS Accreditation Pathway</option>
-                <option value="Student Portfolio & BridgED Employer Briefs">Student Portfolio & BridgED Employer Briefs</option>
-                <option value="Dual Institutional Track (Both)">Full Dual Track (Curriculum + Student Platform)</option>
-                <option value="General Exploration">General Institutional Exploration</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <label class="form-label" for="message">Message / Details</label>
-              <textarea id="message" class="form-textarea" placeholder="Tell us about your cohort size, target degrees, or specific timeline..." required></textarea>
-            </div>
-
-            <button type="submit" id="submitBtn" class="btn btn-gold" style="width:100%;margin-top:0.75rem;">
-              Submit Institutional Enquiry
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-            </button>
+            <div class="field"><label for="cohortType">Partnership interest</label>
+              <select id="cohortType" name="cohortType" data-key="cohortType">
+                <option value="Curriculum Co-Design & BCS Pathway">Curriculum co-design &amp; BCS accreditation pathway</option>
+                <option value="Student Portfolio & BridgED Employer Briefs">Student portfolio &amp; BridgED employer briefs</option>
+                <option value="Dual Institutional Track (Both)">Full dual track (curriculum + Student Platform)</option>
+                <option value="General Exploration">General institutional exploration</option>
+              </select></div>
+            <div class="field"><label for="message">Message / details</label><textarea id="message" name="message" data-key="message" placeholder="Tell us about your cohort size, target degrees, or specific timelines…"></textarea></div>
+            <button class="btn btn--primary" id="submitBtn" type="submit">Send institutional enquiry</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
           </form>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- =========================================
-       FOOTER
-       ========================================= -->
-  <footer>
-    <div class="container">
-      <div class="footer-top">
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__grid">
         <div>
-          <img src="/assets/logo.jpg" alt="PotentialU Education" class="footer-brand-logo" />
-          <p class="footer-brand-desc">
-            An international education and skills brand helping 15–25 year olds build real skills, prove what they can do, and step into the world prepared and confident.
-          </p>
-          <p style="font-size:0.8rem;color:var(--text-dim);line-height:1.6;">
-            <strong>Registered Office:</strong> 220 Bushy Hill Drive, Guildford, United Kingdom, GU1 2UT<br />
-            Registered in England & Wales (Company No. 17184439)
-          </p>
+          <a class="brand" href="/"><img src="/assets/logo-white.png" width="831" height="140" alt="PotentialU Education"></a>
+          <p>An international education and skills brand helping 15–25 year olds build real skills, prove what they can do, and step into the world prepared and confident.</p>
         </div>
-
         <div>
-          <h5 class="footer-col-title">Explore Pathways</h5>
-          <ul class="footer-links">
-            <li><a href="/schools">Schools & Universities Track</a></li>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="/schools">Schools &amp; Universities Track</a></li>
             <li><a href="/bcs-tech10">BCS Tech10 for Industry</a></li>
-            <li><a href="/students">Student Platform & The U</a></li>
+            <li><a href="/students">Student Platform &amp; The U</a></li>
             <li><a href="/rolefinch/">Rolefinch Job Search App</a></li>
-            <li><a href="/about">About Us & Leadership</a></li>
-            <li><a href="/contact">Contact & Enquiries</a></li>
+            <li><a href="/about">About Us &amp; Leadership</a></li>
+            <li><a href="/contact">Contact &amp; Enquiries</a></li>
           </ul>
         </div>
-
         <div>
-          <h5 class="footer-col-title">Downloads & Links</h5>
-          <ul class="footer-links">
+          <h4>Downloads &amp; links</h4>
+          <ul>
             <li><a href="/assets/PotentialU-Institutional-Partnership-Overview.pdf" download>Partnership Deck (PDF)</a></li>
             <li><a href="/assets/PotentialU-At-A-Glance.pdf" download>At A Glance (PDF)</a></li>
-            <li><a href="https://test.potentialu.education/auth" target="_blank" rel="noopener noreferrer">Waiting List Portal ↗</a></li>
-            <li><a href="https://test.potentialu.education/pilot" target="_blank" rel="noopener noreferrer">Portfolio Pilot Page ↗</a></li>
+            <li><a href="https://test.potentialu.education/auth" target="_blank" rel="noopener noreferrer">Waiting List Portal</a></li>
+            <li><a href="https://test.potentialu.education/pilot" target="_blank" rel="noopener noreferrer">Portfolio Pilot Page</a></li>
           </ul>
         </div>
-
         <div>
-          <h5 class="footer-col-title">Direct Contact & Portal</h5>
-          <ul class="footer-links">
+          <h4>Contact</h4>
+          <ul>
             <li><a href="mailto:info@potentialu.co.uk">info@potentialu.co.uk</a></li>
             <li><a href="/admin.html">Admin Portal</a></li>
-            <li><span style="color:var(--text-dim);font-size:0.8rem;">UK · India · UAE Hubs</span></li>
           </ul>
+          <p style="margin-top:1rem;">UK · India · UAE</p>
         </div>
       </div>
-
-      <div class="footer-bottom">
-        <div>
-          © 2026 PotentialU Education Ltd. All rights reserved. · <a href="/credits.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">Photographs via Wikimedia Commons</a>
-        </div>
-        <div style="display:flex;gap:1.5rem;">
-          <span>Aly Lalji — Co-Founder & Director of UK</span>
-          <span>Ben Mishal — Co-Founder & Director of India</span>
-        </div>
+      <div class="footer__bottom">
+        <span>© 2026 PotentialU Education Ltd. Registered in England &amp; Wales (Company No. 17184439). · <a href="/credits.html">Photographs via Wikimedia Commons</a></span>
+        <span>Aly Lalji, Co-Founder &amp; Director of UK · Ben Mishal, Co-Founder &amp; Director of India</span>
       </div>
     </div>
   </footer>
 
-  <!-- Toast Container -->
-  <div id="toast-box"></div>
-
-  <!-- Scripts -->
-  <script>
-    // Mobile Drawer Toggle
-    const menuBtn = document.getElementById('mobile-menu-btn');
-    const drawer = document.getElementById('mobile-drawer');
-    if (menuBtn && drawer) {
-      menuBtn.addEventListener('click', () => {
-        drawer.classList.toggle('open');
-      });
-    }
-
-    // Initial sample enquiries seed if empty
-    function initSampleData() {
-      if (!localStorage.getItem('pu_enquiries')) {
-        const seed = [
-          {
-            id: 'ENQ-' + Date.now().toString().slice(-4),
-            institution: 'University of Surrey',
-            contactName: 'Prof. David Vance',
-            email: 'd.vance@surrey.ac.uk',
-            country: 'United Kingdom',
-            cohortType: 'Curriculum Co-Design & BCS Pathway',
-            message: 'Looking to integrate accredited computing modules into our 2026/27 curriculum for 180 computing undergraduates.',
-            date: '14 Oct 2026, 14:20',
-            status: 'Pending'
-          },
-          {
-            id: 'ENQ-8921',
-            institution: 'Dubai Institute of Technology',
-            contactName: 'Dr. Mariam Al-Hashemi',
-            email: 'mariam@dit.ac.ae',
-            country: 'United Arab Emirates',
-            cohortType: 'Dual Institutional Track (Both)',
-            message: 'Interested in exploring pilot collaboration aligned with UAE talent acceleration directives.',
-            date: '13 Oct 2026, 09:45',
-            status: 'Contacted'
-          }
-        ];
-        localStorage.setItem('pu_enquiries', JSON.stringify(seed));
-      }
-      if (!localStorage.getItem('pu_admin_password')) {
-        localStorage.setItem('pu_admin_password', 'potentialu2026');
-      }
-    }
-    initSampleData();
-
-    // Show Toast
-    function showToast(title, desc) {
-      const box = document.getElementById('toast-box');
-      const toast = document.createElement('div');
-      toast.className = 'toast';
-      toast.innerHTML = `
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E5C158" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-        <div>
-          <strong style="display:block;color:var(--text-white);">${title}</strong>
-          <span style="color:var(--text-muted);font-size:0.8rem;">${desc}</span>
-        </div>
-      `;
-      box.appendChild(toast);
-      setTimeout(() => toast.classList.add('active'), 10);
-      setTimeout(() => {
-        toast.classList.remove('active');
-        setTimeout(() => toast.remove(), 400);
-      }, 4500);
-    }
-
-    // Handle Form Submit (Sends to benmishal@potentialu.co.uk & stores in Admin Dashboard)
-    async function handleEnquirySubmit(e) {
-      e.preventDefault();
-      const btn = document.getElementById('submitBtn');
-      btn.disabled = true;
-      btn.innerHTML = 'Submitting Enquiry...';
-
-      const institution = document.getElementById('institution').value;
-      const contactName = document.getElementById('contactName').value;
-      const email = document.getElementById('email').value;
-      const country = document.getElementById('country').value;
-      const cohortType = document.getElementById('cohortType').value;
-      const message = document.getElementById('message').value;
-      const date = new Date().toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' });
-
-      const newEnquiry = {
-        id: 'ENQ-' + Math.floor(1000 + Math.random() * 9000),
-        institution,
-        contactName,
-        email,
-        country,
-        cohortType,
-        message,
-        date,
-        status: 'Pending'
-      };
-
-      // 1. Store in Local Database for Private Admin Dashboard
-      const existing = JSON.parse(localStorage.getItem('pu_enquiries') || '[]');
-      existing.unshift(newEnquiry);
-      localStorage.setItem('pu_enquiries', JSON.stringify(existing));
-
-      // 2. Transmit real email notification to benmishal@potentialu.co.uk
-      try {
-        await fetch('https://formsubmit.co/ajax/benmishal@potentialu.co.uk', {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            'Accept': 'application/json'
-          },
-          body: JSON.stringify({
-            _subject: `New PotentialU Institutional Enquiry: ${institution} (${contactName})`,
-            _template: 'table',
-            _captcha: 'false',
-            'Institution': institution,
-            'Contact Person': contactName,
-            'Institutional Email': email,
-            'Country / Region': country,
-            'Partnership Track': cohortType,
-            'Enquiry Message': message,
-            'Enquiry ID': newEnquiry.id,
-            'Submitted At': date
-          })
-        });
-      } catch (err) {
-        console.warn('Network delivery fallback:', err);
-      }
-
-      btn.disabled = false;
-      btn.innerHTML = `Submit Institutional Enquiry <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>`;
-      document.getElementById('enquiryForm').reset();
-      showToast('Enquiry Received', `Thank you ${contactName}. Your enquiry has been received and routed directly to our leadership team.`);
-    }
-  </script>
-
-  <script>
-    // Header Glassmorphism Scroll Effect
-    window.addEventListener('scroll', () => {
-      const nav = document.getElementById('navbar');
-      if (nav) {
-        if (window.scrollY > 20) {
-          nav.classList.add('scrolled');
-        } else {
-          nav.classList.remove('scrolled');
-        }
-      }
-    }, { passive: true });
-
-    // Animated Mobile Toggle
-    // (menuBtn and drawer are declared in the script above; declaring them again stopped this
-    // whole block from running, so the scrolled header, this icon and the reveals never worked)
-    if (typeof menuBtn !== 'undefined' && menuBtn && drawer) {
-      menuBtn.setAttribute('aria-expanded', 'false');
-      menuBtn.addEventListener('click', () => {
-        menuBtn.classList.toggle('active', drawer.classList.contains('open'));
-        menuBtn.setAttribute('aria-expanded', String(drawer.classList.contains('open')));
-      });
-    }
-
-    // Snappy Scroll-Reveal Observer
-    if ('IntersectionObserver' in window) {
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('active');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-
-      document.querySelectorAll('.pillar-card, .step-card, .region-card, .highlight-box, .competency-card, .founder-card, .section-header').forEach(el => {
-        el.classList.add('reveal');
-        observer.observe(el);
-      });
-    }
-  </script>
-
+  <script src="/assets/site.js"></script>
   <script type="module" src="/assets/kit/motion/motion.js"></script>
   <script type="module" src="/assets/kit/moments/moments.js"></script>
 </body>

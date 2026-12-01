@@ -1,0 +1,56 @@
+    <section class="subhero" data-enter aria-labelledby="hero-h">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Contact</span></nav>
+        <p class="kicker">Start a conversation</p>
+        <h1 id="hero-h">Let’s build the future of tech education <em>together</em></h1>
+        <p class="lead">Whether you represent an educational institution, a company seeking pre-assessed junior tech talent, or a young person ready to build a verified portfolio, we want to hear from you.</p>
+      </div>
+    </section>
+
+    <section class="section band--paper2" id="contact-hub" aria-labelledby="collab-h">
+      <div class="wrap contact">
+        <div class="contact__info">
+          <div>
+            <p class="kicker">Direct touchpoints</p>
+            <h2 class="h2" id="collab-h">How we can collaborate</h2>
+            <p class="lead" style="margin-top:1.25rem;">Our direct team monitors incoming inquiries daily. Institutional proposals and employer briefs receive initial feedback within 24 business hours.</p>
+          </div>
+          <div class="contact__block">
+            <p class="col__tag">UK registered office &amp; HQ</p>
+            <h3>PotentialU Education Ltd</h3>
+            <p>220 Bushy Hill Drive, Guildford, Surrey, GU1 2UT, United Kingdom<br>Company No. 17184439 (England &amp; Wales)<br>Lead director: Aly Lalji (Co-Founder &amp; Director of UK)</p>
+          </div>
+          <div class="contact__block">
+            <p class="col__tag">India operations</p>
+            <h3>College programmes &amp; tech delivery</h3>
+            <p>Tamil Nadu, India. Working directly with Indian engineering and computing colleges.<br>Lead director: Ben Mishal (Co-Founder &amp; Director of India)</p>
+          </div>
+          <div class="contact__block">
+            <p class="col__tag">General inquiries &amp; press</p>
+            <p><a class="link" href="mailto:info@potentialu.co.uk">info@potentialu.co.uk</a></p>
+            <p>All incoming messages are securely routed to our direct management team.</p>
+          </div>
+        </div>
+        <div class="form-card">
+          <p class="kicker">Priority dispatch</p>
+          <h2>Send an enquiry</h2>
+          <p>Please select your track so we can route your message directly to the appropriate director.</p>
+          <form class="form" id="contactPageForm" data-send data-subject="New PotentialU Contact Enquiry">
+            <div class="field"><label for="contactTrack">I am contacting about *</label>
+              <select id="contactTrack" required data-key="cohortType"><option>Schools, Colleges &amp; Universities (Curriculum / Gatsby / BCS)</option><option>BCS Tech10 for Employers (BridgED Briefs / Junior Hiring)</option><option>Student Platform &amp; Waiting List (15–25 Year-Olds)</option><option>International Expansion (India / UAE Hubs)</option><option>General / Other Enquiry</option></select></div>
+            <div class="form-row">
+              <div class="field"><label for="cName">Your full name *</label><input id="cName" type="text" autocomplete="name" required data-key="contactName"></div>
+              <div class="field"><label for="cEmail">Email address *</label><input id="cEmail" type="email" autocomplete="email" required data-key="email"></div>
+            </div>
+            <div class="form-row">
+              <div class="field"><label for="cOrg">Organisation / institution</label><input id="cOrg" type="text" autocomplete="organization" data-key="institution"></div>
+              <div class="field"><label for="cCountry">Country / region</label>
+                <select id="cCountry" data-key="country"><option>United Kingdom</option><option>India</option><option>United Arab Emirates</option><option>Other International</option></select></div>
+            </div>
+            <div class="field"><label for="cMessage">How can we help you? *</label><textarea id="cMessage" required data-key="message"></textarea></div>
+            <button class="btn btn--primary" type="submit">Submit partnership enquiry</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>

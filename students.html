@@ -3,7 +3,6 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#050914" />
   <title>Student Platform & The U Portfolio | PotentialU Education</title>
   <meta name="description" content="Built for 15–25 year-olds. The U is your alternative to a traditional CV — build monetisable skills, work on real employer briefs with BridgED, and earn BCS credentials." />
   <meta name="keywords" content="PotentialU student platform, The U portfolio, alternative to CV, youth tech skills, BridgED, BCS digital badges, UK student careers, tech mentoring" />
@@ -42,371 +41,182 @@
     }
   }
   </script>
-
+  <meta name="theme-color" content="#F7F3EC" />
+  <meta name="site-kind" content="other"><meta name="page-type" content="service">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/style.css" />
-  <meta name="site-kind" content="other"><meta name="page-type" content="service">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..600,0..100;1,9..144,400..600,0..100&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/site.css" />
   <link rel="stylesheet" href="/assets/kit/motion/motion.css" />
   <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+  <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+  <link rel="modulepreload" href="/assets/kit/moments/moments.js"><link rel="modulepreload" href="/assets/kit/moments/lib.js"><link rel="modulepreload" href="/assets/kit/moments/word-highlight/moment.js">
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- Navigation -->
-    <header id="navbar">
-    <div class="nav-inner">
-      <a href="/" class="nav-brand" title="PotentialU Education">
-        <img src="/assets/logo.jpg" alt="PotentialU Education" class="nav-logo-img" />
-      </a>
-
-      <ul class="nav-links">
-        <li><a href="/schools" class="">Schools</a></li>
-        <li><a href="/bcs-tech10" class="">BCS Tech10</a></li>
-        <li><a href="/students" class="active">Students</a></li>
-        <li><a href="/rolefinch/" class="">Rolefinch</a></li>
-        <li><a href="/about" class="">About</a></li>
-        <li><a href="/contact" class="">Contact</a></li>
-      </ul>
-
-      <div class="nav-actions">
-        <a href="/contact" class="btn btn-gold btn-sm">Partner With Us</a>
-        <button id="mobile-menu-btn" class="mobile-toggle" aria-label="Toggle navigation menu">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/logo-navy.png" width="831" height="140" alt="PotentialU Education"></a>
+      <nav class="nav" aria-label="Main">
+        <a href="/schools">Schools</a>
+        <a href="/bcs-tech10">BCS Tech10</a>
+        <a href="/students" aria-current="page">Students</a>
+        <a href="/rolefinch/">Rolefinch</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+      </nav>
+      <a class="btn btn--primary" href="/contact">Partner with us</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 17h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div class="drawer" id="drawer">
+      <a href="/schools">Schools &amp; Colleges</a>
+      <a href="/bcs-tech10">BCS Tech10 &amp; Industry</a>
+      <a href="/students" aria-current="page">Student Platform</a>
+      <a href="/rolefinch/">Rolefinch Job Search</a>
+      <a href="/about">About Us</a>
+      <a href="/contact">Contact</a>
+      <a class="btn btn--primary" href="/contact">Partner with us</a>
     </div>
   </header>
 
-  <!-- Mobile Drawer -->
-    <div id="mobile-drawer" class="mobile-drawer">
-    <a href="/" class="mobile-link">Home</a>
-    <a href="/schools" class="mobile-link ">Schools & Colleges</a>
-    <a href="/bcs-tech10" class="mobile-link ">BCS Tech10 & Industry</a>
-    <a href="/students" class="mobile-link active">Student Platform</a>
-    <a href="/rolefinch/" class="mobile-link ">Rolefinch Job Search</a>
-    <a href="/about" class="mobile-link ">About Us</a>
-    <a href="/contact" class="mobile-link ">Contact</a>
-    <div style="margin-top:1.5rem;">
-      <a href="/contact" class="btn btn-gold" style="width:100%;text-align:center;">Partner With Us</a>
-    </div>
-  </div>v>
-
-  <!-- Subpage Hero -->
-  <span id="main-content" tabindex="-1"></span>
-  <header class="subpage-hero hero" data-enter>
-    <div class="container">
-      <div class="subpage-hero-inner">
-        <div class="breadcrumb">
-          <a href="/">Home</a>
-          <span class="breadcrumb-sep">/</span>
-          <span>Student Platform</span>
-        </div>
-        <span class="eyebrow">For 15–25 Year-Olds</span>
-        <h1 class="subpage-title">
-          The U: Your Alternative to a CV — <span class="text-gold-gradient">Proof Over Claims</span>
-        </h1>
-        <p class="subpage-desc">
-          Every young person starts here. One trusted home base to capture what you’ve built, learn monetisable digital skills, execute live employer challenge briefs, and step into the real world confident and prepared.
-        </p>
-        <div style="display:flex;flex-wrap:wrap;gap:1rem;">
-          <a href="https://test.potentialu.education/auth" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
-            Join the Student Waiting List →
-          </a>
-          <a href="https://test.potentialu.education/pilot" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
-            View Live Pilot Prototype
-          </a>
+  <main id="main">
+    <section class="subhero" data-enter aria-labelledby="hero-h">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Student Platform</span></nav>
+        <p class="kicker">For 15–25 year-olds</p>
+        <h1 id="hero-h">The U: your alternative to a CV. <em>Proof over claims.</em></h1>
+        <p class="lead">Every young person starts here. One trusted home base to capture what you’ve built, learn monetisable digital skills, execute live employer challenge briefs, and step into the real world confident and prepared.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="https://test.potentialu.education/auth" target="_blank" rel="noopener noreferrer">Join the student waiting list</a>
+          <a class="btn btn--secondary" href="https://test.potentialu.education/pilot" target="_blank" rel="noopener noreferrer">View the live pilot prototype</a>
         </div>
       </div>
-    </div>
-  </header>
+    </section>
 
-  <!-- Key Student Pillars -->
-  <section style="background:var(--bg-mid);border-bottom:1px solid var(--gold-border);padding:2.5rem 0;">
-    <div class="container">
-      <div class="grid-4" style="text-align:center;">
+    <section class="section--tight" aria-label="At a glance">
+      <div class="wrap facts">
+        <div class="fact"><div class="fact__value">The U</div><p class="fact__label">Your living digital portfolio</p></div>
+        <div class="fact"><div class="fact__value">5 stages</div><p class="fact__label">A clear progression ladder</p></div>
+        <div class="fact"><div class="fact__value">Monthly</div><p class="fact__label">Free industry career talks</p></div>
+        <div class="fact"><div class="fact__value">BridgED</div><p class="fact__label">Direct employer connections</p></div>
+      </div>
+    </section>
+
+    <section class="statement" data-moment="word-highlight" aria-label="Your growth">
+      <div class="wrap">
+        <p class="kicker">Your growth progression</p>
+        <p class="mo-wh__text">Each stage adds tangible proof to your portfolio. Competence builds confidence, and verified proof opens doors to <strong>high-paying tech careers</strong>.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="journey-h">
+      <div class="wrap split">
         <div>
-          <div style="font-family:'Space Grotesk';font-size:2.5rem;font-weight:800;color:var(--gold-primary);">The U</div>
-          <div style="font-size:0.875rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.1em;">Your Living Digital Portfolio</div>
+          <h2 class="h2" id="journey-h">The 5-stage PotentialU journey</h2>
+          <div class="btn-row" style="margin-top:1.75rem;"><a class="link" href="https://test.potentialu.education/pilot" target="_blank" rel="noopener noreferrer">Explore the BridgED demo</a></div>
         </div>
+        <ol class="rows">
+          <li><span class="rows__n">01</span><div><h3>Foundation</h3><p>Find your starting point and reflect on it. Discover your natural technical and creative affinities, identify knowledge gaps, and design your personalised learning roadmap.</p></div></li>
+          <li><span class="rows__n">02</span><div><h3>Life skills</h3><p>Money, wellbeing, and navigating everyday adult life. Learn practical financial literacy, tax basics, mental resilience, and personal time architecture that school never taught.</p></div></li>
+          <li><span class="rows__n">03</span><div><h3>Career skills</h3><p>Finding, winning, holding, and growing in real jobs. Master technical interviews, asynchronous communication, workplace negotiation, and networking with senior professionals.</p></div></li>
+          <li><span class="rows__n">04</span><div><h3>Monetisable skills</h3><p>High-demand skills people pay for, proven by doing. Build software, create cloud backends, analyse data pipelines, and apply AI tooling through end-to-end projects.</p></div></li>
+          <li><span class="rows__n">05</span><div><h3>BridgED: where real employers come in</h3><p>Real employer challenge briefs. Practise first with PotentialU mentors supporting you, then execute live deliverables. Employers see your actual output and code instead of guessing from a bulleted CV. Those who finish become network leads, mentors, and speakers.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section band--navy" aria-labelledby="btc-h">
+      <div class="wrap split">
         <div>
-          <div style="font-family:'Space Grotesk';font-size:2.5rem;font-weight:800;color:var(--text-white);">5 Stages</div>
-          <div style="font-size:0.875rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.1em;">Clear Progression Ladder</div>
+          <p class="kicker">Running monthly</p>
+          <h2 class="h2" id="btc-h">Beyond the <em style="color:var(--gold-light)">Classroom</em></h2>
+          <p class="lead" style="margin-top:1.25rem;">Free monthly online career talks featuring three industry speakers each session. Hear directly from working software architects, cloud engineers, founders, and cybersecurity analysts about what their jobs actually look like.</p>
+          <div class="btn-row" style="margin-top:2rem;"><a class="btn btn--primary" href="https://test.potentialu.education/auth" target="_blank" rel="noopener noreferrer">Get notified for the next talk</a></div>
         </div>
-        <div>
-          <div style="font-family:'Space Grotesk';font-size:2.5rem;font-weight:800;color:var(--gold-primary);">Monthly</div>
-          <div style="font-size:0.875rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.1em;">Free Industry Career Talks</div>
-        </div>
-        <div>
-          <div style="font-family:'Space Grotesk';font-size:2.5rem;font-weight:800;color:var(--text-white);">BridgED</div>
-          <div style="font-size:0.875rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.1em;">Direct Employer Connections</div>
+        <ul class="ticks ticks--light">
+          <li>Free to attend for all 15–25 year-olds</li>
+          <li>Live Q&amp;A sessions with engineers and hiring managers</li>
+          <li>Practical career tactics and honest salary insights</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="values-h">
+      <div class="wrap">
+        <p class="kicker">Student principles</p>
+        <h2 class="h2" id="values-h">Our six values to you</h2>
+        <div class="values__grid">
+          <div class="value"><h3>Real world</h3><p>Rooted in how work and modern engineering actually operate.</p></div>
+          <div class="value"><h3>Practical</h3><p>Learnt by doing, always finishing with something to show.</p></div>
+          <div class="value"><h3>Future value</h3><p>Skills that still count years from now, not fleeting trends.</p></div>
+          <div class="value"><h3>Purpose</h3><p>Young people can see why every single lesson matters.</p></div>
+          <div class="value"><h3>Relatable</h3><p>Pitched at your world, your stage, and your language.</p></div>
+          <div class="value"><h3>Actionable</h3><p>Every session ends with a clear, immediate next step.</p></div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- The 5-Stage Journey Section -->
-  <section class="section" style="padding:5rem 0;">
-    <div class="container">
-      <div style="max-width:44rem;margin-bottom:3.5rem;">
-        <span class="eyebrow">Your Growth Progression</span>
-        <h2 style="font-family:'Space Grotesk';font-size:2.25rem;font-weight:800;margin-bottom:1rem;">
-          The 5-Stage PotentialU Journey
-        </h2>
-        <p style="color:var(--text-muted);font-size:1.05rem;">
-          Each stage adds tangible proof to your portfolio. Competence builds confidence, and verified proof opens doors to high-paying tech careers.
-        </p>
-      </div>
-
-      <div class="grid-3">
-        <!-- Stage 1 -->
-        <div class="highlight-box">
-          <div class="badge-tag" style="margin-bottom:1rem;">Stage 01</div>
-          <h3 style="font-family:'Space Grotesk';font-size:1.3rem;font-weight:700;margin-bottom:0.5rem;">Foundation</h3>
-          <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.6;">
-            Find your starting point and reflect on it. Discover your natural technical and creative affinities, identify knowledge gaps, and design your personalized learning roadmap.
-          </p>
-        </div>
-
-        <!-- Stage 2 -->
-        <div class="highlight-box">
-          <div class="badge-tag badge-tag-cyan" style="margin-bottom:1rem;">Stage 02</div>
-          <h3 style="font-family:'Space Grotesk';font-size:1.3rem;font-weight:700;margin-bottom:0.5rem;">Life Skills</h3>
-          <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.6;">
-            Money, wellbeing, and navigating everyday adult life. Learn practical financial literacy, tax basics, mental resilience, and personal time architecture that school never taught.
-          </p>
-        </div>
-
-        <!-- Stage 3 -->
-        <div class="highlight-box">
-          <div class="badge-tag" style="margin-bottom:1rem;">Stage 03</div>
-          <h3 style="font-family:'Space Grotesk';font-size:1.3rem;font-weight:700;margin-bottom:0.5rem;">Career Skills</h3>
-          <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.6;">
-            Finding, winning, holding, and growing in real jobs. Master technical interviews, asynchronous communication, workplace negotiation, and networking with senior professionals.
-          </p>
-        </div>
-
-        <!-- Stage 4 -->
-        <div class="highlight-box">
-          <div class="badge-tag badge-tag-cyan" style="margin-bottom:1rem;">Stage 04</div>
-          <h3 style="font-family:'Space Grotesk';font-size:1.3rem;font-weight:700;margin-bottom:0.5rem;">Monetisable Skills</h3>
-          <p style="color:var(--text-muted);font-size:0.9rem;line-height:1.6;">
-            High-demand skills people pay for, proven by doing. Build software, create cloud backends, analyze data pipelines, and apply AI tooling through end-to-end projects.
-          </p>
-        </div>
-
-        <!-- Stage 5 -->
-        <div class="highlight-box" style="grid-column:1 / -1;background:linear-gradient(135deg, rgba(13,23,54,0.95) 0%, rgba(20,35,80,0.95) 100%);">
-          <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:1rem;">
-            <div>
-              <div class="badge-tag" style="margin-bottom:0.75rem;background:rgba(52,211,153,0.15);color:#34D399;border-color:rgba(52,211,153,0.3);">Stage 05 · The BridgED Pinnacle</div>
-              <h3 style="font-family:'Space Grotesk';font-size:1.5rem;font-weight:700;margin-bottom:0.5rem;">BridgED: Where Real Employers Come In</h3>
-              <p style="color:var(--text-sub);font-size:0.95rem;max-width:48rem;line-height:1.6;">
-                Real employer challenge briefs. Practice first with PotentialU mentors supporting you, then execute live deliverables. Employers see your actual output and code instead of guessing from a bulleted CV. Those who finish become network leads, mentors, and speakers.
-              </p>
-            </div>
-            <a href="https://test.potentialu.education/pilot" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
-              Explore BridgED Demo →
-            </a>
-          </div>
+    <section class="section band--paper2 cta-band" aria-labelledby="cta-h">
+      <div class="wrap">
+        <p class="kicker">Ready to build your portfolio?</p>
+        <h2 class="h2" id="cta-h">Join hundreds of learners on the waiting list</h2>
+        <p class="lead" style="margin-top:1.25rem;">Create your account today, gain early access to The U, and be the first to receive notifications for live employer briefs and BCS certification opportunities.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="https://test.potentialu.education/auth" target="_blank" rel="noopener noreferrer">Claim your spot on the waiting list</a>
+          <a class="btn btn--secondary" href="/assets/PotentialU-At-A-Glance.pdf" download>Download the “At A Glance” summary (PDF)</a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- Beyond the Classroom & Community -->
-  <section style="background:rgba(10,17,40,0.6);border-top:1px solid var(--gold-border);border-bottom:1px solid var(--gold-border);padding:5rem 0;">
-    <div class="container">
-      <div class="grid-2" style="align-items:center;">
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__grid">
         <div>
-          <span class="eyebrow">Running Monthly</span>
-          <h2 style="font-family:'Space Grotesk';font-size:2.25rem;font-weight:800;margin-bottom:1rem;">
-            Beyond the Classroom
-          </h2>
-          <p style="color:var(--text-muted);line-height:1.7;margin-bottom:1.5rem;">
-            Free monthly online career talks featuring three industry speakers each session. Hear directly from working software architects, cloud engineers, founders, and cybersecurity analysts about what their jobs actually look like.
-          </p>
-          <ul style="list-style:none;padding:0;color:var(--text-sub);font-size:0.95rem;display:flex;flex-direction:column;gap:0.75rem;margin-bottom:2rem;">
-            <li style="display:flex;align-items:center;gap:0.5rem;"><span style="color:var(--gold-primary);">★</span> Free to attend for all 15–25 year-olds</li>
-            <li style="display:flex;align-items:center;gap:0.5rem;"><span style="color:var(--gold-primary);">★</span> Live Q&A sessions with engineers and hiring managers</li>
-            <li style="display:flex;align-items:center;gap:0.5rem;"><span style="color:var(--gold-primary);">★</span> Practical career tactics and honest salary insights</li>
-          </ul>
-          <a href="https://test.potentialu.education/auth" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Get Notified for the Next Talk</a>
+          <a class="brand" href="/"><img src="/assets/logo-white.png" width="831" height="140" alt="PotentialU Education"></a>
+          <p>An international education and skills brand helping 15–25 year olds build real skills, prove what they can do, and step into the world prepared and confident.</p>
         </div>
-
-        <div class="highlight-box">
-          <span class="eyebrow">Student Principles</span>
-          <h3 style="font-family:'Space Grotesk';font-size:1.5rem;font-weight:700;margin-bottom:1rem;">Our Six Values to You</h3>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;">
-            <div>
-              <strong style="color:var(--gold-primary);display:block;margin-bottom:0.25rem;">Real World</strong>
-              <span style="font-size:0.85rem;color:var(--text-muted);">Rooted in how work and modern engineering actually operate.</span>
-            </div>
-            <div>
-              <strong style="color:var(--status-active);display:block;margin-bottom:0.25rem;">Practical</strong>
-              <span style="font-size:0.85rem;color:var(--text-muted);">Learnt by doing, always finishing with something to show.</span>
-            </div>
-            <div>
-              <strong style="color:var(--gold-primary);display:block;margin-bottom:0.25rem;">Future Value</strong>
-              <span style="font-size:0.85rem;color:var(--text-muted);">Skills that still count years from now, not fleeting trends.</span>
-            </div>
-            <div>
-              <strong style="color:var(--status-active);display:block;margin-bottom:0.25rem;">Purpose</strong>
-              <span style="font-size:0.85rem;color:var(--text-muted);">Young people can see why every single lesson matters.</span>
-            </div>
-            <div>
-              <strong style="color:var(--gold-primary);display:block;margin-bottom:0.25rem;">Relatable</strong>
-              <span style="font-size:0.85rem;color:var(--text-muted);">Pitched at your world, your stage, and your language.</span>
-            </div>
-            <div>
-              <strong style="color:var(--status-active);display:block;margin-bottom:0.25rem;">Actionable</strong>
-              <span style="font-size:0.85rem;color:var(--text-muted);">Every session ends with a clear, immediate next step.</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA Box -->
-  <section class="section" style="padding:5rem 0;">
-    <div class="container">
-      <div class="highlight-box" style="text-align:center;padding:4rem 2rem;max-width:50rem;margin:0 auto;">
-        <span class="eyebrow" style="justify-content:center;">Ready to Build Your Portfolio?</span>
-        <h2 style="font-family:'Space Grotesk';font-size:2.5rem;font-weight:800;margin-bottom:1rem;">
-          Join Hundreds of Learners on the Waiting List
-        </h2>
-        <p style="color:var(--text-muted);font-size:1.1rem;margin-bottom:2rem;max-width:36rem;margin-left:auto;margin-right:auto;">
-          Create your account today, gain early access to The U, and be the first to receive notifications for live employer briefs and BCS certification opportunities.
-        </p>
-        <div style="display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;">
-          <a href="https://test.potentialu.education/auth" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
-            Claim Your Spot on the Waiting List →
-          </a>
-          <a href="/assets/PotentialU-At-A-Glance.pdf" download class="btn btn-ghost">
-            Download "At A Glance" Summary (PDF)
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer style="background:#02050E;border-top:1px solid var(--gold-border);padding:4rem 0 2rem;">
-    <div class="container">
-      <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));gap:2.5rem;margin-bottom:3rem;">
         <div>
-          <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:1rem;">
-            <img src="/assets/logo.jpg" alt="PotentialU Logo" style="height:2rem;border-radius:4px;border:1px solid rgba(212,175,55,0.3);" />
-            <span style="font-family:'Space Grotesk';font-weight:700;letter-spacing:0.15em;text-transform:uppercase;">PotentialU</span>
-          </div>
-          <p style="font-size:0.875rem;color:var(--text-muted);line-height:1.6;margin-bottom:1.5rem;">
-            International education and skills organisation bridging academia, portfolio proof, and real-world employer demand.
-          </p>
-          <div style="font-size:0.8rem;color:var(--text-dim);font-family:'Space Mono';">
-            PotentialU Education Ltd<br />
-            Company No. 17184439 (England & Wales)
-          </div>
-        </div>
-
-        <div>
-          <h4 style="font-family:'Space Mono';font-size:0.75rem;text-transform:uppercase;letter-spacing:0.2em;color:var(--gold-primary);margin-bottom:1.25rem;">Website Navigation</h4>
-          <ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:0.6rem;font-size:0.875rem;">
-            <li><a href="/" style="color:var(--text-sub);text-decoration:none;">Home</a></li>
-            <li><a href="/schools" style="color:var(--text-sub);text-decoration:none;">Schools & Colleges</a></li>
-            <li><a href="/bcs-tech10" style="color:var(--text-sub);text-decoration:none;">BCS Tech10 & Industry</a></li>
-            <li><a href="/students" style="color:var(--gold-primary);text-decoration:none;font-weight:600;">Student Platform</a></li>
-            <li><a href="/about" style="color:var(--text-sub);text-decoration:none;">About Us</a></li>
-            <li><a href="/contact" style="color:var(--text-sub);text-decoration:none;">Contact & Enquiries</a></li>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="/schools">Schools &amp; Universities Track</a></li>
+            <li><a href="/bcs-tech10">BCS Tech10 for Industry</a></li>
+            <li><a href="/students">Student Platform &amp; The U</a></li>
+            <li><a href="/rolefinch/">Rolefinch Job Search App</a></li>
+            <li><a href="/about">About Us &amp; Leadership</a></li>
+            <li><a href="/contact">Contact &amp; Enquiries</a></li>
           </ul>
         </div>
-
         <div>
-          <h4 style="font-family:'Space Mono';font-size:0.75rem;text-transform:uppercase;letter-spacing:0.2em;color:var(--gold-primary);margin-bottom:1.25rem;">Student External Links</h4>
-          <ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:0.6rem;font-size:0.875rem;">
-            <li><a href="https://test.potentialu.education/auth" target="_blank" rel="noopener noreferrer" style="color:var(--gold-primary);text-decoration:none;">Student Auth Portal ↗</a></li>
-            <li><a href="https://test.potentialu.education/pilot" target="_blank" rel="noopener noreferrer" style="color:var(--text-sub);text-decoration:none;">Interactive Pilot Demo ↗</a></li>
-            <li><a href="/assets/PotentialU-At-A-Glance.pdf" download style="color:var(--text-sub);text-decoration:none;">At A Glance Guide (PDF)</a></li>
-            <li><a href="/admin.html" style="color:var(--text-dim);text-decoration:none;">Internal Portal</a></li>
+          <h4>Downloads &amp; links</h4>
+          <ul>
+            <li><a href="/assets/PotentialU-Institutional-Partnership-Overview.pdf" download>Partnership Deck (PDF)</a></li>
+            <li><a href="/assets/PotentialU-At-A-Glance.pdf" download>At A Glance (PDF)</a></li>
+            <li><a href="https://test.potentialu.education/auth" target="_blank" rel="noopener noreferrer">Waiting List Portal</a></li>
+            <li><a href="https://test.potentialu.education/pilot" target="_blank" rel="noopener noreferrer">Portfolio Pilot Page</a></li>
           </ul>
         </div>
-
         <div>
-          <h4 style="font-family:'Space Mono';font-size:0.75rem;text-transform:uppercase;letter-spacing:0.2em;color:var(--gold-primary);margin-bottom:1.25rem;">Registered Office & Contact</h4>
-          <p style="font-size:0.875rem;color:var(--text-muted);line-height:1.6;margin-bottom:0.75rem;">
-            220 Bushy Hill Drive, Guildford, Surrey, GU1 2UT, United Kingdom
-          </p>
-          <p style="font-size:0.875rem;color:var(--text-muted);line-height:1.6;margin-bottom:1rem;">
-            International Hubs: Tamil Nadu, India · Dubai, UAE
-          </p>
-          <a href="mailto:info@potentialu.co.uk" style="color:var(--gold-primary);font-size:0.875rem;text-decoration:none;font-weight:600;">info@potentialu.co.uk</a>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:info@potentialu.co.uk">info@potentialu.co.uk</a></li>
+            <li><a href="/admin.html">Admin Portal</a></li>
+          </ul>
+          <p style="margin-top:1rem;">UK · India · UAE</p>
         </div>
       </div>
-
-      <div style="border-top:1px solid rgba(255,255,255,0.06);padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;font-size:0.75rem;color:var(--text-dim);">
-        <div>&copy; 2026 PotentialU Education Ltd. All rights reserved.</div>
-        <div style="display:flex;gap:1.5rem;">
-          <span>Aly Lalji — Co-Founder & Director of UK</span>
-          <span>Ben Mishal — Co-Founder & Director of India</span>
-        </div>
+      <div class="footer__bottom">
+        <span>© 2026 PotentialU Education Ltd. Registered in England &amp; Wales (Company No. 17184439). · <a href="/credits.html">Photographs via Wikimedia Commons</a></span>
+        <span>Aly Lalji, Co-Founder &amp; Director of UK · Ben Mishal, Co-Founder &amp; Director of India</span>
       </div>
     </div>
   </footer>
 
-  <script>
-    // Mobile Drawer Toggle
-    const menuBtn = document.getElementById('mobile-menu-btn');
-    const drawer = document.getElementById('mobile-drawer');
-    if (menuBtn && drawer) {
-      menuBtn.addEventListener('click', () => {
-        drawer.classList.toggle('open');
-      });
-    }
-  </script>
-
-  <script>
-    // Header Glassmorphism Scroll Effect
-    window.addEventListener('scroll', () => {
-      const nav = document.getElementById('navbar');
-      if (nav) {
-        if (window.scrollY > 20) {
-          nav.classList.add('scrolled');
-        } else {
-          nav.classList.remove('scrolled');
-        }
-      }
-    }, { passive: true });
-
-    // Animated Mobile Toggle
-    // (menuBtn and drawer are declared in the script above; declaring them again stopped this
-    // whole block from running, so the scrolled header, this icon and the reveals never worked)
-    if (typeof menuBtn !== 'undefined' && menuBtn && drawer) {
-      menuBtn.setAttribute('aria-expanded', 'false');
-      menuBtn.addEventListener('click', () => {
-        menuBtn.classList.toggle('active', drawer.classList.contains('open'));
-        menuBtn.setAttribute('aria-expanded', String(drawer.classList.contains('open')));
-      });
-    }
-
-    // Snappy Scroll-Reveal Observer
-    if ('IntersectionObserver' in window) {
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('active');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-
-      document.querySelectorAll('.pillar-card, .step-card, .region-card, .highlight-box, .competency-card, .founder-card, .section-header').forEach(el => {
-        el.classList.add('reveal');
-        observer.observe(el);
-      });
-    }
-  </script>
-
+  <script src="/assets/site.js"></script>
   <script type="module" src="/assets/kit/motion/motion.js"></script>
+  <script type="module" src="/assets/kit/moments/moments.js"></script>
 </body>
 </html>
