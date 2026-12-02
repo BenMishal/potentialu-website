@@ -408,3 +408,38 @@ p { margin: 0; }
 .band--navy .btc-card .btn--primary { background: var(--navy); color: #fff; }
 .band--navy .btc-card .btn--primary:hover { background: var(--navy-2); }
 .btc-card .link { color: var(--navy); }
+
+/* =========================================================
+   EMPLOYERS: a more corporate look (navy opening, numbered ways)
+   ========================================================= */
+.subhero--navy { background: var(--navy); color: #E8ECF5; position: relative; overflow: hidden; }
+.subhero--navy::before { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px);
+  background-size: 56px 56px; mask-image: linear-gradient(90deg, transparent 30%, #000 100%); -webkit-mask-image: linear-gradient(90deg, transparent 30%, #000 100%); }
+.subhero--navy .wrap { position: relative; }
+.subhero--navy h1 { color: #fff; }
+.subhero--navy h1 em { color: var(--gold-light); }
+.subhero--navy .lead { color: #C9D1E3; }
+.subhero--navy .kicker { color: var(--gold-light); }
+.subhero--navy .crumbs { color: #C9D1E3; }
+.subhero--navy .crumbs a { color: #fff; text-decoration-color: var(--gold-light); }
+.subhero--navy .btn--primary { background: var(--gold-light); color: var(--navy); }
+.subhero--navy .btn--primary:hover { background: #E6D2A4; }
+.subhero--navy .btn--secondary { color: #fff; border-color: rgba(255,255,255,.4); }
+.subhero--navy .btn--secondary:hover { border-color: #fff; background: rgba(255,255,255,.06); }
+.subhero--navy :focus-visible { outline-color: var(--gold-light); }
+.subhero--navy + .section--tight { padding-top: clamp(2.5rem, 5vw, 3.5rem); }
+
+.hire-ways { display: grid; gap: 1.25rem; }
+@media (min-width: 900px) { .hire-ways { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.hire-way { background: var(--white); border: 1px solid var(--line); border-top: 3px solid var(--navy); border-radius: var(--radius); padding: clamp(1.5rem, 3vw, 2rem); display: flex; flex-direction: column; gap: .75rem; }
+.hire-way__n { font-family: var(--font-display); font-size: 2rem; color: var(--gold); line-height: 1; }
+.hire-way h3 { font-size: 1.5rem; }
+.hire-way p { color: var(--muted); }
+.hire-way .link { margin-top: auto; }
+
+@media (min-width: 900px) { .hire-ways--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.comp--plain li { grid-template-columns: minmax(0, 1fr); }
+
+.brand { flex-shrink: 0; }
+.brand img { max-width: none; }

@@ -8,10 +8,14 @@ import re, subprocess, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PAGES = [("index", "/"), ("schools", "/schools"), ("bcs-tech10", "/bcs-tech10"),
-         ("students", "/students"), ("about", "/about"), ("contact", "/contact"), ("credits", "/credits")]
-NAV = [("/schools", "Schools", "Schools &amp; Colleges"), ("/bcs-tech10", "BCS Tech10", "BCS Tech10 &amp; Industry"),
-       ("/students", "Students", "Student Platform"), ("/rolefinch/", "Rolefinch", "Rolefinch Job Search"),
+         ("students", "/students"), ("employers", "/employers"), ("about", "/about"), ("contact", "/contact"), ("credits", "/credits")]
+NAV = [("/schools", "Schools", "Schools &amp; Universities"), ("/bcs-tech10", "BCS Tech10", "BCS Tech10 Curriculum"),
+       ("/students", "Students", "Students"), ("/employers", "Employers", "Employers &amp; Hiring"),
        ("/about", "About", "About Us"), ("/contact", "Contact", "Contact")]
+
+def page_head(page):
+    """The page's own head (title, description, share tags, JSON-LD) from _src/<page>.head.html."""
+    return "\n" + (ROOT / "_src" / f"{page}.head.html").read_text().rstrip()
 
 def committed_head(page):
     path = "index.html" if page == "index" else f"{page}.html"
@@ -72,13 +76,14 @@ def build(page, current):
     if has_moment:
         scripts.append('  <script type="module" src="/assets/kit/moments/moments.js"></script>')
     html = ("<!DOCTYPE html>\n<html lang=\"en\" data-type=\"service\" data-motion>\n<head>"
-            + committed_head(page) + "\n" + "\n".join(head_extra) + "\n</head>\n<body>\n"
+            + page_head(page) + "\n" + "\n".join(head_extra) + "\n</head>\n<body>\n"
             + header(current) + "\n\n  <main id=\"main\">\n" + src + "\n  </main>\n\n" + FOOTER.rstrip() + "\n\n"
             + "\n".join(scripts) + "\n</body>\n</html>\n")
     if page == "index": outs = [ROOT / "index.html"]
     elif page == "credits": outs = [ROOT / "credits.html"]
     else: outs = [ROOT / f"{page}.html", ROOT / page / "index.html"]
     for o in outs:
+        o.parent.mkdir(parents=True, exist_ok=True)
         o.write_text(html)
     return [str(o.relative_to(ROOT)) for o in outs]
 
