@@ -42,7 +42,7 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 }
-img, video { max-width: 100%; display: block; }
+img, video { max-width: 100%; height: auto; display: block; }
 a { color: inherit; }
 h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 500; color: var(--navy); line-height: 1.08; margin: 0; letter-spacing: -0.015em; font-variation-settings: "opsz" 96, "SOFT" 30; }
 p { margin: 0; }
