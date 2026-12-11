@@ -16,11 +16,11 @@ Official institutional website for **PotentialU Education Ltd**, bridging univer
   * **Pillar 02:** The Student Platform (U Home Base, BridgED live employer briefs, portfolio proof)
   * **Global Footprint:** UK, India, and UAE operational hubs
   * **Leadership & Core Principles:** Ben Mishal and Aly Lalji profiles + 6 core values
-  * **Enquiry System:** Form routed directly to `benmishal@potentialu.co.uk` and synced with private storage
+  * **Enquiry System:** Form sent by email to the PotentialU team
   * **Downloadable Materials:** Partnership Overview Deck & At A Glance PDFs
   * **Student Links:** Waiting List (`test.potentialu.education/auth`) & Pilot Demo (`test.potentialu.education/pilot`)
 * `admin.html` — Private Admin Dashboard:
-  * Passcode-protected enquiry review (`potentialu2026` default, customizable inside dashboard)
+  * Shows enquiries saved in the current browser only; the real enquiry inbox is email
   * Reply tracking buttons: **✓ Contacted** and **📁 Archive**
   * One-click mail reply & CSV data export
 * `CNAME` — Points to `potentialu.co.uk`
