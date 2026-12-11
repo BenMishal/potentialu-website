@@ -22,8 +22,9 @@
   }
 
   // Enquiry forms: <form data-send data-subject="..."> with fields named by their label.
-  // Delivery is the same as before (FormSubmit email + a copy for the admin dashboard),
-  // and the page only says "received" when the email was accepted.
+  // Enquiries are delivered by email only (FormSubmit), and the page only says "received"
+  // when the email was accepted. Clear copies older versions kept in the visitor's browser.
+  try { localStorage.removeItem('pu_enquiries'); localStorage.removeItem('pu_admin_password'); } catch (_) { /* storage blocked */ }
   document.querySelectorAll('form[data-send]').forEach((form) => {
     const statusEl = form.querySelector('.form-status');
     const btn = form.querySelector('button[type="submit"]');
@@ -55,11 +56,6 @@
           body: JSON.stringify({ _subject: subject, _template: 'table', _captcha: 'false', ...fields, 'Enquiry ID': record.id, 'Submitted At': record.date }),
         });
         if (!res.ok) throw new Error('HTTP ' + res.status);
-        try {
-          const list = JSON.parse(localStorage.getItem('pu_enquiries') || '[]');
-          list.unshift(record);
-          localStorage.setItem('pu_enquiries', JSON.stringify(list));
-        } catch (_) { /* storage blocked: the email still went */ }
         form.reset();
         if (statusEl) {
           statusEl.className = 'form-status ok';

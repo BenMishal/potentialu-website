@@ -19,10 +19,6 @@ Official institutional website for **PotentialU Education Ltd**, bridging univer
   * **Enquiry System:** Form sent by email to the PotentialU team
   * **Downloadable Materials:** Partnership Overview Deck & At A Glance PDFs
   * **Student Links:** Waiting List (`test.potentialu.education/auth`) & Pilot Demo (`test.potentialu.education/pilot`)
-* `admin.html` — Private Admin Dashboard:
-  * Shows enquiries saved in the current browser only; the real enquiry inbox is email
-  * Reply tracking buttons: **✓ Contacted** and **📁 Archive**
-  * One-click mail reply & CSV data export
 * `CNAME` — Points to `potentialu.co.uk`
 * `assets/` — Production media assets (Logo, real founder headshots, official institutional PDFs)
 
